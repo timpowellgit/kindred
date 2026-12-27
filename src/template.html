@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Kindred — 100 families and 130 pairs</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: #f8f5eb;
+      color: #183d35;
+      font:
+        16px Georgia,
+        serif;
+    }
+    header,
+    main {
+      max-width: 1120px;
+      margin: auto;
+      padding: 0 4%;
+    }
+    header,
+    nav,
+    .line {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+    header {
+      padding-block: 20px;
+      border-bottom: 1px solid #bdc6b6;
+    }
+    b {
+      font: italic bold 32px Georgia;
+      letter-spacing: -1.5px;
+    }
+    button,
+    input,
+    summary {
+      cursor: pointer;
+      font: 14px system-ui;
+      color: inherit;
+    }
+    button,
+    input {
+      background: none;
+      border: 1px solid #bac0ae;
+      border-radius: 30px;
+      padding: 9px 14px;
+    }
+    button:hover,
+    button.active {
+      background: #183d35;
+      color: #fff;
+    }
+    main {
+      display: grid;
+      grid-template-columns: 290px 1fr;
+      gap: 5%;
+      padding-top: 24px;
+    }
+    input {
+      width: 100%;
+      cursor: text;
+    }
+    #rows {
+      margin-top: 12px;
+      max-height: 74vh;
+      overflow: auto;
+    }
+    #rows button {
+      display: block;
+      text-align: left;
+      width: 100%;
+      border: 0;
+      border-radius: 5px;
+      font: 18px Georgia;
+      padding: 11px 8px;
+    }
+    small,
+    label {
+      font: 11px system-ui;
+      letter-spacing: 1.3px;
+      text-transform: uppercase;
+    }
+    small {
+      display: inline-block;
+      min-width: 36px;
+      opacity: 0.76;
+    }
+    article {
+      text-align: center;
+      min-width: 0;
+    }
+    svg {
+      display: block;
+      width: 100%;
+      max-width: 590px;
+      margin: auto;
+    }
+    p {
+      line-height: 1.45;
+      max-width: 530px;
+      margin: 8px auto 16px;
+      font-size: clamp(18px, 2vw, 22px);
+    }
+    a {
+      color: #954327;
+      text-underline-offset: 3px;
+    }
+    footer,
+    details,
+    #note {
+      font: 14px/1.6 system-ui;
+    }
+    footer {
+      margin: 20px auto 45px;
+    }
+    details {
+      text-align: left;
+      margin-top: 18px;
+      border-top: 1px solid #bdc6b6;
+      padding: 12px 0;
+    }
+    summary {
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+    #note {
+      color: #984527;
+    }
+    #browse {
+      display: none;
+    }
+    #quiz {
+      padding: 75px 0;
+    }
+    h1 {
+      font-size: clamp(33px, 5vw, 52px);
+      font-weight: 400;
+    }
+    button:disabled {
+      opacity: 0.35;
+    }
+    #save {
+      font-size: 13px;
+    }
+    #links {
+      margin-bottom: 12px;
+    }
+    @media (max-width: 760px) {
+      main {
+        display: block;
+        padding-top: 14px;
+      }
+      aside {
+        display: none;
+      }
+      aside.open {
+        display: block;
+        margin-bottom: 22px;
+      }
+      #rows {
+        max-height: 42vh;
+      }
+      #browse {
+        display: block;
+      }
+      header {
+        padding-block: 12px;
+      }
+      b {
+        font-size: 27px;
+      }
+      button {
+        padding: 8px 11px;
+        font-size: 13px;
+      }
+      nav {
+        margin-bottom: 10px;
+      }
+      svg {
+        margin: 10px auto;
+      }
+      header label {
+        display: none;
+      }
+    }
+    header {
+      flex-wrap: wrap;
+    }
+    #forest {
+      max-width: 1600px;
+      margin: auto;
+      padding: 18px 2%;
+      text-align: center;
+    }
+    #forest nav {
+      justify-content: center;
+      flex-wrap: wrap;
+      margin: 8px auto 18px;
+    }
+    #forest select {
+      padding: 8px 10px;
+      color: inherit;
+      font: 16px Georgia;
+      background: #fff9;
+      border: 1px solid #acbdab;
+      border-radius: 8px;
+      max-width: 38vw;
+    }
+    #pan {
+      overflow: auto;
+      border-block: 1px solid #cbd3c5;
+      margin: 16px auto;
+    }
+    #pan svg {
+      max-width: none;
+      height: auto;
+    }
+    #forest p {
+      max-width: 715px;
+    }
+    #forest footer {
+      max-width: 760px;
+    }
+    #roots button {
+      font: 19px Georgia;
+    }
+    #forest a {
+      margin: 0 4px;
+    }
+    #forest h1 {
+      margin: 16px auto;
+      font-size: clamp(28px, 4vw, 43px);
+    }
+    body.view main,
+    body.view header nav {
+      display: none;
+    }
+    body:not(.view) #forest {
+      display: none;
+    }
+    @media (max-width: 760px) {
+      header b {
+        font-size: 23px;
+      }
+      header nav {
+        flex: 1 1 100%;
+        justify-content: center;
+      }
+    }
+    #lookup {
+      max-width: 490px;
+      margin: auto;
+      position: relative;
+    }
+    #matches {
+      position: absolute;
+      top: 100%;
+      max-height: 330px;
+      overflow: auto;
+      background: #f8f5eb;
+      z-index: 5;
+      box-shadow: 0 12px 18px #1332;
+    }
+    #matches button {
+      border: none;
+      border-radius: 0;
+      text-align: left;
+      width: 100%;
+    }
+    #forest #choose {
+      max-width: min(92vw, 440px);
+    }
+    #roots {
+      gap: 8px;
+    }
+    #roots button {
+      font: 14px system-ui;
+    }
+    #forest h1 {
+      font-size: clamp(24px, 3vw, 40px);
+    }
+    #forest p {
+      font-size: 18px;
+    }
+    #forest #hint {
+      font-size: 10px;
+      letter-spacing: 1px;
+    }
+    #pan svg {
+      margin: auto;
+    }
+    #forest nav {
+      margin: 8px auto;
+    }
+    @media (max-width: 760px) {
+      #forest #choose {
+        order: -1;
+        width: 100%;
+        max-width: 100%;
+      }
+      #forest h1 {
+        margin: 14px 0;
+      }
+      #forest p {
+        font-size: 16px;
+      }
+      #pan {
+        margin: 8px auto;
+      }
+      #roots button {
+        padding: 5px 14px;
+      }
+    }
+  </style>
+  <header>
+    <b>Kindred</b><button id="trees">Family trees</button
+    ><label>130 pairs · 100 families</label>
+    <nav>
+      <button id="browse">Index</button><button id="random">Shuffle</button
+      ><button id="mode">Guess first</button>
+    </nav>
+  </header>
+  <section id="forest">
+    <nav id="roots">
+      <button id="backF" aria-label="Previous family">←</button
+      ><select id="choose" aria-label="Select family"></select
+      ><button id="nextF" aria-label="Next family">→</button
+      ><button id="shuffleF">Shuffle</button>
+    </nav>
+    <div id="lookup">
+      <input
+        type="search"
+        id="query"
+        placeholder="Find a word, ancient form or meaning…"
+        aria-label="Search all families"
+      />
+      <div id="matches"></div>
+    </div>
+    <h1></h1>
+    <p></p>
+    <nav>
+      <select aria-label="First word" id="left"></select>
+      <i>and</i>
+      <select aria-label="Second word" id="right"></select
+      ><button id="all">Full tree</button><button id="why">Hide notes</button>
+    </nav>
+    <small id="hint"></small>
+    <div id="pan"></div>
+    <button id="download">Save this tree ↓</button>
+    <footer>
+      <div id="refs"></div>
+      <details>
+        <summary>How to read the trees and ranking</summary>
+        The oldest form is at the top. An asterisk marks a reconstruction. Each
+        arrow traces one part of a word’s history and can skip intermediate
+        forms. Branches can show compounds, borrowed words and later coinages.
+        The vertical spacing counts steps, not years. Small copper notes explain
+        selected changes. Where a cause is unclear, read the arrow simply as a
+        proposed relationship.<br /><br />
+        The search traced English words back up to five links through selected
+        languages in
+        <a href="https://huggingface.co/datasets/lukeslp/etymology-atlas"
+          >Etymology Atlas</a
+        >. It found 229 candidate groups of at least four words with matching
+        reconstructed forms. Some matches join unrelated senses. The display
+        uses an editorial pool of 112 trees built from search leads and
+        additional dictionary examples, including three earlier trees. The
+        software combines shared paths, adds selected Germanic forms, requires
+        four English endpoints, two initial branches and a path of three or more
+        steps, then ranks the eligible trees. Spelling distance counts for 21%,
+        path length 19%, word frequency 18%, early splits 16%, differences in
+        broad WordNet categories 14% and family size 12%. WordNet categories use
+        a default sense, so the order is approximate. These are exploratory
+        trees with spot checks. Individual origins and reconstructions can be
+        debated.<br /><br />
+        English links are dictionary lookups for comparison. Root links are
+        Wiktionary searches because spellings vary across editions. Sources
+        include
+        <a href="https://github.com/droher/etymology-db">etymology-db</a>,
+        <a href="https://en.wiktionary.org/">Wiktionary contributors</a>,
+        <a href="https://wordnet.princeton.edu/">WordNet</a> and
+        <a href="https://github.com/rspeer/wordfreq">wordfreq</a>. Atlas source
+        under
+        <a href="https://creativecommons.org/licenses/by-sa/3.0/"
+          >CC BY-SA 3.0</a
+        >. Adapted diagrams under
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/"
+          >CC BY-SA 4.0</a
+        >.
+      </details>
+    </footer>
+  </section>
+  <main>
+    <aside>
+      <button id="new" style="width: 100%; margin-bottom: 10px">
+        New pairs · 101–130 ↓</button
+      ><input
+        id="find"
+        placeholder="Find a word, root or meaning"
+        aria-label="Search connections"
+      />
+      <div id="rows"></div>
+    </aside>
+    <article>
+      <nav>
+        <button id="prev">← Prev</button><label id="count"></label
+        ><button id="next">Next →</button>
+      </nav>
+      <section id="quiz" hidden>
+        <label>What links these words?</label>
+        <h1></h1>
+        <button id="reveal">Reveal their history</button>
+      </section>
+      <section id="answer">
+        <div id="art"></div>
+        <p id="story"></p>
+        <div id="note"></div>
+        <footer>
+          <div id="links"></div>
+          <button id="save">Save diagram ↓</button>
+          <details>
+            <summary>How to read these trees</summary>
+            Read from the top down. Each label gives a short sense relevant to
+            this path. The last row gives a modern English meaning. Each line
+            spans part of a word’s history and may skip centuries or
+            intermediate forms. The top word can be one ingredient in a
+            compound. An asterisk marks a reconstructed form. Dashes flag a
+            proposed connection. Solid lines are working paths, not a guarantee
+            of consensus.<br /><br />
+            I searched 4,173,462 records in
+            <a href="https://huggingface.co/datasets/lukeslp/etymology-atlas"
+              >Etymology Atlas</a
+            >
+            for borrowing, inheritance and derivation links. English words of at
+            least three letters with a wordfreq score of 2.45 or higher were
+            traced back up to two database links through selected languages. A
+            single link can already span multiple historical stages. I skipped
+            very large families, near-identical spellings and words contained in
+            each other. The 8,188 candidate pairs were scored for familiarity,
+            spelling difference and short paths. I selected and ordered these
+            130 for surprise and variety, then chose historical waypoints and
+            wrote the explanations. Some families recur. This is an exploratory
+            selection with spot checks, not a scholarly review of each claim.<br /><br />
+            Word data adapted from
+            <a href="https://en.wiktionary.org/">Wiktionary contributors</a> via
+            <a href="https://github.com/droher/etymology-db">etymology-db</a>
+            and Etymology Atlas. Adapted cards and diagrams shared under
+            <a href="https://creativecommons.org/licenses/by-sa/4.0/"
+              >CC BY-SA 4.0</a
+            >. The two entry links above lead to the source pages, which may
+            have changed since extraction. The comparison links go to
+            Etymonline. Frequency estimates by
+            <a href="https://github.com/rspeer/wordfreq">wordfreq</a>.
+          </details>
+        </footer>
+      </section>
+    </article>
+  </main>
+  <script>
+    /*APP*/
+  </script>
+</html>

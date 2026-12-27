@@ -1,0 +1,999 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Kindred — 100 families and 130 pairs</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: #f8f5eb;
+      color: #183d35;
+      font:
+        16px Georgia,
+        serif;
+    }
+    header,
+    main {
+      max-width: 1120px;
+      margin: auto;
+      padding: 0 4%;
+    }
+    header,
+    nav,
+    .line {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+    header {
+      padding-block: 20px;
+      border-bottom: 1px solid #bdc6b6;
+    }
+    b {
+      font: italic bold 32px Georgia;
+      letter-spacing: -1.5px;
+    }
+    button,
+    input,
+    summary {
+      cursor: pointer;
+      font: 14px system-ui;
+      color: inherit;
+    }
+    button,
+    input {
+      background: none;
+      border: 1px solid #bac0ae;
+      border-radius: 30px;
+      padding: 9px 14px;
+    }
+    button:hover,
+    button.active {
+      background: #183d35;
+      color: #fff;
+    }
+    main {
+      display: grid;
+      grid-template-columns: 290px 1fr;
+      gap: 5%;
+      padding-top: 24px;
+    }
+    input {
+      width: 100%;
+      cursor: text;
+    }
+    #rows {
+      margin-top: 12px;
+      max-height: 74vh;
+      overflow: auto;
+    }
+    #rows button {
+      display: block;
+      text-align: left;
+      width: 100%;
+      border: 0;
+      border-radius: 5px;
+      font: 18px Georgia;
+      padding: 11px 8px;
+    }
+    small,
+    label {
+      font: 11px system-ui;
+      letter-spacing: 1.3px;
+      text-transform: uppercase;
+    }
+    small {
+      display: inline-block;
+      min-width: 36px;
+      opacity: 0.76;
+    }
+    article {
+      text-align: center;
+      min-width: 0;
+    }
+    svg {
+      display: block;
+      width: 100%;
+      max-width: 590px;
+      margin: auto;
+    }
+    p {
+      line-height: 1.45;
+      max-width: 530px;
+      margin: 8px auto 16px;
+      font-size: clamp(18px, 2vw, 22px);
+    }
+    a {
+      color: #954327;
+      text-underline-offset: 3px;
+    }
+    footer,
+    details,
+    #note {
+      font: 14px/1.6 system-ui;
+    }
+    footer {
+      margin: 20px auto 45px;
+    }
+    details {
+      text-align: left;
+      margin-top: 18px;
+      border-top: 1px solid #bdc6b6;
+      padding: 12px 0;
+    }
+    summary {
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+    #note {
+      color: #984527;
+    }
+    #browse {
+      display: none;
+    }
+    #quiz {
+      padding: 75px 0;
+    }
+    h1 {
+      font-size: clamp(33px, 5vw, 52px);
+      font-weight: 400;
+    }
+    button:disabled {
+      opacity: 0.35;
+    }
+    #save {
+      font-size: 13px;
+    }
+    #links {
+      margin-bottom: 12px;
+    }
+    @media (max-width: 760px) {
+      main {
+        display: block;
+        padding-top: 14px;
+      }
+      aside {
+        display: none;
+      }
+      aside.open {
+        display: block;
+        margin-bottom: 22px;
+      }
+      #rows {
+        max-height: 42vh;
+      }
+      #browse {
+        display: block;
+      }
+      header {
+        padding-block: 12px;
+      }
+      b {
+        font-size: 27px;
+      }
+      button {
+        padding: 8px 11px;
+        font-size: 13px;
+      }
+      nav {
+        margin-bottom: 10px;
+      }
+      svg {
+        margin: 10px auto;
+      }
+      header label {
+        display: none;
+      }
+    }
+    header {
+      flex-wrap: wrap;
+    }
+    #forest {
+      max-width: 1600px;
+      margin: auto;
+      padding: 18px 2%;
+      text-align: center;
+    }
+    #forest nav {
+      justify-content: center;
+      flex-wrap: wrap;
+      margin: 8px auto 18px;
+    }
+    #forest select {
+      padding: 8px 10px;
+      color: inherit;
+      font: 16px Georgia;
+      background: #fff9;
+      border: 1px solid #acbdab;
+      border-radius: 8px;
+      max-width: 38vw;
+    }
+    #pan {
+      overflow: auto;
+      border-block: 1px solid #cbd3c5;
+      margin: 16px auto;
+    }
+    #pan svg {
+      max-width: none;
+      height: auto;
+    }
+    #forest p {
+      max-width: 715px;
+    }
+    #forest footer {
+      max-width: 760px;
+    }
+    #roots button {
+      font: 19px Georgia;
+    }
+    #forest a {
+      margin: 0 4px;
+    }
+    #forest h1 {
+      margin: 16px auto;
+      font-size: clamp(28px, 4vw, 43px);
+    }
+    body.view main,
+    body.view header nav {
+      display: none;
+    }
+    body:not(.view) #forest {
+      display: none;
+    }
+    @media (max-width: 760px) {
+      header b {
+        font-size: 23px;
+      }
+      header nav {
+        flex: 1 1 100%;
+        justify-content: center;
+      }
+    }
+    #lookup {
+      max-width: 490px;
+      margin: auto;
+      position: relative;
+    }
+    #matches {
+      position: absolute;
+      top: 100%;
+      max-height: 330px;
+      overflow: auto;
+      background: #f8f5eb;
+      z-index: 5;
+      box-shadow: 0 12px 18px #1332;
+    }
+    #matches button {
+      border: none;
+      border-radius: 0;
+      text-align: left;
+      width: 100%;
+    }
+    #forest #choose {
+      max-width: min(92vw, 440px);
+    }
+    #roots {
+      gap: 8px;
+    }
+    #roots button {
+      font: 14px system-ui;
+    }
+    #forest h1 {
+      font-size: clamp(24px, 3vw, 40px);
+    }
+    #forest p {
+      font-size: 18px;
+    }
+    #forest #hint {
+      font-size: 10px;
+      letter-spacing: 1px;
+    }
+    #pan svg {
+      margin: auto;
+    }
+    #forest nav {
+      margin: 8px auto;
+    }
+    @media (max-width: 760px) {
+      #forest #choose {
+        order: -1;
+        width: 100%;
+        max-width: 100%;
+      }
+      #forest h1 {
+        margin: 14px 0;
+      }
+      #forest p {
+        font-size: 16px;
+      }
+      #pan {
+        margin: 8px auto;
+      }
+      #roots button {
+        padding: 5px 14px;
+      }
+    }
+  </style>
+  <header>
+    <b>Kindred</b><button id="trees">Family trees</button
+    ><label>130 pairs · 100 families</label>
+    <nav>
+      <button id="browse">Index</button><button id="random">Shuffle</button
+      ><button id="mode">Guess first</button>
+    </nav>
+  </header>
+  <section id="forest">
+    <nav id="roots">
+      <button id="backF" aria-label="Previous family">←</button
+      ><select id="choose" aria-label="Select family"></select
+      ><button id="nextF" aria-label="Next family">→</button
+      ><button id="shuffleF">Shuffle</button>
+    </nav>
+    <div id="lookup">
+      <input
+        type="search"
+        id="query"
+        placeholder="Find a word, ancient form or meaning…"
+        aria-label="Search all families"
+      />
+      <div id="matches"></div>
+    </div>
+    <h1></h1>
+    <p></p>
+    <nav>
+      <select aria-label="First word" id="left"></select>
+      <i>and</i>
+      <select aria-label="Second word" id="right"></select
+      ><button id="all">Full tree</button><button id="why">Hide notes</button>
+    </nav>
+    <small id="hint"></small>
+    <div id="pan"></div>
+    <button id="download">Save this tree ↓</button>
+    <footer>
+      <div id="refs"></div>
+      <details>
+        <summary>How to read the trees and ranking</summary>
+        The oldest form is at the top. An asterisk marks a reconstruction. Each
+        arrow traces one part of a word’s history and can skip intermediate
+        forms. Branches can show compounds, borrowed words and later coinages.
+        The vertical spacing counts steps, not years. Small copper notes explain
+        selected changes. Where a cause is unclear, read the arrow simply as a
+        proposed relationship.<br /><br />
+        The search traced English words back up to five links through selected
+        languages in
+        <a href="https://huggingface.co/datasets/lukeslp/etymology-atlas"
+          >Etymology Atlas</a
+        >. It found 229 candidate groups of at least four words with matching
+        reconstructed forms. Some matches join unrelated senses. The display
+        uses an editorial pool of 112 trees built from search leads and
+        additional dictionary examples, including three earlier trees. The
+        software combines shared paths, adds selected Germanic forms, requires
+        four English endpoints, two initial branches and a path of three or more
+        steps, then ranks the eligible trees. Spelling distance counts for 21%,
+        path length 19%, word frequency 18%, early splits 16%, differences in
+        broad WordNet categories 14% and family size 12%. WordNet categories use
+        a default sense, so the order is approximate. These are exploratory
+        trees with spot checks. Individual origins and reconstructions can be
+        debated.<br /><br />
+        English links are dictionary lookups for comparison. Root links are
+        Wiktionary searches because spellings vary across editions. Sources
+        include
+        <a href="https://github.com/droher/etymology-db">etymology-db</a>,
+        <a href="https://en.wiktionary.org/">Wiktionary contributors</a>,
+        <a href="https://wordnet.princeton.edu/">WordNet</a> and
+        <a href="https://github.com/rspeer/wordfreq">wordfreq</a>. Atlas source
+        under
+        <a href="https://creativecommons.org/licenses/by-sa/3.0/"
+          >CC BY-SA 3.0</a
+        >. Adapted diagrams under
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/"
+          >CC BY-SA 4.0</a
+        >.
+      </details>
+    </footer>
+  </section>
+  <main>
+    <aside>
+      <button id="new" style="width: 100%; margin-bottom: 10px">
+        New pairs · 101–130 ↓</button
+      ><input
+        id="find"
+        placeholder="Find a word, root or meaning"
+        aria-label="Search connections"
+      />
+      <div id="rows"></div>
+    </aside>
+    <article>
+      <nav>
+        <button id="prev">← Prev</button><label id="count"></label
+        ><button id="next">Next →</button>
+      </nav>
+      <section id="quiz" hidden>
+        <label>What links these words?</label>
+        <h1></h1>
+        <button id="reveal">Reveal their history</button>
+      </section>
+      <section id="answer">
+        <div id="art"></div>
+        <p id="story"></p>
+        <div id="note"></div>
+        <footer>
+          <div id="links"></div>
+          <button id="save">Save diagram ↓</button>
+          <details>
+            <summary>How to read these trees</summary>
+            Read from the top down. Each label gives a short sense relevant to
+            this path. The last row gives a modern English meaning. Each line
+            spans part of a word’s history and may skip centuries or
+            intermediate forms. The top word can be one ingredient in a
+            compound. An asterisk marks a reconstructed form. Dashes flag a
+            proposed connection. Solid lines are working paths, not a guarantee
+            of consensus.<br /><br />
+            I searched 4,173,462 records in
+            <a href="https://huggingface.co/datasets/lukeslp/etymology-atlas"
+              >Etymology Atlas</a
+            >
+            for borrowing, inheritance and derivation links. English words of at
+            least three letters with a wordfreq score of 2.45 or higher were
+            traced back up to two database links through selected languages. A
+            single link can already span multiple historical stages. I skipped
+            very large families, near-identical spellings and words contained in
+            each other. The 8,188 candidate pairs were scored for familiarity,
+            spelling difference and short paths. I selected and ordered these
+            130 for surprise and variety, then chose historical waypoints and
+            wrote the explanations. Some families recur. This is an exploratory
+            selection with spot checks, not a scholarly review of each claim.<br /><br />
+            Word data adapted from
+            <a href="https://en.wiktionary.org/">Wiktionary contributors</a> via
+            <a href="https://github.com/droher/etymology-db">etymology-db</a>
+            and Etymology Atlas. Adapted cards and diagrams shared under
+            <a href="https://creativecommons.org/licenses/by-sa/4.0/"
+              >CC BY-SA 4.0</a
+            >. The two entry links above lead to the source pages, which may
+            have changed since extraction. The comparison links go to
+            Etymonline. Frequency estimates by
+            <a href="https://github.com/rspeer/wordfreq">wordfreq</a>.
+          </details>
+        </footer>
+      </section>
+    </article>
+  </main>
+  <script>
+    const data = [{"arms":[[["camera obscura","new latin","dark room"]],[["camarada","spanish","roommate"],["camarade","middle french","companion"]]],"gloss":"a vaulted room","meanings":["device for taking photos","close companion"],"note":"","root":["camera","latin"],"story":"A camera obscura was a dark room. A comrade was someone you shared a room with.","words":["camera","comrade"]},{"arms":[[],[["astrum","latin","star"],["disastro","italian","ill fortune"],["desastre","middle french","calamity"]]],"gloss":"star","meanings":["space traveller","catastrophe"],"note":"","root":["ἄστρον","ancient greek"],"story":"An astronaut is a star sailor. A disaster was once the work of an unlucky star.","words":["astronaut","disaster"]},{"arms":[[["tradicion","old french","handing down"],["tradicioun","middle english","inherited teaching"]],[["traison","old french","betrayal"],["tresoun","middle english","disloyalty"]]],"gloss":"a handing over","meanings":["inherited custom","betrayal of a country"],"note":"","root":["trāditiō","latin"],"story":"Hand down a custom and it becomes tradition. Hand someone over to an enemy and it becomes treason.","words":["tradition","treason"]},{"arms":[[["coart","old french","timid person"]],[["cöe","old french","tail"]]],"gloss":"tail","meanings":["person lacking courage","line of people"],"note":"The tail image is a likely explanation.","root":["cauda","latin"],"story":"A queue was a tail before it was a line. Coward probably evokes an animal with its tail down.","weak":0,"words":["coward","queue"]},{"arms":[[["egre","old french","sharp, sour"]],[["vinaigre","old french","sour wine"]]],"gloss":"sharp, keen","meanings":["keen to act","acidic liquid for cooking"],"note":"","root":["acer","latin"],"story":"English kept the sharpness of enthusiasm in eager. Vinegar is literally sharp wine.","words":["eager","vinegar"]},{"arms":[[["desco","old italian","table"],["deske","middle english","writing table"]],[["disċ","old english","plate"],["dissh","middle english","bowl or plate"]]],"gloss":"disc, platter","meanings":["table for working","plate or bowl"],"note":"","root":["discus","latin"],"story":"A dish kept the platter. In Italian the flat surface became a table, then a desk.","words":["desk","dish"]},{"arms":[[["campānia","late latin","open country"]],[["campio","medieval latin","fighter"],["champion","old french","combatant"]]],"gloss":"open field","meanings":["sparkling wine","winner of a contest"],"note":"","root":["campus","latin"],"story":"Champagne takes its name from a region of open country. A champion was a fighter out on the field.","words":["champagne","champion"]},{"arms":[[["ynce","old english","inch"],["ynche","middle english","inch"]],[["once","middle french","unit of weight"],["ounce","middle english","unit of weight"]]],"gloss":"one twelfth","meanings":["a twelfth of a foot","a sixteenth of a pound"],"note":"","root":["uncia","latin"],"story":"An inch was a twelfth of a foot. An ounce was a twelfth of a Roman pound.","words":["inch","ounce"]},{"arms":[[],[["canevas","old northern french","hemp cloth"]]],"gloss":"hemp","meanings":["hemp plant","strong woven cloth"],"note":"","root":["cannabis","latin"],"story":"Canvas was once named for the hemp fibres woven into it.","words":["cannabis","canvas"]},{"arms":[[["maneggiare","old italian","handle a horse"]],[["manovrer","old french","work by hand"]]],"gloss":"hand","meanings":["take charge of","dung used as fertilizer"],"note":"","root":["manus","latin"],"story":"One route went through handling horses. The other went through working land by hand, then fertilizing it.","words":["manage","manure"]},{"arms":[[["capital","middle english","principal sum"]],[["capitāle","medieval latin","property, wealth"]]],"gloss":"of the head, principal","meanings":["wealth for investment","domestic bovines"],"note":"","root":["capitālis","latin"],"story":"Both words once described wealth. Cattle narrowed from possessions in general to livestock.","words":["capital","cattle"]},{"arms":[[["napperon","old french","small tablecloth"],["naperoun","middle english","protective cloth"]],[["mappa mundī","medieval latin","map of the world"],["mapamonde","old french","world map"]]],"gloss":"cloth, napkin","meanings":["protective garment","drawing of an area"],"note":"","root":["mappa","latin"],"story":"An apron was a little cloth. A medieval world map was a mappa mundi, a cloth of the world.","words":["apron","map"]},{"arms":[[],[["fouaille","old french","firewood"]]],"gloss":"hearth","meanings":["centre of attention","material burned for heat"],"note":"","root":["focus","latin"],"story":"Fuel fed the hearth. The astronomer Kepler gave its name to a point where rays converge.","words":["focus","fuel"]},{"arms":[[["villāticus","latin","of a farmstead"]],[["villanus","late latin","estate worker"]]],"gloss":"country estate","meanings":["small settlement","wicked character"],"note":"","root":["villa","latin"],"story":"One word named the settlement. The other named a farm worker before social prejudice turned it into an insult.","words":["village","villain"]},{"arms":[[],[["*rabia","vulgar latin","fury"]]],"gloss":"madness, fury","meanings":["viral disease","intense anger"],"note":"","root":["rabiēs","latin"],"story":"French carried the word into English as fury. Medicine borrowed the Latin name for the disease.","words":["rabies","rage"]},{"arms":[[["menu","french","detailed list"]],[["minūta","medieval latin","small division"]]],"gloss":"made small","meanings":["list of dishes","sixty seconds"],"note":"","root":["minūtus","latin"],"story":"A menu was a detailed list. A minute was the first small division of an hour.","words":["menu","minute"]},{"arms":[[["carrāria","late latin","road for carts"]],[["chariot","old french","cart"]]],"gloss":"wagon","meanings":["working life","horse-drawn vehicle"],"note":"","root":["carrus","latin"],"story":"A career once meant a road for vehicles, then a course at speed. A chariot was one of the vehicles.","words":["career","chariot"]},{"arms":[[["adamantem","latin","very hard substance"]],[["adamas","latin","hard stone"]]],"gloss":"unconquerable","meanings":["firm in one’s resolve","hard gemstone"],"note":"","root":["ἀδάμας","ancient greek"],"story":"The hardness of a legendary substance gave us a gemstone and a word for refusing to budge.","words":["adamant","diamond"]},{"arms":[[["banca","italian","bench, banking table"]],[["banchetto","italian","small bench, feast"]]],"gloss":"bench","meanings":["unable to repay debts","large formal meal"],"note":"","root":["*bankiz","proto-germanic"],"story":"A banker worked at a bench. Bankruptcy evokes a broken bench, while a banquet took its name from a little one.","words":["bankrupt","banquet"]},{"arms":[[["puie","middle french","raised seat"]],[]],"gloss":"little foot, base","meanings":["church bench","raised platform"],"note":"","root":["πόδιον","ancient greek"],"story":"A raised platform became a place to sit in church on one branch and a place to stand on the other.","words":["pew","podium"]},{"arms":[[["raençon","old french","payment for release"]],[["redemption","old french","buying back"]]],"gloss":"buying back","meanings":["price for release","act of buying back"],"note":"","root":["redemptio","latin"],"story":"Ransom is the price of getting someone back. Redemption kept the idea of buying back in religion and finance.","words":["ransom","redemption"]},{"arms":[[["genever","dutch","juniper spirit"]],[["junyper","middle english","juniper"]]],"gloss":"juniper","meanings":["juniper-flavoured spirit","evergreen shrub"],"note":"","root":["iūniperus","latin"],"story":"The name of the spirit is a shortened form of a Dutch word for the berry that flavours it.","words":["gin","juniper"]},{"arms":[[["alarme","middle french","call to arms"]],[["armistitium","late latin","halt in fighting"]]],"gloss":"weapons","meanings":["warning of danger","agreement to stop fighting"],"note":"","root":["arma","latin"],"story":"One is a call to arms. The other brings the arms to a standstill.","words":["alarm","armistice"]},{"arms":[[["banchetto","italian","small bench, feast"]],[["benċ","old english","bench"]]],"gloss":"bench","meanings":["large formal meal","long seat"],"note":"","root":["*bankiz","proto-germanic"],"story":"A banquet takes its name from a little bench. The furniture gave its name to the feast.","words":["banquet","bench"]},{"arms":[[["jalous","old french","possessive, envious"]],[["zēlus","late latin","ardour"]]],"gloss":"rivalry, fervour","meanings":["fearful of losing love","great enthusiasm"],"note":"","root":["ζῆλος","ancient greek"],"story":"The same intensity can become devotion to a cause or fear of a rival.","words":["jealous","zeal"]},{"arms":[[["el lagarto","spanish","the lizard"]],[["lusard","anglo-norman","lizard"]]],"gloss":"lizard","meanings":["large crocodilian","scaly reptile"],"note":"Spanish phrase supplied from Etymonline.","root":["lacertus","latin"],"story":"Spanish el lagarto carried its article into English. The first part of alligator is the word for “the”.","words":["alligator","lizard"]},{"arms":[[["carte","old french","sheet, card"]],[["cartello","italian","notice, placard"]]],"gloss":"sheet of paper","meanings":["small stiff paper sheet","group fixing prices"],"note":"","root":["charta","latin"],"story":"A cartel was a written notice or agreement before it was a group acting together. A card kept the paper.","words":["card","cartel"]},{"arms":[[["cland","old irish","offspring"]],[["plante","old english","young plant"]]],"gloss":"shoot, young plant","meanings":["extended family group","living thing such as a fern"],"note":"","root":["planta","latin"],"story":"The Irish branch used a plant shoot as an image for offspring. A clan is a family tree in a word.","words":["clan","plant"]},{"arms":[[["spirituel","old french","of the spirit"]],[["esprit","old french","spirit"]]],"gloss":"breath, spirit","meanings":["of the inner life","elf or fairy"],"note":"","root":["spiritus","latin"],"story":"One branch became an adjective for the unseen. The other turned a spirit into a little supernatural being.","words":["spiritual","sprite"]},{"arms":[[["capitāneus","late latin","leader"]],[["chef","french","head, chief"]]],"gloss":"head","meanings":["leader of a crew","professional cook"],"note":"","root":["caput","latin"],"story":"One person heads a crew. The other heads a kitchen. French chef still means chief.","words":["captain","chef"]},{"arms":[[["contrerole","old french","duplicate register"]],[["rôle","french","part in a play"]]],"gloss":"little roll","meanings":["power to direct","part played by an actor"],"note":"","root":["rotulus","medieval latin"],"story":"A control was a second roll used to check records. A role was the roll carrying an actor’s lines.","words":["control","role"]},{"arms":[[],[["vut","old french","solemn promise"]]],"gloss":"vow, wish","meanings":["formal choice","solemn promise"],"note":"","root":["vōtum","latin"],"story":"A solemn promise and a ballot both express what someone wills.","words":["vote","vow"]},{"arms":[[["scandalum","ecclesiastical latin","cause of offence"]],[["esclandre","old french","disgrace"]]],"gloss":"stumbling block, trap","meanings":["public disgrace","false spoken accusation"],"note":"","root":["σκάνδαλον","ancient greek"],"story":"A literal obstacle became a moral offence. One branch came to mean damaging someone’s reputation.","words":["scandal","slander"]},{"arms":[[["colonnello","italian","commander of a column"],["coronnel","middle french","regimental commander"]],[["columne","old french","pillar"]]],"gloss":"column","meanings":["senior army officer","upright pillar"],"note":"","root":["columna","latin"],"story":"A colonel took his title from the column of troops he commanded.","words":["colonel","column"]},{"arms":[[["fabrique","french","manufacture"]],[["forge","old french","smith’s workshop"]]],"gloss":"workshop, craft","meanings":["woven material","metalworking hearth"],"note":"","root":["fabrica","latin"],"story":"A forge kept the workshop. Fabric moved from the making of things to the material they are made of.","words":["fabric","forge"]},{"arms":[[["biographia","new latin","account of a life"]],[["biopsie","french","examination of tissue"]]],"gloss":"life","meanings":["story of a life","tissue sampling for a test"],"note":"","root":["βίος","ancient greek"],"story":"A biography writes a life. A biopsy examines tissue taken from a living body.","words":["biography","biopsy"]},{"arms":[[["chaos","latin","formless void"]],[["gas","dutch","vapour"]]],"gloss":"gap, void","meanings":["in complete disorder","fluid that fills its container"],"note":"The inspiration for gas is probable.","root":["χάος","ancient greek"],"story":"The chemist who coined gas probably had the Greek word behind chaos in mind.","weak":1,"words":["chaotic","gas"]},{"arms":[[["cartoccio","italian","paper cone"]],[["chartula","latin","small document"]]],"gloss":"sheet of papyrus","meanings":["round of ammunition","formal grant of rights"],"note":"","root":["χάρτης","ancient greek"],"story":"A charter was a document. An early cartridge was a roll of paper holding a charge of gunpowder.","words":["cartridge","charter"]},{"arms":[[["sauce","old french","seasoning"]],[["salsīcia","late latin","salted meat"]]],"gloss":"salted","meanings":["liquid seasoning","seasoned meat in a casing"],"note":"","root":["salsus","latin"],"story":"A sauce seasoned food. A sausage was seasoned meat. Both names remember the salt.","words":["sauce","sausage"]},{"arms":[[["poena","latin","punishment"]],[["poenalis","latin","of punishment"]]],"gloss":"penalty","meanings":["physical suffering","relating to punishment"],"note":"","root":["ποινή","ancient greek"],"story":"A word for punishment took one route into criminal law and another into the feeling of suffering.","words":["pain","penal"]},{"arms":[[["cascata","italian","waterfall"]],[["casualitas","medieval latin","chance event"]]],"gloss":"fall, chance","meanings":["series of falls","person killed or injured"],"note":"","root":["cāsus","latin"],"story":"A cascade is falling water. A casualty was first a chance event, something that befell you.","words":["cascade","casualty"]},{"arms":[[["eschés","old french","game of chess"]],[]],"gloss":"king","meanings":["strategy board game","Persian royal title"],"note":"","root":["شاه","persian"],"story":"The Persian king gave his title to the game built around trapping him.","words":["chess","shah"]},{"arms":[[["grain","old french","seed, grain"]],[["granito","italian","grainy stone"]]],"gloss":"grain","meanings":["seed of a cereal","coarse-grained rock"],"note":"","root":["grānum","latin"],"story":"Look closely at granite. Its name describes those visible grains in the stone.","words":["grain","granite"]},{"arms":[[["tasque","old northern french","levy, assigned work"]],[["taxe","middle french","charge"]]],"gloss":"assess, set a charge","meanings":["job to be done","required payment to a state"],"note":"","root":["taxāre","latin"],"story":"A task was work imposed on someone. A tax was a charge imposed on them.","words":["task","tax"]},{"arms":[[["cage","old french","enclosure"]],[["gaiole","old french","cage, prison"]]],"gloss":"enclosure","meanings":["barred enclosure","place of confinement"],"note":"","root":["cavea","latin"],"story":"A little cage travelled through French and grew into a word for a prison.","words":["cage","jail"]},{"arms":[[["piano","italian","softly, gently"]],[["plain","middle french","flat, level"]]],"gloss":"flat, level","meanings":["keyboard instrument","flat stretch of land"],"note":"","root":["plānus","latin"],"story":"A plain is level land. Italian piano moved from level to gentle, then named the instrument that could play softly and loudly.","words":["piano","plain"]},{"arms":[[["specificus","late latin","of a particular kind"]],[["espice","old french","spice, merchandise"]]],"gloss":"kind, appearance","meanings":["precise, particular","aromatic seasoning"],"note":"","root":["speciēs","latin"],"story":"Specific singles out a kind. Spices were once kinds of merchandise, especially valuable aromatic goods.","words":["specific","spice"]},{"arms":[[["faction","middle french","political group"]],[["facioun","middle english","way of making"]]],"gloss":"making, doing","meanings":["group within a party","popular style"],"note":"","root":["factiō","latin"],"story":"Fashion followed how something is made. Faction followed a group of people acting together.","words":["faction","fashion"]},{"arms":[[["cognitīvus","medieval latin","of knowledge"]],[["cointe","anglo-norman","skilled, clever"]]],"gloss":"known","meanings":["related to thinking","charmingly old-fashioned"],"note":"","root":["cognitus","latin"],"story":"Quaint once suggested skill or cleverness before it came to mean charmingly odd. Cognitive stayed close to knowing.","words":["cognitive","quaint"]},{"arms":[[],[["grief","old french","hardship, sorrow"]]],"gloss":"heavy","meanings":["serious, solemn","deep sorrow"],"note":"","root":["gravis","latin"],"story":"Grave in the sense of serious and grief both carry the weight of something heavy. The burial place has a different history.","words":["grave","grief"]},{"arms":[[["arcata","italian","arched opening"]],[["archier","old french","bowman"]]],"gloss":"bow, arch","meanings":["passage lined with arches","person who shoots a bow"],"note":"","root":["arcus","latin"],"story":"The archer pulls a curved bow. An arcade repeats that curve in a row of arches.","words":["arcade","archer"]},{"arms":[[["cane","old french","reed, stick"]],[["cannone","italian","large tube"]]],"gloss":"reed, tube","meanings":["walking stick","large gun"],"note":"","root":["canna","latin"],"story":"A cannon is, linguistically, a very large hollow cane.","words":["cane","cannon"]},{"arms":[[],[["privé","old french","personal, intimate"]]],"gloss":"personal, set apart","meanings":["personal, secluded","outdoor toilet"],"note":"","root":["prīvātus","latin"],"story":"Privy once meant private. The word also became a discreet way to name the toilet.","words":["private","privy"]},{"arms":[[["mynet","old english","coin"]],[["moneie","old french","coinage"]]],"gloss":"mint, coinage","meanings":["place that makes coins","means of payment"],"note":"","root":["monēta","latin"],"story":"Mint here is the place where coins are made. Money is what comes out of it.","words":["mint","money"]},{"arms":[[["cafetería","spanish","coffeehouse"]],[["caféine","french","caffeine"]]],"gloss":"coffee","meanings":["self-service dining hall","stimulant in coffee"],"note":"","root":["قَهْوَة","arabic"],"story":"A cafeteria began as a coffeehouse. Caffeine was named for the drink’s active ingredient.","words":["cafeteria","caffeine"]},{"arms":[[["futur","old french","yet to come"]],[["φυσική","ancient greek","study of nature"]]],"gloss":"grow, become","meanings":["time yet to come","science of matter and energy"],"note":"","root":["*bʰuH-","proto-indo-european"],"story":"Latin followed the idea of what will be. Greek followed the way things grow into the study of nature.","words":["future","physics"]},{"arms":[[["historia","latin","inquiry, account"]],[["ἰδέα","ancient greek","form, appearance"]]],"gloss":"see, know","meanings":["study of the past","thought or concept"],"note":"","root":["*weyd-","proto-indo-european"],"story":"Greek connected seeing with knowing. One branch became inquiry into the past, the other a form seen by the mind.","words":["history","idea"]},{"arms":[[["douter","old french","hesitate, fear"]],[["twā","old english","two"]]],"gloss":"two","meanings":["uncertainty","one plus one"],"note":"","root":["*dwóh₁","proto-indo-european"],"story":"Doubt preserves the image of being pulled in two directions.","words":["doubt","two"]},{"arms":[[["hlysnan","old english","listen"]],[["hlūd","old english","noisy, audible"]]],"gloss":"hear","meanings":["pay attention to sound","high in volume"],"note":"","root":["*ḱlew-","proto-indo-european"],"story":"One branch names what the ear does. The other describes what makes itself heard.","words":["listen","loud"]},{"arms":[[["centum","latin","hundred"]],[["*hundaradą","proto-germanic","hundred"]]],"gloss":"hundred","meanings":["one hundredth of a dollar","ten times ten"],"note":"","root":["*ḱm̥tóm","proto-indo-european"],"story":"A cent is a hundredth. Hundred arrived through Germanic while cent came through Latin.","words":["cent","hundred"]},{"arms":[[["cartello","italian","placard"]],[["cartone","italian","large sheet of paper"]]],"gloss":"paper","meanings":["group fixing prices","comic drawing"],"note":"","root":["carta","latin"],"story":"A cartel went through a written agreement. A cartoon was a full-size drawing on heavy paper.","words":["cartel","cartoon"]},{"arms":[[["hospital","old french","guesthouse, hospice"]],[["hostel","middle french","inn"]]],"gloss":"relating to guests","meanings":["place for medical care","lodging for travellers"],"note":"","root":["hospitālis","late latin"],"story":"Both started with hospitality. One came to house travellers, the other people who needed care.","words":["hospital","hotel"]},{"arms":[[["fansy","middle english","imagination"]],[["fantasie","old french","imagination"]]],"gloss":"imagination","meanings":["passing desire","imagined situation"],"note":"","root":["φαντασία","ancient greek"],"story":"Fancy is a contraction of fantasy. The short form grew into a taste for something, then a word for elaborate things.","words":["fancy","fantasy"]},{"arms":[[["cuisine","french","cooking, kitchen"]],[["cyċen","old english","cooking room"]]],"gloss":"kitchen","meanings":["style of cooking","room for cooking"],"note":"","root":["*cocīna","vulgar latin"],"story":"Cuisine came through French and took on the sense of a style of cooking. Kitchen kept the room.","words":["cuisine","kitchen"]},{"arms":[[["engagier","old french","bind by a pledge"]],[["wedden","middle english","marry"]]],"gloss":"pledge","meanings":["promise to marry","marry"],"note":"","root":["*wadjōną","proto-germanic"],"story":"An engagement and a wedding both began with giving a pledge.","words":["engage","wed"]},{"arms":[[["aviser","old french","consider, reflect"]],[]],"gloss":"I see","meanings":["give guidance","moving images"],"note":"","root":["videō","latin"],"story":"Advice grew from how things seemed to someone. Video takes its name straight from the Latin for “I see”.","words":["advise","video"]},{"arms":[[],[["loyal","middle french","faithful"]]],"gloss":"lawful","meanings":["permitted by law","faithful to someone"],"note":"","root":["lēgālis","latin"],"story":"Loyalty began as faithfulness to what the law required. Legal kept the connection to law explicit.","words":["legal","loyal"]},{"arms":[[["carier","anglo-norman","transport by cart"]],[["chargier","old french","load a vehicle"]]],"gloss":"wagon","meanings":["transport","load or demand payment"],"note":"","root":["carrus","latin"],"story":"Carry meant transporting something by cart. Charge meant loading the cart. Later, a cost could be a load to bear.","words":["carry","charge"]},{"arms":[[],[["cealc","old english","chalk, lime"]]],"gloss":"lime","meanings":["metallic element","soft white rock"],"note":"","root":["calx","latin"],"story":"The metal calcium owes its name to lime. Chalk took the older route through English.","words":["calcium","chalk"]},{"arms":[[["tempo","italian","time, pace"]],[["tens","old french","time"]]],"gloss":"time","meanings":["speed of music","grammatical time"],"note":"","root":["tempus","latin"],"story":"Music measures time with tempo. Grammar locates an event in time with tense.","words":["tempo","tense"]},{"arms":[[["casse","old northern french","box"]],[["châssis","french","frame"]]],"gloss":"box","meanings":["protective container","supporting frame"],"note":"","root":["capsa","latin"],"story":"A case holds things. A chassis is the frame that holds things together. A legal case has a different origin.","words":["case","chassis"]},{"arms":[[["place","old french","open space"]],[["plaza","spanish","public square"]]],"gloss":"broad street","meanings":["location","public square"],"note":"","root":["πλατεῖα","ancient greek"],"story":"A broad street became a public square in Spanish and a location of almost any kind in English.","words":["place","plaza"]},{"arms":[[["kross","old norse","cross"]],[["crucial","french","decisive"]]],"gloss":"cross","meanings":["two intersecting bars","vitally important"],"note":"","root":["crux","latin"],"story":"A crucial experiment was like a signpost at a crossroads, pointing to which way to go.","words":["cross","crucial"]},{"arms":[[["suer","anglo-norman","follow, pursue"]],[["suite","anglo-norman","following, retinue"]]],"gloss":"follow","meanings":["take legal action","matching set of clothes"],"note":"","root":["sequi","latin"],"story":"To sue was to pursue a claim. A suit could be a following of attendants or a matching set of clothes.","words":["sue","suit"]},{"arms":[[["paralisie","anglo-norman","loss of movement"]],[["paralysis","latin","paralysis"]]],"gloss":"loosening, paralysis","meanings":["impaired muscle control","loss of ability to move"],"note":"","root":["παράλυσις","ancient greek"],"story":"The long medical word passed through French and lost syllables on its way to palsy.","words":["palsy","paralysis"]},{"arms":[[],[["rai","old french","beam of light"]]],"gloss":"rod, spoke, ray","meanings":["centre-to-edge distance","narrow beam of light"],"note":"","root":["radius","latin"],"story":"A radius runs from the centre like a wheel spoke. A ray of light draws much the same line.","words":["radius","ray"]},{"arms":[[["circulus","latin","small ring"]],[]],"gloss":"ring","meanings":["round outline","travelling acrobatic show"],"note":"","root":["circus","latin"],"story":"A circus was a circular arena. Circle came from a diminutive meaning a little ring.","words":["circle","circus"]},{"arms":[[],[["malle","old french","male"]]],"gloss":"male","meanings":["showily masculine","of the male sex"],"note":"","root":["masculus","latin"],"story":"Spanish supplied macho with its associations of exaggerated masculinity. Male took a French route.","words":["macho","male"]},{"arms":[[],[["raison","old french","reckoning, explanation"]]],"gloss":"reckoning","meanings":["proportion","ability to think logically"],"note":"","root":["ratiō","latin"],"story":"A ratio compares quantities. Reason extended the idea of reckoning into thinking things through.","words":["ratio","reason"]},{"arms":[[["māteriālis","late latin","of matter"]],[["matere","middle english","substance"]]],"gloss":"timber, substance","meanings":["stuff used to make things","physical substance"],"note":"","root":["māteria","latin"],"story":"A word for the wood you build with broadened into a word for what anything is made of.","words":["material","matter"]},{"arms":[[["acunte","anglo-norman","reckoning"]],[["computer","french","calculate"]]],"gloss":"reckon, calculate","meanings":["record of transactions","calculate"],"note":"","root":["computō","latin"],"story":"An account told the result of a reckoning. To compute was to do the reckoning.","words":["account","compute"]},{"arms":[[["hǣlþ","old english","well-being"]],[["hāl","old english","sound, unhurt"]]],"gloss":"whole, sound","meanings":["state of well-being","complete, undivided"],"note":"","root":["*hailaz","proto-germanic"],"story":"The old idea behind health was being whole or unharmed.","words":["health","whole"]},{"arms":[[["vocal","middle english","of the voice"]],[["vouel","old french","vowel"]]],"gloss":"of the voice","meanings":["relating to the voice","open speech sound"],"note":"","root":["vōcālis","latin"],"story":"A vowel was a voiced letter. Vocal kept the broader sense of using the voice.","words":["vocal","vowel"]},{"arms":[[["gendre","middle french","kind, class"]],[]],"gloss":"kind, class","meanings":["grammatical category","group of related species"],"note":"","root":["genus","latin"],"story":"Grammar grouped nouns by gender. Biology grouped related species into a genus.","words":["gender","genus"]},{"arms":[[],[["sire","old french","lord"]]],"gloss":"older, elder","meanings":["older in age or rank","respectful form of address"],"note":"","root":["senior","latin"],"story":"An elder became a lord, and a lord’s title became the everyday courtesy sir.","words":["senior","sir"]},{"arms":[[["corporālis","latin","bodily"]],[["cors","old french","body"]]],"gloss":"body","meanings":["relating to the body","dead body"],"note":"","root":["corpus","latin"],"story":"Corporal punishment acts on the body. Corpse narrowed from any body to a dead one.","words":["corporal","corpse"]},{"arms":[[["decimalis","medieval latin","of a tenth"]],[["disme","anglo-norman","tenth part"]]],"gloss":"tenth","meanings":["number in base ten","ten-cent coin"],"note":"","root":["decimus","latin"],"story":"A decimal uses powers of ten. A dime is a tenth of a dollar.","words":["decimal","dime"]},{"arms":[[["cachier","anglo-norman","hunt, capture"]],[["chacier","old french","hunt"]]],"gloss":"try to seize","meanings":["capture","pursue"],"note":"","root":["captō","latin"],"story":"Two French dialects gave English a neat division of labour. You chase first and catch if you succeed.","words":["catch","chase"]},{"arms":[[["sēcūritās","latin","freedom from worry"]],[["seür","old french","safe"]]],"gloss":"free from care","meanings":["protection from danger","certain"],"note":"","root":["sēcūrus","latin"],"story":"One branch named a state of safety. The other moved toward the feeling of certainty.","words":["security","sure"]},{"arms":[[["salsa","spanish","sauce"]],[["sauce","old french","seasoning"]]],"gloss":"salted","meanings":["spicy relish","liquid seasoning"],"note":"","root":["salsus","latin"],"story":"Salsa is simply Spanish for sauce. French gave English the more general word.","words":["salsa","sauce"]},{"arms":[[["estat","anglo-norman","state, condition"]],[]],"gloss":"standing, condition","meanings":["property and possessions","social standing"],"note":"","root":["status","latin"],"story":"Estate once meant a person’s station in life. Status still describes where someone stands.","words":["estate","status"]},{"arms":[[["canal","old french","pipe, channel"]],[["chanel","old french","watercourse"]]],"gloss":"pipe, watercourse","meanings":["artificial waterway","passage for water"],"note":"","root":["canālis","latin"],"story":"French gave English two routes for water. Canal usually means a built waterway, while a channel can occur naturally.","words":["canal","channel"]},{"arms":[[["appretiatus","late latin","valued, appraised"]],[["pris","old french","value, price"]]],"gloss":"value, price","meanings":["recognize the worth of","amount charged"],"note":"","root":["pretium","latin"],"story":"To appreciate something was to put a value on it. Price names the value assigned.","words":["appreciate","price"]},{"arms":[[["cōc","old english","cook"]],[["cyċen","old english","cooking room"]]],"gloss":"cook, ripen","meanings":["person who prepares food","room for cooking"],"note":"","root":["*pekʷ-","proto-indo-european"],"story":"The cook and the kitchen followed different paths from the same ancient verb.","words":["cook","kitchen"]},{"arms":[[],[["son","old french","sound"]]],"gloss":"sound","meanings":["relating to sound","something heard"],"note":"","root":["sonus","latin"],"story":"Sonic took a learned route. Sound came through French. The adjective meaning healthy is unrelated.","words":["sonic","sound"]},{"arms":[[["degré","old french","step, rank"]],[["grade","french","rank"]]],"gloss":"step","meanings":["level on a scale","level or mark"],"note":"","root":["gradus","latin"],"story":"A degree can mark a step on a scale. A grade can mark a step through school.","words":["degree","grade"]},{"arms":[[["pas","anglo-norman","step"]],[["passer","old french","go past"]]],"gloss":"step","meanings":["single step","go beyond"],"note":"","root":["passus","latin"],"story":"A pace is a step. To pass was to move along by taking steps.","words":["pace","pass"]},{"arms":[[],[["warrantie","anglo-norman","guarantee"]]],"gloss":"protection, assurance","meanings":["formal assurance","promise to repair defects"],"note":"","root":["guarantie","old french"],"story":"Different French forms of the same promise left English with both a guarantee and a warranty.","words":["guarantee","warranty"]},{"arms":[[["adrecier","old french","set straight"]],[]],"gloss":"straight, directed","meanings":["destination for mail","guide or point the way"],"note":"","root":["dīrectus","latin"],"story":"To address was to set straight or direct. An address tells a letter where to go.","words":["address","direct"]},{"arms":[[["vailant","old french","brave, worthy"]],[["valoir","old french","be worth"]]],"gloss":"be strong, be worth","meanings":["brave","estimate of worth"],"note":"","root":["valēre","latin"],"story":"One branch measured strength in courage. The other measured what something was worth.","words":["valiant","valuation"]},{"arms":[[["cappuccio","italian","hood"],["cappuccino","italian","Capuchin friar"]],[["*excappāre","vulgar latin","slip out of a cloak"],["escaper","old northern french","get away"]]],"gloss":"cloak","meanings":["foamy espresso drink","get away"],"note":"The colour comparison is a likely explanation for the drink’s name.","root":["cappa","late latin"],"story":"A cappuccino takes its name from hooded friars, probably because of its colour. To escape was to slip out of a cloak someone had grabbed.","weak":0,"words":["cappuccino","escape"]},{"arms":[[["craie","french","chalk"],["crayon","french","chalk pencil"]],[["crētāceus","latin","chalk-like"]]],"gloss":"chalk","meanings":["coloured drawing stick","age of great chalk deposits"],"note":"","root":["creta","latin"],"story":"Chalk gave a drawing tool its name. Vast beds of the same material gave a geological period its name.","words":["crayon","Cretaceous"]},{"arms":[[["cifre","middle english","zero"]],[["zephirum","medieval latin","zero"],["zero","italian","zero"]]],"gloss":"empty, zero","meanings":["system for encoding text","number representing none"],"note":"","root":["صِفْر","arabic"],"story":"One Arabic word for zero reached Europe twice. Cipher went on to mean a system for writing secret messages.","words":["cipher","zero"]},{"arms":[[["gote","old french","drop, joint disease"]],[["goutiere","old french","rain channel"]]],"gloss":"drop","meanings":["painful joint disease","channel for rainwater"],"note":"","root":["gutta","latin"],"story":"Gutters catch falling drops. Medieval physicians imagined that drops of bodily fluid seeped into joints and caused gout.","words":["gout","gutter"]},{"arms":[[["solo","italian","alone"]],[["solein","middle english","solitary"]]],"gloss":"alone","meanings":["piece for one performer","gloomy and withdrawn"],"note":"","root":["sōlus","latin"],"story":"A solo puts one performer in the spotlight. Sullen took a turn from solitary to unfriendly.","words":["solo","sullen"]},{"arms":[[["faon","old french","young animal"]],[]],"gloss":"offspring","meanings":["young deer","unborn developing mammal"],"note":"","root":["fētus","latin"],"story":"Fawn once meant a young animal of any kind. English gradually reserved it for young deer.","words":["fawn","fetus"]},{"arms":[[],[["īris","latin","rainbow"]]],"gloss":"rainbow","meanings":["dense metallic element","coloured ring of the eye"],"note":"","root":["ἶρις","ancient greek"],"story":"The coloured part of the eye recalls a rainbow. The chemist who named iridium was struck by the colours of its solutions.","words":["iridium","iris"]},{"arms":[[],[["grotta","italian","cave"]]],"gloss":"vaulted chamber","meanings":["burial chamber","small cave"],"note":"","root":["crypta","latin"],"story":"One underground chamber came to house the dead. Its Italian cousin became a picturesque cave.","words":["crypt","grotto"]},{"arms":[[["saccharum","new latin","sugar"]],[["سُكَّر","arabic","sugar"]]],"gloss":"gravel, sugar crystals","meanings":["excessively sweet","sweet crystalline substance"],"note":"","root":["शर्करा","sanskrit"],"story":"The Sanskrit word could mean gravel or sugar. The adjective saccharine still suggests a little too much sweetness.","words":["saccharine","sugar"]},{"arms":[[["sonetto","italian","little song"]],[["son","old french","sound"]]],"gloss":"sound","meanings":["fourteen-line poem","something heard"],"note":"","root":["sonus","latin"],"story":"The Italian sonetto was a little song. A sonnet keeps the music in its metre and rhyme.","words":["sonnet","sound"]},{"arms":[[],[["foyer","french","hearth, gathering place"]]],"gloss":"hearth","meanings":["centre of attention","entrance hall"],"note":"","root":["focus","latin"],"story":"French foyer once meant the hearth where people gathered for warmth. The name followed the gathering into the theatre lobby.","words":["focus","foyer"]},{"arms":[[["échelon","french","rung, step"]],[]],"gloss":"ladder","meanings":["level in a hierarchy","sequence of musical notes"],"note":"","root":["scāla","latin"],"story":"An echelon was a rung on a ladder. A musical scale climbs step by step.","words":["echelon","scale"]},{"arms":[[],[["rosa","latin","rose"]]],"gloss":"rose","meanings":["silvery metal","fragrant flower"],"note":"","root":["ῥόδον","ancient greek"],"story":"The chemist William Wollaston named rhodium after the rosy colour of one of its salts.","words":["rhodium","rose"]},{"arms":[[["armada","spanish","fleet"]],[["armee","old french","armed force"]]],"gloss":"armed force","meanings":["fleet of warships","land fighting force"],"note":"","root":["armāta","medieval latin"],"story":"Spanish sent its armed force to sea. The French branch gave English a name for troops on land.","words":["armada","army"]},{"arms":[[["sċip","old english","ship"]],[["esquif","middle french","small boat"]]],"gloss":"ship","meanings":["large vessel","small open boat"],"note":"","root":["*skipą","proto-germanic"],"story":"Ship stayed in English. A relative travelled through French and returned as a much smaller vessel.","words":["ship","skiff"]},{"arms":[[["fīlāmentum","medieval latin","thread"]],[["fil","old french","thread"]]],"gloss":"thread","meanings":["stringlike fibre","collection of documents"],"note":"","root":["fīlum","latin"],"story":"A filament still looks like thread. A file once kept papers together by stringing them on one.","words":["filament","file"]},{"arms":[[["coigne","old french","wedge, stamp"]],[["cuneifōrmis","new latin","wedge-shaped"]]],"gloss":"wedge","meanings":["piece of metal money","wedge-shaped writing"],"note":"","root":["cuneus","latin"],"story":"A wedge became a die for stamping money. In cuneiform, a reed pressed wedge-shaped marks into clay.","words":["coin","cuneiform"]},{"arms":[[["paprika","hungarian","pepper"]],[["piper","old english","pepper"]]],"gloss":"pepper","meanings":["ground dried red pepper","pungent seasoning"],"note":"","root":["piper","latin"],"story":"Paprika reached English through Hungarian. Pepper had arrived centuries earlier, long before Europeans tasted American peppers.","words":["paprika","pepper"]},{"arms":[[["étude","french","study"]],[["studio","italian","study, workroom"]]],"gloss":"study, devotion","meanings":["practice piece for music","artist’s workroom"],"note":"","root":["studium","latin"],"story":"A musician practises a study. An artist works in a study. French and Italian gave English a word for each.","words":["étude","studio"]},{"arms":[[["las","old french","cord, snare"]],[["lazo","spanish","loop, tie"]]],"gloss":"snare, noose","meanings":["cord for fastening","rope with a sliding loop"],"note":"","root":["*laceum","vulgar latin"],"story":"A lace fastens a shoe. A lasso catches an animal. Both make use of a loop.","words":["lace","lasso"]},{"arms":[[["plūme","old english","plum"]],[["prune","old french","plum"]]],"gloss":"plum","meanings":["juicy stone fruit","dried plum"],"note":"","root":["prūnum","latin"],"story":"French prune still means a fresh plum. English kept the French word for the dried fruit.","words":["plum","prune"]},{"arms":[[["pitance","old french","allowance of food"]],[["pité","anglo-norman","compassion"]]],"gloss":"duty, compassion","meanings":["very small payment","sympathy for suffering"],"note":"","root":["pietās","latin"],"story":"A pittance was once a charitable allowance of food. The word came to suggest how little someone received.","words":["pittance","pity"]},{"arms":[[["cras","old french","thick, coarse"]],[["graisse","old french","fat"]]],"gloss":"thick, fat","meanings":["grossly insensitive","oily fat"],"note":"","root":["crassus","latin"],"story":"Crass moved from physical thickness to a lack of sensitivity. Grease kept the fatty sense.","words":["crass","grease"]},{"arms":[[["crêpe","french","thin pancake"]],[["crisp","old english","curly"]]],"gloss":"curled, wrinkled","meanings":["thin pancake","firm and crunchy"],"note":"","root":["crispus","latin"],"story":"Think of the rippled edge of a thin pancake. Crisp once described curls before it described a satisfying crunch.","words":["crêpe","crisp"]},{"arms":[[["peregrin","middle english","foreign, wandering"]],[["pelegrin","old french","traveller"]]],"gloss":"foreigner, traveller","meanings":["type of falcon","religious traveller"],"note":"","root":["peregrīnus","latin"],"story":"A pilgrim travels to a sacred place. The peregrine falcon bears an old name for a wanderer.","words":["peregrine","pilgrim"]},{"arms":[[["œuvre","french","work"]],[["opera","italian","work, musical drama"]]],"gloss":"work, effort","meanings":["artist’s collected work","drama set to music"],"note":"","root":["opera","latin"],"story":"One artist’s entire output is an oeuvre. An opera is a work that brings many artists together.","words":["oeuvre","opera"]},{"arms":[[["paper","anglo-norman","writing paper"]],[["papirus","middle english","papyrus plant"]]],"gloss":"papyrus, writing material","meanings":["sheet made from fibres","plant used for writing sheets"],"note":"","root":["papȳrus","latin"],"story":"The name of a writing surface made from plant strips survived a change to sheets made from pulped fibres.","words":["paper","papyrus"]},{"arms":[[],[["povre","middle english","poor"]]],"gloss":"poor","meanings":["person living in poverty","having little money"],"note":"","root":["pauper","latin"],"story":"Poor travelled through French. Pauper was taken directly from Latin, especially in the language of law.","words":["pauper","poor"]},{"arms":[[["ġēar","old english","year"]],[["ġeāra","old english","years ago"]]],"gloss":"year","meanings":["twelve months","time long past"],"note":"","root":["*jērą","proto-germanic"],"story":"The Old English expression for years ago survives in stories about the days of yore.","words":["year","yore"]},{"arms":[[["esvuidier","old french","empty out"]],[]],"gloss":"empty","meanings":["keep away from","lacking thought"],"note":"","root":["vacuus","latin"],"story":"Avoid once meant clearing something out. Vacuous took the idea of emptiness into the mind.","words":["avoid","vacuous"]}],
+  $ = (s) => document.querySelector(s),
+  num = (i) => String(i + 1).padStart(3, "0"),
+  lang = (s) => s.replace(/\b[a-z]/g, (v) => v.toUpperCase()),
+  ink = "#173f36",
+  rust = "#a44221";
+let i = 0,
+  guess = false;
+function diagram(o) {
+  let n = Math.max(...o.arms.map((a) => a.length)),
+    end = 231 + n * 174,
+    H = end + 169;
+  let svg =
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 ' +
+    H +
+    '" width="620" height="' +
+    H +
+    '" style="height:auto" role="img" aria-label="' +
+    o.words.join(" and ") +
+    " share " +
+    o.root[0] +
+    '"><rect width="100%" height="100%" fill="#f8f5eb"/>';
+  function t(x, y, s, z, col = ink, style = "") {
+    svg +=
+      '<text x="' +
+      x +
+      '" y="' +
+      y +
+      '" text-anchor="middle" font-family="Georgia,serif" font-size="' +
+      z +
+      '" fill="' +
+      col +
+      '" ' +
+      style +
+      ">" +
+      s +
+      "</text>";
+  }
+  function tag(x, y, s) {
+    t(
+      x,
+      y,
+      lang(s),
+      20,
+      "#506759",
+      'style="font-family:Arial,sans-serif;letter-spacing:.4px"',
+    );
+  }
+  tag(310, 29, o.root[1]);
+  t(310, 84, o.root[0], 44, ink, 'font-weight="bold"');
+  t(310, 125, "“" + o.gloss + "”", 26, rust, 'font-style="italic"');
+  o.arms.forEach((a, j) => {
+    let x = j ? 465 : 155,
+      top = 125;
+    function link(y, first) {
+      let path = first
+        ? "M310 142 Q310 155 " + (j ? 350 : 270) + " 162 L" + x + " 185 V" + y
+        : "M" + x + " " + top + " V" + y;
+      svg +=
+        '<path d="' +
+        path +
+        '" stroke="#698073" stroke-width="1.6" fill="none" ' +
+        ((i === 100 ? y === end - 28 : first) && o.weak === j
+          ? 'stroke-dasharray="6 5"'
+          : "") +
+        '/><path fill="#698073" d="M' +
+        (x - 4) +
+        " " +
+        (y - 5) +
+        'h8l-4 8Z"/>';
+    }
+    function meaning(y, s) {
+      let lines = [""];
+      for (let word of s.split(" ")) {
+        let k = lines.length - 1,
+          v = (lines[k] + " " + word).trim();
+        if (v.length > 21 && lines[k]) lines.push(word);
+        else lines[k] = v;
+      }
+      lines.forEach((line, k) =>
+        t(
+          x,
+          y + k * 30,
+          line,
+          24,
+          "#3f554a",
+          'font-style="italic" class="meaning"',
+        ),
+      );
+      return y + (lines.length - 1) * 27 + 11;
+    }
+    a.forEach(([w, l, m], k) => {
+      let y = 227 + k * 174 + (n - a.length) * 87;
+      link(y - 28, !k);
+      tag(x, y, l);
+      t(x, y + 40, w, l === "arabic" ? 27 : 32, ink, 'font-weight="bold"');
+      top = meaning(y + 76, m);
+    });
+    link(end - 28, !a.length);
+    tag(x, end, "English");
+    t(
+      x,
+      end + 43,
+      o.words[j],
+      Math.min(40, 445 / o.words[j].length),
+      rust,
+      'font-weight="bold"',
+    );
+    meaning(end + 82, o.meanings[j]);
+  });
+  t(
+    310,
+    H - 10,
+    "Kindred  ·  " + num(i) + "   /   Wiktionary contributors  ·  CC BY-SA 4.0",
+    13,
+    "#607668",
+  );
+  return svg + "</svg>";
+}
+function clean(s) {
+  return s
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase();
+}
+function list() {
+  let s = clean($("#find").value);
+  $("#rows").innerHTML =
+    data
+      .map((o, k) =>
+        clean(num(k) + " " + JSON.stringify(o)).includes(s)
+          ? '<button data-i="' +
+            k +
+            '" class="' +
+            (i === k ? "active" : "") +
+            '"><small>' +
+            num(k) +
+            "</small>" +
+            o.words.join(" &amp; ") +
+            "</button>"
+          : "",
+      )
+      .join("") || "No matching pairs";
+}
+function show(k, hide = guess) {
+  i = (Math.trunc(k) + data.length) % data.length;
+  let o = data[i];
+  $("#count").textContent = "Pair " + num(i) + " / " + data.length;
+  $("#art").innerHTML = diagram(o);
+  $("#story").textContent = o.story;
+  $("#note").textContent = o.note;
+  $("#answer").hidden = hide;
+  $("#quiz").hidden = !hide;
+  $("h1").textContent = o.words.join(" & ");
+  $("#mode").textContent = guess ? "Read mode" : "Guess first";
+  $("#links").innerHTML = [
+    "https://en.wiktionary.org/wiki/",
+    "https://www.etymonline.com/word/",
+  ]
+    .map(
+      (u, j) =>
+        (j ? "Compare" : "Wiktionary") +
+        " · " +
+        o.words
+          .map(
+            (w) =>
+              '<a href="' +
+              u +
+              w +
+              '" target="_blank" rel="noopener">' +
+              w +
+              "</a>",
+          )
+          .join(" / "),
+    )
+    .join("<br>");
+  list();
+  let b = $(".active");
+  if (b) $("#rows").scrollTop = b.offsetTop - $("#rows").offsetTop - 100;
+}
+$("#new").onclick = () => {
+  $("#find").value = "";
+  $("aside").classList.remove("open");
+  show(100);
+};
+$("#rows").onclick = (e) => {
+  let b = e.target.closest("button");
+  if (b) {
+    $("aside").classList.remove("open");
+    show(+b.dataset.i);
+  }
+};
+$("#browse").onclick = () => $("aside").classList.toggle("open");
+$("#find").oninput = list;
+$("#prev").onclick = () => show(i - 1);
+$("#next").onclick = () => show(i + 1);
+$("#random").onclick = () =>
+  show(i + 1 + Math.floor(Math.random() * (data.length - 1)));
+$("#mode").onclick = () => {
+  guess = !guess;
+  show(i);
+};
+$("#reveal").onclick = () => show(i, false);
+$("#save").onclick = () => {
+  let a = document.createElement("a");
+  a.download = data[i].words.join("-") + ".svg";
+  a.href = URL.createObjectURL(
+    new Blob([diagram(data[i])], { type: "image/svg+xml" }),
+  );
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+};
+document.onkeydown = (e) => {
+  if (["INPUT", "SELECT"].includes(e.target.tagName)) return;
+  if (document.body.classList.contains("view")) {
+    if (e.key === "ArrowLeft") initTree(family - 1);
+    if (e.key === "ArrowRight") initTree(family + 1);
+    return;
+  }
+  if (e.key === "ArrowRight") show(i + 1);
+  if (e.key === "ArrowLeft") show(i - 1);
+};
+show(Math.max(0, parseInt(location.hash.slice(1), 10) - 1 || 0));
+const families = [{"l":"Proto-Indo-European","w":"*weyd-","m":"see, know","c":[{"l":"Latin","w":"vidēre","m":"to see","c":[{"l":"Latin","w":"invidēre","m":"look at with ill will","c":[{"l":"Latin","w":"invidia","m":"jealousy","c":[{"l":"Old French","w":"envie","m":"envy, desire","c":[{"l":"English","w":"envy","m":"want what another has","c":[]}]}]}],"note":"In- directs the gaze at someone, here with ill will."},{"l":"Latin","w":"prōvidēre","m":"look ahead, prepare","c":[{"l":"Middle English","w":"providen","m":"arrange in advance","c":[{"l":"English","w":"provide","m":"supply what is needed","c":[]}]}],"note":"Prō- adds the idea of looking ahead."},{"l":"Latin","w":"videō","m":"I see","c":[{"l":"English","w":"video","m":"moving images","c":[],"note":"A Latin verb became a modern name for the visual part of a broadcast."}],"note":"The ending -ō marks the speaker as the one seeing."}]},{"l":"Proto-Indo-European","w":"*wéydtōr","m":"knower","note":"The suffix *-tōr names the person doing the action.","c":[{"l":"Proto-Hellenic","w":"*wístōr","m":"one who knows","note":"The root vowel varies. Before t, the dental d became s.","c":[{"l":"Ancient Greek","w":"ἵστωρ","m":"one who knows","c":[{"l":"Ancient Greek","w":"ἱστορία","m":"knowledge by inquiry","c":[{"l":"Latin","w":"historia","m":"account of events","c":[{"l":"Old French","w":"estoire","m":"chronicle, tale","c":[{"l":"English","w":"history","m":"study of the past","c":[],"note":"English later favoured the learned spelling with h."},{"l":"English","w":"story","m":"a narrative","c":[],"note":"A shorter form kept the broader sense of a tale."}],"note":"Old French lost the initial h in speech."}],"note":"Latin borrowed the Greek word for inquiry and its results."}],"note":"The ending -ía makes an activity noun. Knowledge comes from inquiry."}],"note":"Many dialects lost initial w. Both ístōr and hístōr occur."}]}]},{"l":"Ancient Greek","w":"ἰδεῖν","m":"to see","c":[{"l":"Ancient Greek","w":"ἰδέα","m":"appearance, form","c":[{"l":"Latin","w":"idea","m":"archetype","c":[{"l":"English","w":"idea","m":"thought or concept","c":[],"note":"A visible form became a form in the mind."}],"note":"A visible form became a form in the mind."}]}]},{"l":"Old English","w":"wit","m":"understanding","c":[{"l":"English","w":"wit","m":"quick intelligence","c":[]},{"l":"Old English","w":"witnes","m":"knowledge, testimony","c":[{"l":"English","w":"witness","m":"one who saw an event","c":[]}],"note":"The suffix -ness formed a noun for having knowledge."}]}],"story":"How did seeing become history? A knower became an investigator. The Greek name for inquiry came to mean an account of what the investigator learned.","sources":["*wéydtōr","ἵστωρ"],"score":83.864,"hits":["history","idea","story","wit"]},{"l":"Proto-Indo-European","w":"*bʰer-","m":"carry, bear","c":[{"l":"Latin","w":"ferre","m":"to carry","c":[{"l":"Latin","w":"sufferre","m":"bear up, endure","c":[{"l":"Old French","w":"sofrir","m":"put up with","c":[{"l":"English","w":"suffer","m":"undergo pain","c":[]}]}],"note":"Sub- means under. Its b assimilated to the following f."},{"l":"Latin","w":"offerre","m":"bring forward","c":[{"l":"Old English","w":"offrian","m":"present a sacrifice","c":[{"l":"English","w":"offer","m":"present for acceptance","c":[]}]}],"note":"Ob- means towards. The consonants merged into ff."},{"l":"Latin","w":"fertilis","m":"bearing abundantly","c":[{"l":"Old French","w":"fertil","m":"fruitful","c":[{"l":"English","w":"fertile","m":"able to produce","c":[]}]}]}],"note":"The older initial sound *bʰ became f in Latin."},{"l":"Ancient Greek","w":"φέρειν","m":"to carry","c":[{"l":"Ancient Greek","w":"μεταφορά","m":"transfer of meaning","c":[{"l":"Latin","w":"metaphora","m":"a figurative transfer","c":[{"l":"English","w":"metaphor","m":"figure of speech","c":[]}]}],"note":"Meta- adds the notion of carrying across."},{"l":"Ancient Greek","w":"εὔφορος","m":"easy to bear","c":[{"l":"Ancient Greek","w":"εὐφορία","m":"ease of bearing","c":[{"l":"Medical Latin","w":"euphoria","m":"feeling of well-being","c":[{"l":"English","w":"euphoria","m":"intense happiness","c":[]}]}],"note":"The adjective became a noun for ease of bearing."}],"note":"Eu- means well. A burden can be borne easily."},{"l":"Ancient Greek","w":"φωσφόρος","m":"bringing light","c":[{"l":"Latin","w":"phosphorus","m":"morning star","c":[{"l":"English","w":"phosphorus","m":"a chemical element","c":[]}]}],"note":"The first element means light."}],"note":"The same *bʰ became Greek φ, originally an aspirated p."},{"l":"Proto-Germanic","w":"*beraną","m":"carry, give birth","c":[{"l":"Old English","w":"beran","m":"carry, endure","c":[{"l":"English","w":"bear","m":"carry or tolerate","c":[]}]},{"l":"Old English","w":"byrðen","m":"load, duty","c":[{"l":"English","w":"burden","m":"a load or obligation","c":[],"note":"The thing carried could also be a duty."}]}],"note":"Germanic continued the older initial *bʰ as b."}],"story":"A metaphor carries meaning across. Euphoria once meant being able to bear something easily. Suffering is also a kind of bearing.","score":80.49,"hits":["burden","offer","suffer"]},{"w":"*bʰuH-","l":"Proto-Indo-European","m":"grow or become","c":[{"w":"φύειν","l":"Ancient Greek","m":"grow","c":[{"w":"φύσις","l":"Ancient Greek","m":"nature","c":[{"w":"physics","l":"English","m":"science of matter","c":[],"note":"From the study of nature"},{"w":"physical","l":"English","m":"relating to matter","c":[],"note":""}],"note":""}],"note":""},{"w":"futūrus","l":"Latin","m":"going to be","c":[{"w":"future","l":"English","m":"time to come","c":[],"note":""}],"note":""},{"w":"bēon","l":"Old English","m":"exist","c":[{"w":"be","l":"English","m":"exist","c":[],"note":""}],"note":""}],"note":"","story":"Physics followed what grows. Future followed what will become.","score":77.555,"hits":["future","physics"]},{"w":"*h₃okʷ-","l":"Proto-Indo-European","m":"see","c":[{"w":"auga","l":"Old Norse","m":"eye","c":[{"w":"vindauga","l":"Old Norse","m":"wind eye","c":[{"w":"window","l":"English","m":"glazed opening","c":[],"note":"An opening for wind and sight"}],"note":""}],"note":""},{"l":"Proto-Germanic","w":"*augô","m":"eye","note":"","c":[{"w":"ēage","l":"Old English","m":"eye","c":[{"w":"eye","l":"English","m":"organ of sight","c":[],"note":""}],"note":""}]},{"w":"ὄψις","l":"Ancient Greek","m":"sight","c":[{"w":"αὐτοψία","l":"Ancient Greek","m":"seeing for oneself","c":[{"w":"autopsy","l":"English","m":"examination after death","c":[],"note":"Direct observation became medical examination"}],"note":""}],"note":""},{"w":"oculus","l":"Latin","m":"eye","c":[{"w":"ocular","l":"English","m":"of the eye","c":[],"note":""}],"note":""}],"note":"","story":"A window was a wind-eye. An autopsy meant seeing something for yourself.","score":77.435,"hits":["eye"]},{"w":"*h₃reǵ-","l":"Proto-Indo-European","m":"straighten or rule","c":[{"w":"regere","l":"Latin","m":"direct","c":[{"w":"rēgula","l":"Latin","m":"straight stick","c":[{"w":"reule","l":"Old French","m":"standard","c":[{"w":"rule","l":"English","m":"standard or instruction","c":[],"note":""}],"note":""}],"note":""},{"w":"dīrectus","l":"Latin","m":"straight","c":[{"w":"drecier","l":"Old French","m":"straighten","c":[{"w":"dress","l":"English","m":"put on clothes","c":[],"note":"Arranging things narrowed to clothing"}],"note":""}],"note":""}],"note":""},{"w":"rēx","l":"Latin","m":"king","c":[{"w":"rēgālis","l":"Latin","m":"royal","c":[{"w":"roial","l":"Old French","m":"kingly","c":[{"w":"royal","l":"English","m":"relating to a monarch","c":[],"note":""}],"note":""}],"note":""}],"note":""},{"w":"riht","l":"Old English","m":"straight or correct","c":[{"w":"right","l":"English","m":"correct","c":[],"note":""}],"note":""}],"note":"","story":"A ruler draws a straight line. A ruler can also govern a country.","score":76.906,"hits":["dress"]},{"w":"*sed-","l":"Proto-Indo-European","m":"sit","c":[{"w":"ἕδρα","l":"Ancient Greek","m":"seat","c":[{"w":"καθέδρα","l":"Ancient Greek","m":"chair","c":[{"w":"cathedra","l":"Latin","m":"bishop’s seat","c":[{"w":"cathedral","l":"English","m":"bishop’s church","c":[],"note":"The church housing that seat"},{"w":"chair","l":"English","m":"seat","c":[],"note":"Through French chaire"}],"note":""}],"note":"Kata- adds the sense of sitting down"}],"note":""},{"w":"sedēre","l":"Latin","m":"sit","c":[{"w":"sessiō","l":"Latin","m":"sitting","c":[{"w":"session","l":"English","m":"period of business","c":[],"note":"A sitting came to mean the business done while seated."}],"note":""}],"note":""},{"l":"Proto-Germanic","w":"*sitjaną","m":"sit","note":"","c":[{"w":"sittan","l":"Old English","m":"sit","c":[{"w":"sit","l":"English","m":"rest on a seat","c":[],"note":""}],"note":""}]}],"note":"","story":"A cathedral takes its name from a chair. A session was a sitting.","score":76.391,"hits":["sit"]},{"l":"Proto-Indo-European","w":"*ǵenh₁-","m":"give birth, produce","c":[{"l":"Latin","w":"ingenium","m":"inborn ability","c":[{"l":"Old French","w":"engin","m":"skill, device","c":[{"l":"English","w":"engine","m":"machine producing power","c":[],"note":"A clever invention came to mean a particular kind of machine."}]},{"l":"Old French","w":"engigneor","m":"maker of war machines","c":[{"l":"English","w":"engineer","m":"designer of systems","c":[]}]}]},{"l":"Latin","w":"genius","m":"guardian spirit at birth","c":[{"l":"English","w":"genius","m":"exceptional talent","c":[],"note":"A spirit linked to birth gave way to inborn talent."}],"note":"A spirit linked to birth gave way to inborn talent."},{"l":"Latin","w":"genus","m":"birth, kind, family","c":[{"l":"Old French","w":"gendre","m":"kind, class","c":[{"l":"English","w":"gender","m":"grammatical category","c":[]}]},{"l":"French","w":"genre","m":"kind, style","c":[{"l":"English","w":"genre","m":"category of art","c":[]}]},{"l":"English","w":"genus","m":"group of related species","c":[]}]},{"l":"Ancient Greek","w":"-γενής","m":"born of, produced","c":[{"l":"French","w":"-gène","m":"producing","c":[{"l":"French","w":"hydrogène","m":"water former","c":[{"l":"English","w":"hydrogen","m":"lightest element","c":[]}],"note":"Hydro- means water. Burning hydrogen produces water."},{"l":"French","w":"oxygène","m":"acid former","c":[{"l":"English","w":"oxygen","m":"gas used in respiration","c":[]}],"note":"Chemists once thought oxygen made every acid."}],"note":"French scientists used the ending to name producers."}]},{"l":"Old English","w":"cynn","m":"family, kind","c":[{"l":"English","w":"kin","m":"one’s relatives","c":[]}]}],"story":"An engine was once a clever invention. Genius was a spirit present from birth. The same root reached chemistry in names for things that produce something.","score":75.626,"hits":["engineer","gender","genius","genre","genus"]},{"w":"*pṓds","l":"Proto-Indo-European","m":"foot","c":[{"w":"πούς","l":"Ancient Greek","m":"foot","c":[{"w":"πόδιον","l":"Ancient Greek","m":"little foot","c":[{"w":"podium","l":"Latin","m":"base","c":[{"w":"podium","l":"English","m":"raised platform","c":[],"note":""},{"w":"pew","l":"English","m":"church bench","c":[],"note":"Through French puie for a raised seat"}],"note":""}],"note":""}],"note":""},{"w":"pēs","l":"Latin","m":"foot","c":[{"w":"pedester","l":"Latin","m":"on foot","c":[{"w":"pedestrian","l":"English","m":"person walking","c":[],"note":""}],"note":""}],"note":""},{"l":"Proto-Germanic","w":"*fōts","m":"foot","note":"Initial *p became f in Germanic. Compare Latin pēs.","c":[{"w":"fōt","l":"Old English","m":"foot","c":[{"w":"foot","l":"English","m":"part of the leg","c":[],"note":""}],"note":""}]}],"note":"","story":"A pedestrian walks on feet. A podium was originally a little foot or base.","score":74.991,"hits":["foot"]},{"w":"*wenh₁-","l":"Proto-Indo-European","m":"desire","c":[{"w":"venēnum","l":"Latin","m":"potion or poison","c":[{"w":"venim","l":"Old French","m":"poison","c":[{"w":"venom","l":"English","m":"animal toxin","c":[],"note":""}],"note":""}],"note":""},{"w":"Venus","l":"Latin","m":"goddess of love","c":[{"w":"venereal","l":"English","m":"linked to sex","c":[],"note":"Named after the goddess"}],"note":""},{"w":"winnan","l":"Old English","m":"strive","c":[{"w":"win","l":"English","m":"succeed","c":[],"note":""}],"note":""},{"w":"wȳsċan","l":"Old English","m":"desire","c":[{"w":"wish","l":"English","m":"desire","c":[],"note":""}],"note":""}],"note":"","story":"A love potion could also be a poison. Latin left both ideas in one word.","score":74.904,"hits":["venom","win","wish"]},{"w":"*seh₁-","l":"Proto-Indo-European","m":"sow","c":[{"w":"serere","l":"Latin","m":"sow","c":[{"w":"satiō","l":"Latin","m":"sowing","c":[{"w":"saison","l":"Old French","m":"time for sowing","c":[{"w":"season","l":"English","m":"part of the year","c":[],"note":"One agricultural time became any regular period"}],"note":""}],"note":""}],"note":""},{"w":"sēmen","l":"Latin","m":"seed","c":[{"w":"sēminārium","l":"Latin","m":"seed plot","c":[{"w":"seminary","l":"English","m":"training college","c":[],"note":"A nursery for young scholars"}],"note":""}],"note":""},{"w":"sāwan","l":"Old English","m":"scatter seed","c":[{"w":"sow","l":"English","m":"plant seed","c":[],"note":""}],"note":""},{"w":"sǣd","l":"Old English","m":"seed","c":[{"w":"seed","l":"English","m":"plant embryo","c":[],"note":""}],"note":""}],"note":"","story":"Season once meant sowing time. Other branches kept the seed itself.","score":74.852,"hits":["season","seed","sow"]},{"w":"*peh₂-","l":"Proto-Indo-European","m":"protect or feed","c":[{"w":"pāscere","l":"Latin","m":"feed","c":[{"w":"pāstor","l":"Latin","m":"shepherd","c":[{"w":"pastor","l":"English","m":"religious leader","c":[],"note":"A congregation became a flock"}],"note":""},{"w":"pāstūra","l":"Latin","m":"grazing","c":[{"w":"pasture","l":"English","m":"grazing land","c":[],"note":""}],"note":""}],"note":""},{"w":"*fōdō","l":"Proto-Germanic","m":"food","c":[{"w":"fōda","l":"Old English","m":"nourishment","c":[{"w":"food","l":"English","m":"nourishment","c":[],"note":""}],"note":""}],"note":""},{"w":"fēdan","l":"Old English","m":"nourish","c":[{"w":"feed","l":"English","m":"give food","c":[],"note":""}],"note":""}],"note":"","story":"A pastor fed a flock long before the word named a church leader.","score":74.404,"hits":["feed","food","pastor"]},{"w":"*ḱḗr","l":"Proto-Indo-European","m":"heart","c":[{"w":"cor","l":"Latin","m":"heart","c":[{"w":"recordārī","l":"Latin","m":"remember","c":[{"w":"recorder","l":"Old French","m":"recall","c":[{"w":"record","l":"English","m":"preserve information","c":[],"note":""}],"note":""}],"note":"Re- means back"},{"w":"corage","l":"Old French","m":"heart or spirit","c":[{"w":"courage","l":"English","m":"bravery","c":[],"note":"The heart was treated as the seat of bravery."}],"note":""}],"note":""},{"w":"καρδία","l":"Ancient Greek","m":"heart","c":[{"w":"cardiac","l":"English","m":"of the heart","c":[],"note":""}],"note":""},{"l":"Proto-Germanic","w":"*hertô","m":"heart","note":"The older k sound shifted to Germanic h. Compare Latin cor.","c":[{"w":"heorte","l":"Old English","m":"heart","c":[{"w":"heart","l":"English","m":"organ pumping blood","c":[],"note":""}],"note":""}]}],"note":"","story":"A record was something brought back to the heart, once thought to be the home of memory.","score":74.324,"hits":["heart"]},{"w":"*megʰ-","l":"Proto-Indo-European","m":"be able","c":[{"w":"magan","l":"Old English","m":"be able","c":[{"w":"may","l":"English","m":"have permission or ability","c":[],"note":""}],"note":""},{"w":"miht","l":"Old English","m":"power","c":[{"w":"might","l":"English","m":"power","c":[],"note":""}],"note":""},{"w":"μηχανή","l":"Ancient Greek","m":"device","c":[{"w":"māchina","l":"Latin","m":"device","c":[{"w":"machine","l":"English","m":"mechanical device","c":[],"note":""}],"note":""},{"w":"mechanismus","l":"Latin","m":"construction","c":[{"w":"mechanism","l":"English","m":"working arrangement","c":[],"note":"A separate learned Greek formation"}],"note":""}],"note":""}],"note":"","story":"A machine extends what someone can do. Might names that power directly.","score":73.728,"hits":["may","mechanism"]},{"w":"*dwóh₁","l":"Proto-Indo-European","m":"two","c":[{"l":"Proto-Germanic","w":"*twai","m":"two","note":"Initial *d became Germanic t. Latin duo kept d.","c":[{"w":"twā","l":"Old English","m":"two","c":[{"w":"two","l":"English","m":"one plus one","c":[],"note":""}],"note":""}]},{"w":"twinn","l":"Old English","m":"double","c":[{"w":"twin","l":"English","m":"one of a pair","c":[],"note":""}],"note":""},{"w":"twīn","l":"Old English","m":"double thread","c":[{"w":"twine","l":"English","m":"twisted cord","c":[],"note":""}],"note":""},{"w":"duo","l":"Latin","m":"two","c":[{"w":"dubitāre","l":"Latin","m":"waver","c":[{"w":"douter","l":"Old French","m":"hesitate","c":[{"w":"doubt","l":"English","m":"uncertainty","c":[],"note":""}],"note":""}],"note":"An image of two alternatives"},{"w":"duo","l":"English","m":"pair","c":[],"note":""}],"note":""}],"note":"","story":"Twine twists strands together. Doubt leaves you in two minds.","score":73.402,"hits":["doubt","duo","twin","twine","two"]},{"w":"*déḱm̥","l":"Proto-Indo-European","m":"ten","c":[{"l":"Proto-Germanic","w":"*tehun","m":"ten","note":"Initial *d became t in Germanic. Compare Latin decem.","c":[{"w":"tīen","l":"Old English","m":"ten","c":[{"w":"ten","l":"English","m":"two fives","c":[],"note":""}],"note":""}]},{"w":"decem","l":"Latin","m":"ten","c":[{"w":"December","l":"Latin","m":"tenth month","c":[{"w":"December","l":"English","m":"last month of the year","c":[],"note":"March once began the count"}],"note":""},{"w":"decimus","l":"Latin","m":"tenth","c":[{"w":"disme","l":"Old French","m":"tenth part","c":[{"w":"dime","l":"English","m":"ten-cent coin","c":[],"note":""}],"note":""}],"note":""}],"note":""},{"w":"δέκα","l":"Ancient Greek","m":"ten","c":[{"w":"δεκάς","l":"Ancient Greek","m":"group of ten","c":[{"w":"decade","l":"English","m":"ten years","c":[],"note":""}],"note":""}],"note":""}],"note":"","story":"December was once month ten. A dime is a tenth of a dollar.","score":73.148,"hits":["dime","ten"]},{"w":"*weǵʰ-","l":"Proto-Indo-European","m":"carry or travel","c":[{"w":"weġ","l":"Old English","m":"road","c":[{"w":"way","l":"English","m":"route","c":[],"note":""}],"note":""},{"w":"wæġn","l":"Old English","m":"cart","c":[{"w":"wain","l":"English","m":"wagon","c":[],"note":""}],"note":""},{"w":"vehere","l":"Latin","m":"carry","c":[{"w":"vehiculum","l":"Latin","m":"means of transport","c":[{"w":"vehicle","l":"English","m":"conveyance","c":[],"note":""}],"note":""}],"note":""},{"w":"via","l":"Latin","m":"road","c":[{"w":"viāticum","l":"Latin","m":"travel provisions","c":[{"w":"voyage","l":"English","m":"long journey","c":[],"note":""}],"note":"Supplies for the road"},{"w":"via","l":"English","m":"by way of","c":[],"note":""}],"note":""}],"note":"","story":"A way is where you travel. A vehicle carries you along it.","score":72.188,"hits":["via","way"]},{"w":"*teks-","l":"Proto-Indo-European","m":"fashion or weave","c":[{"w":"texere","l":"Latin","m":"weave","c":[{"w":"textus","l":"Latin","m":"fabric or composition","c":[{"w":"text","l":"English","m":"written words","c":[],"note":"Writing weaves words together"}],"note":""},{"w":"textilis","l":"Latin","m":"woven","c":[{"w":"textile","l":"English","m":"fabric","c":[],"note":""}],"note":""}],"note":""},{"w":"τέκτων","l":"Ancient Greek","m":"builder","c":[{"w":"ἀρχιτέκτων","l":"Ancient Greek","m":"chief builder","c":[{"w":"architect","l":"English","m":"designer of buildings","c":[],"note":""}],"note":""}],"note":""},{"w":"τέχνη","l":"Ancient Greek","m":"craft","c":[{"w":"technology","l":"English","m":"applied knowledge","c":[],"note":"A study of practical arts"}],"note":""}],"note":"","story":"A text is something woven. An architect was a master builder.","score":72.016,"hits":[]},{"w":"*dʰeh₁-","l":"Proto-Indo-European","m":"put or make","c":[{"w":"τιθέναι","l":"Ancient Greek","m":"put","c":[{"w":"θέσις","l":"Ancient Greek","m":"placing","c":[{"w":"thesis","l":"English","m":"proposition","c":[],"note":"A proposition is something put forward for debate."}],"note":""},{"w":"θέμα","l":"Ancient Greek","m":"thing set down","c":[{"w":"theme","l":"English","m":"subject","c":[],"note":""}],"note":""}],"note":""},{"w":"facere","l":"Latin","m":"make","c":[{"w":"factum","l":"Latin","m":"deed","c":[{"w":"fact","l":"English","m":"verified event","c":[],"note":""}],"note":""},{"w":"fabrica","l":"Latin","m":"workshop","c":[{"w":"forge","l":"Old French","m":"workshop","c":[{"w":"forge","l":"English","m":"metalworking shop","c":[],"note":""}],"note":""}],"note":""}],"note":""}],"note":"","story":"A thesis puts an idea forward. A fact was originally something done.","score":71.887,"hits":["fact","theme","thesis"]},{"w":"*sem-","l":"Proto-Indo-European","m":"one","c":[{"w":"similis","l":"Latin","m":"alike","c":[{"w":"similar","l":"English","m":"resembling","c":[],"note":""}],"note":""},{"w":"simul","l":"Latin","m":"together","c":[{"w":"simulāre","l":"Latin","m":"imitate","c":[{"w":"simulate","l":"English","m":"imitate","c":[],"note":"To make something seem like another thing."}],"note":""}],"note":""},{"w":"singulus","l":"Latin","m":"one at a time","c":[{"w":"single","l":"English","m":"just one","c":[],"note":""}],"note":""},{"w":"same","l":"Old English","m":"similarly","c":[{"w":"same","l":"English","m":"identical","c":[],"note":""}],"note":""}],"note":"","story":"One root can express unity or mere resemblance.","score":71.775,"hits":["same","similar","single"]},{"w":"*weǵ-","l":"Proto-Indo-European","m":"be awake","c":[{"w":"vigil","l":"Latin","m":"awake","c":[{"w":"vigilia","l":"Latin","m":"watch","c":[{"w":"vigil","l":"English","m":"wakeful watch","c":[],"note":""}],"note":""},{"w":"vigilant","l":"English","m":"alert","c":[],"note":""}],"note":""},{"w":"wacian","l":"Old English","m":"stay awake","c":[{"w":"watch","l":"English","m":"keep guard","c":[],"note":"Staying awake became keeping guard."}],"note":""},{"w":"wacan","l":"Old English","m":"wake up","c":[{"w":"wake","l":"English","m":"stop sleeping","c":[],"note":""}],"note":""}],"note":"","story":"A vigil keeps someone awake. A watch requires someone to stay alert.","score":71.681,"hits":["vigil","wake","watch"]},{"w":"*h₁rewdʰ-","l":"Proto-Indo-European","m":"red","c":[{"w":"ruber","l":"Latin","m":"red","c":[{"w":"rubrīca","l":"Latin","m":"red pigment","c":[{"w":"rubric","l":"English","m":"set of instructions","c":[],"note":"Instructions were written in red"}],"note":""},{"w":"rubeus","l":"Latin","m":"reddish","c":[{"w":"rubi","l":"Old French","m":"red gem","c":[{"w":"ruby","l":"English","m":"red gemstone","c":[],"note":""}],"note":""}],"note":""}],"note":""},{"l":"Proto-Germanic","w":"*raudaz","m":"red","note":"","c":[{"w":"rēad","l":"Old English","m":"red","c":[{"w":"red","l":"English","m":"colour of blood","c":[],"note":""}],"note":""}]},{"w":"rūst","l":"Old English","m":"corrosion","c":[{"w":"rust","l":"English","m":"reddish coating","c":[],"note":""}],"note":""}],"note":"","story":"A rubric was a heading written in red. Rust took its name from the same colour.","score":71.629,"hits":["rubric","rust"]},{"w":"*men-","l":"Proto-Indo-European","m":"think","c":[{"w":"mēns","l":"Latin","m":"mind","c":[{"w":"mental","l":"English","m":"of the mind","c":[],"note":""}],"note":""},{"w":"monēre","l":"Latin","m":"remind","c":[{"w":"monumentum","l":"Latin","m":"reminder","c":[{"w":"monument","l":"English","m":"memorial structure","c":[],"note":"A physical marker prompts people to remember."}],"note":""}],"note":""},{"w":"μνημονικός","l":"Ancient Greek","m":"aiding memory","c":[{"w":"mnemonic","l":"English","m":"memory aid","c":[],"note":""}],"note":""},{"w":"gemynd","l":"Old English","m":"memory","c":[{"w":"mind","l":"English","m":"seat of thought","c":[],"note":""}],"note":""}],"note":"","story":"A mind remembers. A monument was built to make people remember.","score":71.282,"hits":["mnemonic"]},{"w":"*per-","l":"Proto-Indo-European","m":"cross","c":[{"w":"experīrī","l":"Latin","m":"put to the test","c":[{"w":"experimentum","l":"Latin","m":"trial","c":[{"w":"experiment","l":"English","m":"controlled test","c":[],"note":"A test became a planned way to learn something."}],"note":""},{"w":"experience","l":"English","m":"knowledge from events","c":[],"note":""}],"note":""},{"w":"ferian","l":"Old English","m":"carry across","c":[{"w":"ferry","l":"English","m":"boat for crossings","c":[],"note":"A verb for transport gave its name to a boat."}],"note":""},{"w":"portus","l":"Latin","m":"harbour","c":[{"w":"port","l":"English","m":"harbour","c":[],"note":""}],"note":""}],"note":"","story":"Experience involves trying a way through. A ferry carries people across.","score":71.256,"hits":["experiment","ferry","port"]},{"w":"*ǵneh₃-","l":"Proto-Indo-European","m":"know","c":[{"w":"cunnan","l":"Old English","m":"know how","c":[{"w":"can","l":"English","m":"be able to","c":[],"note":""},{"w":"cunning","l":"English","m":"clever deceit","c":[],"note":"Skill acquired a sly sense"}],"note":""},{"l":"Proto-Germanic","w":"*knēaną","m":"recognize","note":"","c":[{"w":"cnāwan","l":"Old English","m":"recognize","c":[{"w":"know","l":"English","m":"understand","c":[],"note":"The k was once pronounced in the initial kn cluster."}],"note":""}]},{"w":"γιγνώσκειν","l":"Ancient Greek","m":"know","c":[{"w":"γνῶσις","l":"Ancient Greek","m":"knowledge","c":[{"w":"diagnosis","l":"English","m":"identification of illness","c":[],"note":"Dia- adds distinguishing between"}],"note":""}],"note":""}],"note":"","story":"Knowing how to do something gave can its sense of ability.","score":71.23,"hits":["can","cunning","know"]},{"w":"*pleh₁-","l":"Proto-Indo-European","m":"fill","c":[{"l":"Proto-Germanic","w":"*fullaz","m":"filled","note":"Initial *p became f. Compare Latin plēnus.","c":[{"w":"full","l":"Old English","m":"filled","c":[{"w":"full","l":"English","m":"holding all it can","c":[],"note":""}],"note":""}]},{"w":"fyllan","l":"Old English","m":"make full","c":[{"w":"fill","l":"English","m":"make full","c":[],"note":""}],"note":""},{"w":"plēnus","l":"Latin","m":"full","c":[{"w":"plēnitūdō","l":"Latin","m":"fullness","c":[{"w":"plenitude","l":"English","m":"abundance","c":[],"note":""}],"note":""},{"w":"replēre","l":"Latin","m":"fill again","c":[{"w":"replenish","l":"English","m":"refill","c":[],"note":"Re- adds the idea of filling again."}],"note":""}],"note":""}],"note":"","story":"Filling up again gave English replenish.","score":71.2,"hits":[]},{"w":"*dewk-","l":"Proto-Indo-European","m":"lead or pull","c":[{"w":"dūcere","l":"Latin","m":"lead","c":[{"w":"dēdūcere","l":"Latin","m":"lead down or away","c":[{"w":"deduce","l":"English","m":"infer","c":[],"note":"Reasoning draws out a conclusion"}],"note":""},{"w":"aquaeductus","l":"Latin","m":"water conduit","c":[{"w":"aqueduct","l":"English","m":"water channel","c":[],"note":""}],"note":"A channel leads water"}],"note":""},{"w":"tēam","l":"Old English","m":"offspring or team","c":[{"w":"team","l":"English","m":"group working together","c":[],"note":"A group harnessed together"}],"note":""},{"w":"tēohan","l":"Old English","m":"pull","c":[{"w":"tug","l":"English","m":"pull hard","c":[],"note":""}],"note":""}],"note":"","story":"A team once pulled together. Deducing leads a conclusion out of evidence.","score":71.096,"hits":["deduce","team","tug"]},{"w":"*werǵ-","l":"Proto-Indo-European","m":"work","c":[{"w":"ὄργανον","l":"Ancient Greek","m":"tool","c":[{"w":"organum","l":"Latin","m":"instrument","c":[{"w":"organ","l":"English","m":"body part with a task","c":[],"note":""},{"w":"organism","l":"English","m":"living thing","c":[],"note":"A body whose parts work together"}],"note":""}],"note":"Related Greek formation for an instrument"},{"l":"Proto-Germanic","w":"*werką","m":"labour","note":"","c":[{"w":"weorc","l":"Old English","m":"labour","c":[{"w":"work","l":"English","m":"effort or labour","c":[],"note":""}],"note":""}]},{"w":"wyrhta","l":"Old English","m":"maker","c":[{"w":"wright","l":"English","m":"skilled maker","c":[],"note":""}],"note":""}],"note":"","story":"An organ does a job. A wright is a person who does one.","score":70.933,"hits":["organ","organism","work","wright"]},{"w":"*meh₁-","l":"Proto-Indo-European","m":"measure","c":[{"l":"Proto-Germanic","w":"*mēnô","m":"moon","note":"","c":[{"w":"mōna","l":"Old English","m":"moon","c":[{"w":"moon","l":"English","m":"Earth’s satellite","c":[],"note":"The old long ō became the vowel heard in moon."}],"note":""}]},{"w":"mōnaþ","l":"Old English","m":"lunar interval","c":[{"w":"month","l":"English","m":"division of a year","c":[],"note":""}],"note":""},{"w":"μέτρον","l":"Ancient Greek","m":"measure","c":[{"w":"mètre","l":"French","m":"unit of length","c":[{"w":"metre","l":"English","m":"unit of length","c":[],"note":""}],"note":"Chosen as a standard of length"},{"w":"metronome","l":"English","m":"beat marker","c":[],"note":"Joined to a word for rule"}],"note":""},{"w":"mēnsis","l":"Latin","m":"month","c":[{"w":"mēnstruus","l":"Latin","m":"monthly","c":[{"w":"menstrual","l":"English","m":"of a monthly cycle","c":[],"note":""}],"note":""}],"note":""}],"note":"","story":"The moon was a clock. Its cycle supplied a unit of time.","score":70.921,"hits":["metre","metronome","month"]},{"w":"*peh₂w-","l":"Proto-Indo-European","m":"small","c":[{"w":"pauper","l":"Latin","m":"poor","c":[{"w":"povre","l":"Old French","m":"poor","c":[{"w":"poor","l":"English","m":"lacking money","c":[],"note":""}],"note":""},{"w":"pauper","l":"English","m":"destitute person","c":[],"note":"Latin supplied a second English form alongside poor."}],"note":""},{"w":"paucus","l":"Latin","m":"little","c":[{"w":"paucity","l":"English","m":"lack","c":[],"note":""}],"note":""},{"l":"Proto-Germanic","w":"*fawaz","m":"small number","note":"The older p corresponds to Germanic f. Latin paucus kept p.","c":[{"w":"fēawa","l":"Old English","m":"small number","c":[{"w":"few","l":"English","m":"not many","c":[],"note":""}],"note":""}]}],"note":"","story":"A small amount can become poverty. English borrowed the Latin word for poor twice.","score":70.921,"hits":["few","paucity","pauper","poor"]},{"w":"*steh₂-","l":"Proto-Indo-European","m":"stand","c":[{"w":"ἵστημι","l":"Ancient Greek","m":"make stand","c":[{"w":"σύστημα","l":"Ancient Greek","m":"organized whole","c":[{"w":"system","l":"English","m":"interacting whole","c":[],"note":""}],"note":"Syn- brought the parts together"}],"note":""},{"w":"stāre","l":"Latin","m":"stand","c":[{"w":"armistitium","l":"Latin","m":"halt in fighting","c":[{"w":"armistice","l":"English","m":"agreed halt to war","c":[],"note":""}],"note":"Joined to arms"},{"w":"estat","l":"Old French","m":"standing","c":[{"w":"estate","l":"English","m":"property or land","c":[],"note":"Social standing became possessions"}],"note":""}],"note":""},{"l":"Proto-Germanic","w":"*standaną","m":"stand","note":"","c":[{"w":"standan","l":"Old English","m":"stand","c":[{"w":"stand","l":"English","m":"be upright","c":[],"note":""}],"note":""}]}],"note":"","story":"A system stands together. An armistice brings weapons to a standstill.","score":70.904,"hits":["armistice","stand","system"]},{"w":"*ǵʰelh₃-","l":"Proto-Indo-European","m":"yellow or green","c":[{"w":"*gulþą","l":"Proto-Germanic","m":"gold","c":[{"w":"gold","l":"Old English","m":"yellow metal","c":[{"w":"gold","l":"English","m":"precious metal","c":[],"note":""}],"note":""}],"note":""},{"w":"ġeolu","l":"Old English","m":"yellow","c":[{"w":"yellow","l":"English","m":"colour of sunlight","c":[],"note":""}],"note":""},{"w":"χλωρός","l":"Ancient Greek","m":"greenish yellow","c":[{"w":"chlorine","l":"English","m":"chemical element","c":[],"note":"Named for the colour of the gas"},{"w":"chlorophyll","l":"English","m":"green plant pigment","c":[],"note":"Joined to a word for leaf"}],"note":""}],"note":"","story":"An ancient colour range connects a precious metal with a gas.","score":70.872,"hits":["chlorine","gold"]},{"w":"*h₃éḱtōw","l":"Proto-Indo-European","m":"eight","c":[{"l":"Proto-Germanic","w":"*ahtōu","m":"eight","note":"","c":[{"w":"eahta","l":"Old English","m":"eight","c":[{"w":"eight","l":"English","m":"twice four","c":[],"note":""}],"note":""}]},{"w":"octō","l":"Latin","m":"eight","c":[{"w":"Octōber","l":"Latin","m":"eighth month","c":[{"w":"October","l":"English","m":"tenth month","c":[],"note":"The old count began in March"}],"note":""},{"w":"octāvus","l":"Latin","m":"eighth","c":[{"w":"octave","l":"English","m":"musical interval","c":[],"note":""}],"note":""}],"note":""},{"w":"ὀκτώ","l":"Ancient Greek","m":"eight","c":[{"w":"ὀκτώπους","l":"Ancient Greek","m":"eight-footed","c":[{"w":"octopus","l":"English","m":"marine mollusc","c":[],"note":""}],"note":""}],"note":""}],"note":"","story":"An octopus and October both count to eight.","score":70.714,"hits":[]},{"w":"*pekʷ-","l":"Proto-Indo-European","m":"cook","c":[{"w":"coquere","l":"Latin","m":"cook","c":[{"w":"coquīna","l":"Latin","m":"kitchen","c":[{"w":"cuisine","l":"French","m":"kitchen","c":[{"w":"cuisine","l":"English","m":"style of cooking","c":[],"note":""}],"note":""},{"w":"cyċen","l":"Old English","m":"cooking room","c":[{"w":"kitchen","l":"English","m":"room for cooking","c":[],"note":""}],"note":""}],"note":""},{"w":"biscoctus","l":"Latin","m":"twice cooked","c":[{"w":"bescuit","l":"Old French","m":"hard bread","c":[{"w":"biscuit","l":"English","m":"baked snack","c":[],"note":"Bis means twice. The second baking dried the bread."}],"note":""}],"note":""}],"note":""},{"w":"coquus","l":"Latin","m":"cook","c":[{"w":"cōc","l":"Old English","m":"cook","c":[{"w":"cook","l":"English","m":"person preparing food","c":[],"note":""}],"note":""}],"note":""}],"note":"","story":"A biscuit was baked twice. Its name goes back to the same cooking verb as kitchen.","score":70.412,"hits":["cook","kitchen"]},{"w":"*kelh₁-","l":"Proto-Indo-European","m":"call","c":[{"w":"calāre","l":"Latin","m":"call","c":[{"w":"kalendae","l":"Latin","m":"first day of month","c":[{"w":"calendārium","l":"Latin","m":"account book","c":[{"w":"calendar","l":"English","m":"system of dates","c":[],"note":"Debts fell due on the first"}],"note":""}],"note":""}],"note":""},{"w":"clāmāre","l":"Latin","m":"shout","c":[{"w":"clamer","l":"Old French","m":"call out","c":[{"w":"claim","l":"English","m":"assert a right","c":[],"note":""}],"note":""},{"w":"exclāmāre","l":"Latin","m":"cry out","c":[{"w":"exclaim","l":"English","m":"cry out","c":[],"note":""}],"note":""}],"note":""},{"w":"καλεῖν","l":"Ancient Greek","m":"call","c":[{"w":"ἐκκλησία","l":"Ancient Greek","m":"assembly","c":[{"w":"ecclesiastical","l":"English","m":"relating to a church","c":[],"note":"An assembly became a congregation"}],"note":""}],"note":""}],"note":"","story":"A Roman official called out the new month. A Greek assembly brought people together by a call.","score":70.342,"hits":["calendar","claim"]},{"w":"*pleḱ-","l":"Proto-Indo-European","m":"fold or weave","c":[{"w":"plicāre","l":"Latin","m":"fold","c":[{"w":"replicāre","l":"Latin","m":"fold back","c":[{"w":"replier","l":"Old French","m":"turn back","c":[{"w":"reply","l":"English","m":"answer","c":[],"note":"A folded-back movement became an answer sent back."}],"note":""}],"note":""},{"w":"applicāre","l":"Latin","m":"attach","c":[{"w":"apply","l":"English","m":"put to use","c":[],"note":""}],"note":""}],"note":""},{"w":"plectere","l":"Latin","m":"weave","c":[{"w":"complexus","l":"Latin","m":"entwined","c":[{"w":"complex","l":"English","m":"made of many parts","c":[],"note":""}],"note":""},{"w":"plexus","l":"Latin","m":"braid","c":[{"w":"plexus","l":"English","m":"network","c":[],"note":""}],"note":""}],"note":""}],"note":"","story":"A reply folds something back. A complex problem is woven together.","score":70.148,"hits":[]},{"w":"*méh₂tēr","l":"Proto-Indo-European","m":"mother","c":[{"w":"μήτηρ","l":"Ancient Greek","m":"mother","c":[{"w":"μητρόπολις","l":"Ancient Greek","m":"mother city","c":[{"w":"metropolis","l":"English","m":"major city","c":[],"note":""}],"note":""}],"note":""},{"w":"māter","l":"Latin","m":"mother","c":[{"w":"mātrīx","l":"Latin","m":"womb","c":[{"w":"matrix","l":"English","m":"structure or mould","c":[],"note":"A source in which something forms"}],"note":""},{"w":"māternus","l":"Latin","m":"of a mother","c":[{"w":"maternal","l":"English","m":"motherly","c":[],"note":""}],"note":""}],"note":""},{"l":"Proto-Germanic","w":"*mōdēr","m":"mother","note":"","c":[{"w":"mōdor","l":"Old English","m":"mother","c":[{"w":"mother","l":"English","m":"female parent","c":[],"note":""}],"note":""}]}],"note":"","story":"A matrix was a womb. A metropolis was a mother city to its colonies.","score":70.134,"hits":["maternal","mother"]},{"w":"*deyḱ-","l":"Proto-Indo-European","m":"point out","c":[{"l":"Proto-Germanic","w":"*taikijaną","m":"show or instruct","note":"The old d became Germanic t. Compare Latin dīcere.","c":[{"w":"tǣċan","l":"Old English","m":"show or instruct","c":[{"w":"teach","l":"English","m":"help someone learn","c":[],"note":""}],"note":""}]},{"w":"tācen","l":"Old English","m":"sign","c":[{"w":"token","l":"English","m":"symbol","c":[],"note":""}],"note":""},{"w":"dīcere","l":"Latin","m":"say","c":[{"w":"dictāre","l":"Latin","m":"say repeatedly","c":[{"w":"dictate","l":"English","m":"speak for transcription","c":[],"note":""}],"note":""},{"w":"iūdex","l":"Latin","m":"judge","c":[{"w":"juge","l":"Old French","m":"judge","c":[{"w":"judge","l":"English","m":"legal decision maker","c":[],"note":""}],"note":""}],"note":"Literally one who declares the law"}],"note":""}],"note":"","story":"Teaching was showing. Latin took pointing out into speaking with authority.","score":70.085,"hits":["teach","token"]},{"w":"*ḱwṓ","l":"Proto-Indo-European","m":"dog","c":[{"l":"Proto-Germanic","w":"*hundaz","m":"dog","note":"The old k sound became Germanic h. Compare Latin canis.","c":[{"w":"hund","l":"Old English","m":"dog","c":[{"w":"hound","l":"English","m":"hunting dog","c":[],"note":""}],"note":""}]},{"w":"canis","l":"Latin","m":"dog","c":[{"w":"canīnus","l":"Latin","m":"of a dog","c":[{"w":"canine","l":"English","m":"pointed tooth","c":[],"note":"Named after dogs’ teeth"}],"note":""},{"w":"kennel","l":"English","m":"dog shelter","c":[],"note":"Through Norman French"}],"note":""},{"w":"κύων","l":"Ancient Greek","m":"dog","c":[{"w":"κυνικός","l":"Ancient Greek","m":"doglike","c":[{"w":"cynic","l":"English","m":"distrustful person","c":[],"note":"The philosophical school had a canine nickname"}],"note":""}],"note":""}],"note":"","story":"A hound and a cynic share a canine root. The Greek school had a doglike nickname.","score":69.972,"hits":["hound","kennel"]},{"w":"*néwyos","l":"Proto-Indo-European","m":"new","c":[{"w":"novus","l":"Latin","m":"new","c":[{"w":"novellus","l":"Latin","m":"rather new","c":[{"w":"novella","l":"Italian","m":"short tale","c":[{"w":"novel","l":"English","m":"long fictional work","c":[],"note":"A new story became a literary form"}],"note":""}],"note":""},{"w":"novīcius","l":"Latin","m":"newly arrived","c":[{"w":"novice","l":"English","m":"beginner","c":[],"note":""}],"note":""}],"note":""},{"w":"νέος","l":"Ancient Greek","m":"new","c":[{"w":"neon","l":"English","m":"gaseous element","c":[],"note":"Named the new one"}],"note":""},{"l":"Proto-Germanic","w":"*niwjaz","m":"new","note":"","c":[{"w":"nīwe","l":"Old English","m":"new","c":[{"w":"new","l":"English","m":"recently made","c":[],"note":""}],"note":""}]}],"note":"","story":"A novice is new to a craft. A novel once promised something new to hear.","score":69.939,"hits":["new"]},{"w":"*h₂eḱ-","l":"Proto-Indo-European","m":"sharp","c":[{"w":"ὀξύς","l":"Ancient Greek","m":"sharp or acidic","c":[{"w":"oxygène","l":"French","m":"acid former","c":[{"w":"oxygen","l":"English","m":"breathable element","c":[],"note":""}],"note":""},{"w":"oxymoron","l":"English","m":"pointed contradiction","c":[],"note":"Sharp meets dull in one compound"}],"note":""},{"w":"acūtus","l":"Latin","m":"sharpened","c":[{"w":"acute","l":"English","m":"intense or sharp","c":[],"note":""}],"note":""},{"w":"ecg","l":"Old English","m":"blade","c":[{"w":"edge","l":"English","m":"sharp boundary","c":[],"note":""}],"note":""}],"note":"","story":"Oxygen got its name when chemists mistakenly thought it made every acid.","score":69.875,"hits":["acute","edge","oxygen"]},{"w":"*h₁nómn̥","l":"Proto-Indo-European","m":"name","c":[{"w":"nōmen","l":"Latin","m":"name","c":[{"w":"nōmināre","l":"Latin","m":"name","c":[{"w":"nominate","l":"English","m":"propose for a role","c":[],"note":""}],"note":""},{"w":"noun","l":"Anglo-Norman","m":"name","c":[{"w":"noun","l":"English","m":"naming word","c":[],"note":"A grammatical use of name"}],"note":""}],"note":""},{"w":"ὄνομα","l":"Ancient Greek","m":"name","c":[{"w":"ἀνώνυμος","l":"Ancient Greek","m":"nameless","c":[{"w":"anonymous","l":"English","m":"unnamed","c":[],"note":""}],"note":""}],"note":""},{"l":"Proto-Germanic","w":"*namô","m":"name","note":"","c":[{"w":"nama","l":"Old English","m":"name","c":[{"w":"name","l":"English","m":"identifying word","c":[],"note":""}],"note":""}]}],"note":"","story":"Nomination names a candidate. An anonymous writer goes without a name.","score":69.812,"hits":["name"]},{"w":"*yewg-","l":"Proto-Indo-European","m":"join","c":[{"w":"योग","l":"Sanskrit","m":"union or discipline","c":[{"w":"yoga","l":"English","m":"physical and mental practice","c":[],"note":"The idea of joining also came to mean a discipline."}],"note":""},{"w":"iungere","l":"Latin","m":"join","c":[{"w":"iūnctiō","l":"Latin","m":"joining","c":[{"w":"junction","l":"English","m":"meeting point","c":[],"note":""}],"note":""},{"w":"joindre","l":"Old French","m":"put together","c":[{"w":"join","l":"English","m":"connect","c":[],"note":""}],"note":""}],"note":""},{"w":"geoc","l":"Old English","m":"harness","c":[{"w":"yoke","l":"English","m":"bar joining animals","c":[],"note":""}],"note":""}],"note":"","story":"Yoga, a yoke and a junction all join things together.","score":69.69,"hits":["join"]},{"w":"*med-","l":"Proto-Indo-European","m":"take measures","c":[{"w":"medērī","l":"Latin","m":"heal","c":[{"w":"medicus","l":"Latin","m":"healer","c":[{"w":"medical","l":"English","m":"of healing","c":[],"note":""}],"note":""},{"w":"medicīna","l":"Latin","m":"healing art","c":[{"w":"medicine","l":"English","m":"treatment","c":[],"note":""}],"note":""}],"note":""},{"w":"meditārī","l":"Latin","m":"consider","c":[{"w":"meditate","l":"English","m":"contemplate","c":[],"note":""}],"note":""},{"w":"modus","l":"Latin","m":"measure","c":[{"w":"modestus","l":"Latin","m":"measured","c":[{"w":"modest","l":"English","m":"unassuming","c":[],"note":"Keeping to a measure suggested restraint."}],"note":""},{"w":"mode","l":"English","m":"manner","c":[],"note":""}],"note":""}],"note":"","story":"Medicine treats a problem. Meditation considers one.","score":69.666,"hits":[]},{"w":"*lewbʰ-","l":"Proto-Indo-European","m":"love or desire","c":[{"w":"lufu","l":"Old English","m":"affection","c":[{"w":"love","l":"English","m":"affection","c":[],"note":""}],"note":""},{"w":"ġelȳfan","l":"Old English","m":"trust","c":[{"w":"bileven","l":"Middle English","m":"have faith","c":[{"w":"believe","l":"English","m":"accept as true","c":[],"note":"Trust grew from holding something dear"}],"note":""}],"note":""},{"w":"libēre","l":"Latin","m":"be pleasing","c":[{"w":"libīdō","l":"Latin","m":"desire","c":[{"w":"libido","l":"English","m":"sexual desire","c":[],"note":""}],"note":""},{"w":"libitum","l":"Latin","m":"pleasure","c":[{"w":"ad-lib","l":"English","m":"improvise","c":[],"note":"The phrase ad libitum means at pleasure"}],"note":""}],"note":""}],"note":"","story":"A belief was once something held dear. A libido is a desire.","score":69.63,"hits":["love"]},{"w":"*ḱley-","l":"Proto-Indo-European","m":"lean","c":[{"w":"κλίνειν","l":"Ancient Greek","m":"lean","c":[{"w":"κλίμα","l":"Ancient Greek","m":"slope","c":[{"w":"climate","l":"English","m":"usual weather","c":[],"note":"Latitude related to the angle of sunlight"}],"note":""}],"note":""},{"w":"κλίνη","l":"Ancient Greek","m":"bed","c":[{"w":"clinic","l":"English","m":"treatment centre","c":[],"note":"Doctors taught beside the bed"}],"note":""},{"w":"clīnāre","l":"Latin","m":"bend","c":[{"w":"incline","l":"English","m":"slope","c":[],"note":""},{"w":"decline","l":"English","m":"decrease","c":[],"note":"De- marks a downward turn"}],"note":""},{"w":"hlinian","l":"Old English","m":"recline","c":[{"w":"lean","l":"English","m":"tilt","c":[],"note":""}],"note":""}],"note":"","story":"A decline tilts down. A climate was a slope on the globe.","score":69.514,"hits":["decline","incline","lean"]},{"w":"*h₃dónts","l":"Proto-Indo-European","m":"tooth","c":[{"w":"dēns","l":"Latin","m":"tooth","c":[{"w":"dent","l":"Old French","m":"tooth","c":[{"w":"dandelion","l":"English","m":"yellow wildflower","c":[],"note":"Dent de lion describes the jagged leaves"},{"w":"dentist","l":"English","m":"tooth specialist","c":[],"note":"Through French dentiste"}],"note":""}],"note":""},{"w":"ὀδούς","l":"Ancient Greek","m":"tooth","c":[{"w":"orthodontics","l":"English","m":"tooth alignment","c":[],"note":"Ortho- means straight"}],"note":""},{"l":"Proto-Germanic","w":"*tanþs","m":"tooth","note":"The d of the old tooth stem became Germanic t.","c":[{"w":"tōþ","l":"Old English","m":"tooth","c":[{"w":"tooth","l":"English","m":"biting structure","c":[],"note":""}],"note":""}]}],"note":"","story":"The teeth of a lion gave a wildflower its English name.","score":69.204,"hits":["tooth"]},{"w":"*gʰer-","l":"Proto-Indo-European","m":"enclose","c":[{"w":"ġeard","l":"Old English","m":"enclosure","c":[{"w":"yard","l":"English","m":"outdoor space","c":[],"note":""}],"note":""},{"w":"gardin","l":"Old French","m":"enclosure","c":[{"w":"garden","l":"English","m":"cultivated plot","c":[],"note":""}],"note":""},{"w":"cohors","l":"Latin","m":"enclosure","c":[{"w":"cort","l":"Old French","m":"court","c":[{"w":"court","l":"English","m":"royal household","c":[],"note":"The people took the name of the place"}],"note":""},{"w":"cohort","l":"English","m":"group of people","c":[],"note":""}],"note":""}],"note":"","story":"A garden and a yard were both enclosed. A court once named the space inside.","score":69.173,"hits":[]},{"w":"*legʰ-","l":"Proto-Indo-European","m":"lie down","c":[{"w":"lectus","l":"Latin","m":"bed","c":[{"w":"lectīca","l":"Latin","m":"portable couch","c":[{"w":"litiere","l":"Old French","m":"portable bed","c":[{"w":"litter","l":"English","m":"scattered rubbish","c":[],"note":"Straw bedding came to mean scattered debris"}],"note":""}],"note":""}],"note":""},{"w":"licgan","l":"Old English","m":"recline","c":[{"w":"lie","l":"English","m":"recline","c":[],"note":""}],"note":""},{"w":"leger","l":"Old English","m":"resting place","c":[{"w":"lair","l":"English","m":"animal shelter","c":[],"note":""}],"note":""},{"w":"legger","l":"Dutch","m":"book kept in place","c":[{"w":"ledger","l":"English","m":"book of accounts","c":[],"note":"Probably influenced by the Dutch term"}],"note":""}],"note":"","story":"A litter was a bed you could carry. A ledger was a book kept lying in one place.","score":69.104,"hits":["lair","ledger","lie","litter"]},{"w":"*sek-","l":"Proto-Indo-European","m":"cut","c":[{"w":"secāre","l":"Latin","m":"cut","c":[{"w":"sectiō","l":"Latin","m":"cutting","c":[{"w":"section","l":"English","m":"part of a whole","c":[],"note":"A portion is the result of cutting something up."}],"note":""},{"w":"sector","l":"Latin","m":"cutter","c":[{"w":"sector","l":"English","m":"wedge of a circle","c":[],"note":""}],"note":""}],"note":""},{"w":"sagu","l":"Old English","m":"cutting tool","c":[{"w":"saw","l":"English","m":"toothed tool","c":[],"note":""}],"note":""},{"w":"sīþe","l":"Old English","m":"cutting tool","c":[{"w":"scythe","l":"English","m":"curved mowing blade","c":[],"note":""}],"note":""}],"note":"","story":"A sector is a piece cut away. A saw cuts with a row of teeth.","score":68.883,"hits":["saw","scythe"]},{"w":"*tréyes","l":"Proto-Indo-European","m":"three","c":[{"l":"Proto-Germanic","w":"*þrīz","m":"three","note":"Initial *t shifted to the th sound written þ.","c":[{"w":"þrīe","l":"Old English","m":"three","c":[{"w":"three","l":"English","m":"one plus two","c":[],"note":""}],"note":""}]},{"w":"trēs","l":"Latin","m":"three","c":[{"w":"triangulum","l":"Latin","m":"three corners","c":[{"w":"triangle","l":"English","m":"three-sided shape","c":[],"note":""}],"note":""},{"w":"trīnitās","l":"Latin","m":"threefold unity","c":[{"w":"trinity","l":"English","m":"group of three","c":[],"note":"A grouping of three became a religious term."}],"note":""}],"note":""},{"w":"τρεῖς","l":"Ancient Greek","m":"three","c":[{"w":"τρίπους","l":"Ancient Greek","m":"three-footed","c":[{"w":"tripod","l":"English","m":"three-legged stand","c":[],"note":""}],"note":""}],"note":""}],"note":"","story":"A triangle keeps the number in its corners.","score":68.772,"hits":["three"]},{"w":"*h₂stḗr","l":"Proto-Indo-European","m":"star","c":[{"w":"ἄστρον","l":"Ancient Greek","m":"star","c":[{"w":"astronaut","l":"English","m":"space traveller","c":[],"note":"Joined to sailor"},{"w":"astronomy","l":"English","m":"study of the heavens","c":[],"note":"Joined to ordering"}],"note":""},{"w":"astrum","l":"Latin","m":"star","c":[{"w":"disastro","l":"Italian","m":"ill fortune","c":[{"w":"disaster","l":"English","m":"catastrophe","c":[],"note":""}],"note":"Dis- made the star unfavourable"}],"note":""},{"l":"Proto-Germanic","w":"*sternô","m":"star","note":"","c":[{"w":"steorra","l":"Old English","m":"star","c":[{"w":"star","l":"English","m":"luminous celestial body","c":[],"note":"The initial st stayed together in Germanic."}],"note":""}]}],"note":"","story":"An unlucky star once explained a disaster. A star sailor gave us the astronaut.","score":68.183,"hits":["disaster","star"]},{"w":"*dʰwṓr","l":"Proto-Indo-European","m":"door","c":[{"l":"Proto-Germanic","w":"*durz","m":"door","note":"","c":[{"w":"duru","l":"Old English","m":"door","c":[{"w":"door","l":"English","m":"movable entrance","c":[],"note":""}],"note":""}]},{"w":"forīs","l":"Latin","m":"outside","c":[{"w":"forein","l":"Old French","m":"outside","c":[{"w":"foreign","l":"English","m":"from another country","c":[],"note":""}],"note":""}],"note":""},{"w":"forum","l":"Latin","m":"public space","c":[{"w":"forum","l":"English","m":"place of discussion","c":[],"note":""},{"w":"forensic","l":"English","m":"relating to courts","c":[],"note":"Public business and trials took place there"}],"note":""}],"note":"","story":"A forum began as a place outside. A foreigner came from beyond the door.","score":68.123,"hits":["door"]},{"w":"*h₂er-","l":"Proto-Indo-European","m":"fit together","c":[{"w":"ars","l":"Latin","m":"skill","c":[{"w":"art","l":"Old French","m":"craft","c":[{"w":"art","l":"English","m":"creative skill","c":[],"note":""}],"note":""},{"w":"artigiano","l":"Italian","m":"craft worker","c":[{"w":"artisan","l":"English","m":"skilled maker","c":[],"note":""}],"note":""}],"note":""},{"w":"artus","l":"Latin","m":"joint","c":[{"w":"articulus","l":"Latin","m":"little joint","c":[{"w":"article","l":"English","m":"distinct item","c":[],"note":"A joint marks a division"}],"note":""}],"note":""},{"w":"ἄρθρον","l":"Ancient Greek","m":"joint","c":[{"w":"arthritis","l":"English","m":"joint inflammation","c":[],"note":""}],"note":""}],"note":"","story":"A joint fits bones together. An artisan fits materials together.","score":68.079,"hits":[]},{"w":"*mer-","l":"Proto-Indo-European","m":"die","c":[{"w":"mors","l":"Latin","m":"death","c":[{"w":"mort","l":"Old French","m":"dead","c":[{"w":"mortgage","l":"English","m":"property loan","c":[],"note":"Mort plus gage meant dead pledge"}],"note":""},{"w":"mortālis","l":"Latin","m":"mortal","c":[{"w":"mortal","l":"English","m":"subject to death","c":[],"note":""}],"note":""}],"note":""},{"w":"morī","l":"Latin","m":"die","c":[{"w":"mortuus","l":"Latin","m":"dead","c":[{"w":"mortuary","l":"English","m":"place for the dead","c":[],"note":""}],"note":""}],"note":""},{"w":"morþor","l":"Old English","m":"unlawful killing","c":[{"w":"murder","l":"English","m":"unlawful killing","c":[],"note":""}],"note":""}],"note":"","story":"Death can hide in a mortgage. The pledge was said to die when its terms were resolved.","score":67.964,"hits":["murder"]},{"w":"*h₂eyu-","l":"Proto-Indo-European","m":"lifespan","c":[{"w":"aevum","l":"Latin","m":"age","c":[{"w":"aetās","l":"Latin","m":"lifetime","c":[{"w":"age","l":"Old French","m":"lifetime","c":[{"w":"age","l":"English","m":"length of life","c":[],"note":""}],"note":""}],"note":""},{"w":"aeternus","l":"Latin","m":"everlasting","c":[{"w":"eternal","l":"English","m":"lasting forever","c":[],"note":"A whole lifetime expanded to endless duration."}],"note":""}],"note":""},{"w":"αἰών","l":"Ancient Greek","m":"lifetime","c":[{"w":"eon","l":"English","m":"vast span of time","c":[],"note":""}],"note":""},{"w":"ā","l":"Old English","m":"always","c":[{"w":"aye","l":"English","m":"forever","c":[],"note":""}],"note":""}],"note":"","story":"One short life and eternity sit at opposite ends of this family.","score":67.947,"hits":["age","aye","eon","eternal"]},{"w":"*pénkʷe","l":"Proto-Indo-European","m":"five","c":[{"w":"fīf","l":"Old English","m":"five","c":[{"w":"five","l":"English","m":"fingers on one hand","c":[],"note":""}],"note":""},{"w":"quīnque","l":"Latin","m":"five","c":[{"w":"quīntus","l":"Latin","m":"fifth","c":[{"w":"quintet","l":"English","m":"group of five","c":[],"note":"Through Italian quintetto"}],"note":""}],"note":""},{"w":"πέντε","l":"Ancient Greek","m":"five","c":[{"w":"pentagon","l":"English","m":"five-sided figure","c":[],"note":""},{"w":"pentathlon","l":"English","m":"five-event contest","c":[],"note":""}],"note":""}],"note":"","story":"Music and sport count to five in different languages.","score":67.939,"hits":["five"]},{"w":"*wĺ̥kʷos","l":"Proto-Indo-European","m":"wolf","c":[{"w":"*wulfaz","l":"Proto-Germanic","m":"wolf","c":[{"w":"wulf","l":"Old English","m":"wolf","c":[{"w":"wolf","l":"English","m":"wild canine","c":[],"note":""}],"note":""}],"note":""},{"w":"lupus","l":"Latin","m":"wolf","c":[{"w":"lupus","l":"English","m":"autoimmune disease","c":[],"note":"An older name for destructive skin lesions"},{"w":"lupine","l":"English","m":"wolf-like","c":[],"note":""}],"note":""},{"w":"λύκος","l":"Ancient Greek","m":"wolf","c":[{"w":"lycanthropy","l":"English","m":"becoming a wolf","c":[],"note":"Joined to the word for human"}],"note":""}],"note":"","story":"An old wolf name survives in a disease and a change of shape.","score":67.87,"hits":["wolf"]},{"w":"*lewk-","l":"Proto-Indo-European","m":"shine","c":[{"w":"lūna","l":"Latin","m":"moon","c":[{"w":"lunar","l":"English","m":"of the moon","c":[],"note":""},{"w":"lunatic","l":"English","m":"mad person (dated)","c":[],"note":"Once linked to phases of the moon"}],"note":"The moon was the shining one"},{"w":"λευκός","l":"Ancient Greek","m":"white","c":[{"w":"Leukämie","l":"German","m":"white blood","c":[{"w":"leukemia","l":"English","m":"blood cancer","c":[],"note":""}],"note":"A name based on white cells"},{"w":"leucocyte","l":"English","m":"white blood cell","c":[],"note":""}],"note":"Brightness became a colour"},{"w":"lēoht","l":"Old English","m":"brightness","c":[{"w":"light","l":"English","m":"visible radiance","c":[],"note":""}],"note":""}],"note":"","story":"A bright moon, a white blood cell and daylight all recall light.","score":67.834,"hits":["leukemia","lunar","lunatic"]},{"w":"*melh₂-","l":"Proto-Indo-European","m":"grind","c":[{"w":"melu","l":"Old English","m":"flour","c":[{"w":"meal","l":"English","m":"ground grain","c":[],"note":""}],"note":""},{"w":"molīna","l":"Latin","m":"mill","c":[{"w":"mylen","l":"Old English","m":"grinding house","c":[{"w":"mill","l":"English","m":"grinding machine","c":[],"note":"English borrowed an early Latin mill word"}],"note":""}],"note":""},{"w":"mola","l":"Latin","m":"millstone","c":[{"w":"molar","l":"English","m":"grinding tooth","c":[],"note":"A tooth works like a millstone"}],"note":""},{"w":"molere","l":"Latin","m":"grind","c":[{"w":"molīna","l":"Latin","m":"mill","c":[{"w":"moulin","l":"Old French","m":"mill","c":[{"w":"moulin","l":"English","m":"shaft in glacier ice","c":[],"note":"Swirling water recalls a mill"}],"note":""}],"note":""}],"note":""}],"note":"","story":"Meal meant ground grain. A mill was the place that made it.","score":67.493,"hits":["meal","mill"]},{"w":"*wekʷ-","l":"Proto-Indo-European","m":"speak","c":[{"w":"vōx","l":"Latin","m":"voice","c":[{"w":"vōcālis","l":"Latin","m":"of the voice","c":[{"w":"vouel","l":"Old French","m":"voiced letter","c":[{"w":"vowel","l":"English","m":"open speech sound","c":[],"note":""}],"note":""}],"note":""},{"w":"voiz","l":"Old French","m":"voice","c":[{"w":"voice","l":"English","m":"sound of speech","c":[],"note":""}],"note":""}],"note":""},{"w":"vocāre","l":"Latin","m":"call","c":[{"w":"advocātus","l":"Latin","m":"person called to help","c":[{"w":"advocate","l":"English","m":"supporter","c":[],"note":""}],"note":""},{"w":"vocātiō","l":"Latin","m":"calling","c":[{"w":"vocation","l":"English","m":"chosen occupation","c":[],"note":"A divine calling widened to a chosen occupation."}],"note":""}],"note":""}],"note":"","story":"A vowel carries the voice. An advocate is someone called to help.","score":67.434,"hits":[]},{"w":"*h₁ed-","l":"Proto-Indo-European","m":"eat","c":[{"l":"Proto-Germanic","w":"*etaną","m":"eat","note":"","c":[{"w":"etan","l":"Old English","m":"eat","c":[{"w":"eat","l":"English","m":"consume food","c":[],"note":""}],"note":""}]},{"w":"fretan","l":"Old English","m":"devour","c":[{"w":"fret","l":"English","m":"worry","c":[],"note":"Gnawing became persistent anxiety"}],"note":""},{"w":"edere","l":"Latin","m":"eat","c":[{"w":"edibilis","l":"Latin","m":"fit to eat","c":[{"w":"edible","l":"English","m":"safe to eat","c":[],"note":""}],"note":""},{"w":"comedere","l":"Latin","m":"consume","c":[{"w":"comestible","l":"Old French","m":"edible","c":[{"w":"comestible","l":"English","m":"food item","c":[],"note":""}],"note":""}],"note":""}],"note":""}],"note":"","story":"A fretful worry eats away at you. The old verb once meant devour.","score":67.403,"hits":["eat","fret"]},{"w":"*h₂weh₁-","l":"Proto-Indo-European","m":"blow","c":[{"w":"wind","l":"Old English","m":"moving air","c":[{"w":"wind","l":"English","m":"moving air","c":[],"note":""}],"note":""},{"w":"vængr","l":"Old Norse","m":"wing","c":[{"w":"wing","l":"English","m":"limb for flight","c":[],"note":"The connection with blowing is proposed"}],"note":""},{"w":"ventus","l":"Latin","m":"wind","c":[{"w":"ventilāre","l":"Latin","m":"fan or air","c":[{"w":"ventilate","l":"English","m":"supply fresh air","c":[],"note":""}],"note":""},{"w":"ventōsus","l":"Latin","m":"windy","c":[{"w":"ventose","l":"English","m":"windy","c":[],"note":""}],"note":""}],"note":""}],"note":"","story":"A wing moves air. A ventilator does it mechanically.","score":67.237,"hits":["wing"]},{"w":"*gel-","l":"Proto-Indo-European","m":"freeze","c":[{"w":"gelāre","l":"Latin","m":"freeze","c":[{"w":"gelato","l":"Italian","m":"frozen","c":[{"w":"gelato","l":"English","m":"Italian ice cream","c":[],"note":""}],"note":""},{"w":"gélatine","l":"Old French","m":"setting substance","c":[{"w":"gelatin","l":"English","m":"gelling agent","c":[],"note":""}],"note":""}],"note":""},{"w":"glaciēs","l":"Latin","m":"ice","c":[{"w":"glacier","l":"Old French","m":"mass of ice","c":[{"w":"glacier","l":"English","m":"slow river of ice","c":[],"note":""}],"note":""}],"note":"Related Latin formations for freezing"},{"l":"Proto-Germanic","w":"*kaldaz","m":"cold","note":"","c":[{"w":"ċeald","l":"Old English","m":"cold","c":[{"w":"cold","l":"English","m":"low in temperature","c":[],"note":""}],"note":""}]}],"note":"","story":"The first gelatin and a glacier share the idea of setting solid.","score":66.877,"hits":["cold","gelato","glacier"]},{"w":"*sekʷ-","l":"Proto-Indo-European","m":"follow","c":[{"w":"sequī","l":"Latin","m":"follow","c":[{"w":"secundus","l":"Latin","m":"following","c":[{"w":"second","l":"English","m":"next after first","c":[],"note":""}],"note":""},{"w":"suir","l":"Old French","m":"pursue","c":[{"w":"sue","l":"English","m":"take legal action","c":[],"note":"Follow a claim through court"}],"note":""},{"w":"suite","l":"Old French","m":"following","c":[{"w":"suite","l":"English","m":"connected rooms","c":[],"note":"One room follows another"},{"w":"suit","l":"English","m":"matching clothes","c":[],"note":""}],"note":""},{"w":"sequēla","l":"Latin","m":"consequence","c":[{"w":"sequel","l":"English","m":"continuation","c":[],"note":""}],"note":""}],"note":""},{"w":"socius","l":"Latin","m":"companion","c":[{"w":"societās","l":"Latin","m":"fellowship","c":[{"w":"society","l":"English","m":"community","c":[],"note":""}],"note":""}],"note":"A follower became an ally"}],"note":"","story":"Seconds follow firsts. A lawsuit began as the pursuit of a claim.","score":66.867,"hits":["second","society","sue","suit"]},{"w":"*gʰóstis","l":"Proto-Indo-European","m":"guest or stranger","c":[{"l":"Proto-Germanic","w":"*gastiz","m":"visitor","note":"","c":[{"w":"ġiest","l":"Old English","m":"visitor","c":[{"w":"guest","l":"English","m":"visitor","c":[],"note":""}],"note":""}]},{"w":"hostis","l":"Latin","m":"stranger or enemy","c":[{"w":"hostile","l":"English","m":"unfriendly","c":[],"note":"A foreigner became an enemy"}],"note":""},{"w":"hospes","l":"Latin","m":"host or guest","c":[{"w":"hospitālis","l":"Latin","m":"of guests","c":[{"w":"hostel","l":"Old French","m":"lodging","c":[{"w":"hotel","l":"English","m":"lodging for travellers","c":[],"note":""},{"w":"hostel","l":"English","m":"budget lodging","c":[],"note":""}],"note":""},{"w":"hospital","l":"Old French","m":"guesthouse","c":[{"w":"hospital","l":"English","m":"place of care","c":[],"note":"Shelter extended to the sick"}],"note":""}],"note":""}],"note":""}],"note":"","story":"A stranger could receive hospitality or be treated as an enemy.","score":66.635,"hits":["guest"]},{"w":"*kʷetwóres","l":"Proto-Indo-European","m":"four","c":[{"l":"Proto-Germanic","w":"*fedwōr","m":"four","note":"The initial sound changed irregularly, possibly under the influence of five.","c":[{"w":"fēower","l":"Old English","m":"four","c":[{"w":"four","l":"English","m":"twice two","c":[],"note":""}],"note":""}]},{"w":"quattuor","l":"Latin","m":"four","c":[{"w":"quārtus","l":"Latin","m":"fourth","c":[{"w":"quartier","l":"Old French","m":"fourth part","c":[{"w":"quarter","l":"English","m":"one fourth","c":[],"note":""}],"note":""}],"note":""},{"w":"quadrum","l":"Latin","m":"square","c":[{"w":"squadra","l":"Italian","m":"square formation","c":[{"w":"squad","l":"English","m":"small team","c":[],"note":""}],"note":""}],"note":""},{"w":"quadrātus","l":"Latin","m":"squared","c":[{"w":"quadratic","l":"English","m":"of the second degree","c":[],"note":"A square multiplies a number by itself"}],"note":""}],"note":""}],"note":"","story":"A squad is related to a square formation. A quarter cuts a whole into four.","score":66.535,"hits":["quadratic"]},{"w":"*ǵews-","l":"Proto-Indo-European","m":"taste","c":[{"w":"gustus","l":"Latin","m":"taste","c":[{"w":"gusto","l":"Italian","m":"taste or pleasure","c":[{"w":"gusto","l":"English","m":"enthusiasm","c":[],"note":""}],"note":""},{"w":"gost","l":"Old French","m":"taste","c":[{"w":"dégoût","l":"French","m":"distaste","c":[{"w":"disgust","l":"English","m":"revulsion","c":[],"note":""}],"note":""}],"note":""}],"note":""},{"w":"ċēosan","l":"Old English","m":"test or choose","c":[{"w":"choose","l":"English","m":"select","c":[],"note":"Trying something led to selecting it"}],"note":""},{"w":"gustāre","l":"Latin","m":"taste","c":[{"w":"gustatory","l":"English","m":"relating to taste","c":[],"note":""}],"note":""}],"note":"","story":"A good taste gave gusto its enthusiasm. A bad one gave us disgust.","score":66.366,"hits":[]},{"w":"*dʰéǵʰōm","l":"Proto-Indo-European","m":"earth","c":[{"w":"humus","l":"Latin","m":"ground","c":[{"w":"humilis","l":"Latin","m":"low","c":[{"w":"humble","l":"English","m":"modest","c":[],"note":""},{"w":"humiliate","l":"English","m":"shame someone","c":[],"note":"Bring someone low"}],"note":""}],"note":""},{"w":"homō","l":"Latin","m":"human","c":[{"w":"hūmānus","l":"Latin","m":"human","c":[{"w":"human","l":"English","m":"person","c":[],"note":""}],"note":""}],"note":""},{"w":"χθών","l":"Ancient Greek","m":"earth","c":[{"w":"chthonic","l":"English","m":"of the underworld","c":[],"note":"Things beneath the ground"}],"note":""}],"note":"","story":"A human was an earthling. Humility keeps the image of being close to the ground.","score":66.308,"hits":[]},{"w":"*sóh₂wl̥","l":"Proto-Indo-European","m":"sun","c":[{"w":"sōl","l":"Latin","m":"sun","c":[{"w":"sōlāris","l":"Latin","m":"of the sun","c":[{"w":"solar","l":"English","m":"relating to the sun","c":[],"note":"The ending -āris gives the sense of relating to."}],"note":""},{"w":"sōlstitium","l":"Latin","m":"sun standing still","c":[{"w":"solstice","l":"English","m":"turning of the season","c":[],"note":"The sun seems to pause in its yearly drift"}],"note":""}],"note":""},{"w":"ἥλιος","l":"Ancient Greek","m":"sun","c":[{"w":"helium","l":"English","m":"light gas","c":[],"note":"Named for the sun"},{"w":"heliocentric","l":"English","m":"sun-centred","c":[],"note":"The sun occupies the centre"}],"note":""}],"note":"","story":"Helium was detected in sunlight before it was isolated on Earth.","score":66.034,"hits":["helium","solar"]},{"w":"*(s)ker-","l":"Proto-Indo-European","m":"cut","c":[{"w":"*skurtijǭ","l":"Proto-Germanic","m":"short garment","c":[{"w":"skyrta","l":"Old Norse","m":"shirt","c":[{"w":"skirt","l":"English","m":"lower garment","c":[],"note":"The Norse form kept sk and narrowed to the lower part"}],"note":""},{"w":"sċyrte","l":"Old English","m":"tunic","c":[{"w":"shirt","l":"English","m":"upper garment","c":[],"note":"Old English sc developed a sh sound"}],"note":""}],"note":""},{"w":"skor","l":"Old Norse","m":"notch","c":[{"w":"score","l":"English","m":"tally of points","c":[],"note":"People cut notches to keep count"}],"note":""},{"w":"sċieran","l":"Old English","m":"cut","c":[{"w":"shear","l":"English","m":"clip wool","c":[],"note":""}],"note":""},{"w":"sċort","l":"Old English","m":"cut off","c":[{"w":"short","l":"English","m":"limited in length","c":[],"note":""}],"note":""}],"note":"","story":"Scores were once notches. A skirt and a shirt are two different cuts of the same Germanic word.","score":65.77,"hits":["score","shear","short"]},{"w":"*webʰ-","l":"Proto-Indo-European","m":"weave","c":[{"w":"*webaną","l":"Proto-Germanic","m":"weave","c":[{"w":"wefan","l":"Old English","m":"weave","c":[{"w":"weave","l":"English","m":"interlace","c":[],"note":""}],"note":""}],"note":""},{"w":"webb","l":"Old English","m":"woven fabric","c":[{"w":"web","l":"English","m":"network","c":[],"note":"Threads gave a name to linked pages"}],"note":""},{"w":"weft","l":"Old English","m":"woven thread","c":[{"w":"weft","l":"English","m":"crosswise yarn","c":[],"note":""}],"note":""},{"w":"wafel","l":"Dutch","m":"honeycomb cake","c":[{"w":"waffle","l":"English","m":"griddled cake","c":[],"note":""}],"note":""}],"note":"","story":"Waffles got their name from a honeycomb pattern that resembles weaving.","score":65.664,"hits":["waffle","weave","web"]},{"w":"*dem-","l":"Proto-Indo-European","m":"build","c":[{"w":"timber","l":"Old English","m":"building material","c":[{"w":"timber","l":"English","m":"wood for building","c":[],"note":""}],"note":""},{"w":"domus","l":"Latin","m":"house","c":[{"w":"dominus","l":"Latin","m":"master of a house","c":[{"w":"dominate","l":"English","m":"control","c":[],"note":""},{"w":"don","l":"English","m":"title of respect","c":[],"note":"Through Spanish"}],"note":""},{"w":"domesticus","l":"Latin","m":"of the household","c":[{"w":"domestic","l":"English","m":"relating to home","c":[],"note":""}],"note":""}],"note":""}],"note":"","story":"Timber was building material. Latin turned the house into a title for its owner.","score":65.638,"hits":["don","timber"]},{"w":"*gʷṓws","l":"Proto-Indo-European","m":"cow","c":[{"l":"Proto-Germanic","w":"*kūz","m":"cow","note":"The older g sound became a k sound in Germanic.","c":[{"w":"cū","l":"Old English","m":"cow","c":[{"w":"cow","l":"English","m":"female bovine","c":[],"note":""}],"note":""}]},{"w":"bōs","l":"Latin","m":"ox","c":[{"w":"bovīnus","l":"Latin","m":"of cattle","c":[{"w":"bovine","l":"English","m":"relating to cattle","c":[],"note":""}],"note":""},{"w":"boef","l":"Old French","m":"ox","c":[{"w":"beef","l":"English","m":"cattle meat","c":[],"note":""}],"note":""}],"note":""},{"w":"βοῦς","l":"Ancient Greek","m":"ox","c":[{"w":"βουκόλος","l":"Ancient Greek","m":"herdsman","c":[{"w":"bucolic","l":"English","m":"idyllic and rural","c":[],"note":"Pastoral poetry celebrated herders"}],"note":""}],"note":""}],"note":"","story":"The adjective for a peaceful countryside comes from a Greek herdsman.","score":65.396,"hits":["beef","cow"]},{"w":"*bʰreg-","l":"Proto-Indo-European","m":"break","c":[{"w":"brecan","l":"Old English","m":"shatter","c":[{"w":"break","l":"English","m":"split apart","c":[],"note":""}],"note":""},{"w":"frangere","l":"Latin","m":"break","c":[{"w":"fractiō","l":"Latin","m":"breaking","c":[{"w":"fraction","l":"English","m":"part of a whole","c":[],"note":""}],"note":""},{"w":"fractūra","l":"Latin","m":"break","c":[{"w":"fracture","l":"English","m":"crack in a bone","c":[],"note":"Medicine narrowed a general break to a broken bone."}],"note":""},{"w":"fragilis","l":"Latin","m":"easily broken","c":[{"w":"fragile","l":"English","m":"delicate","c":[],"note":""}],"note":""}],"note":""}],"note":"","story":"A fraction is a broken whole. A fragile thing is liable to break.","score":65.077,"hits":["break","fraction","fracture"]},{"w":"*péḱu","l":"Proto-Indo-European","m":"cattle or wealth","c":[{"w":"feoh","l":"Old English","m":"cattle or money","c":[{"w":"fee","l":"English","m":"payment","c":[],"note":""}],"note":""},{"w":"pecū","l":"Latin","m":"cattle","c":[{"w":"pecūnia","l":"Latin","m":"money","c":[{"w":"pecuniary","l":"English","m":"financial","c":[],"note":""}],"note":""},{"w":"pecūlium","l":"Latin","m":"private property","c":[{"w":"peculiar","l":"English","m":"distinctive","c":[],"note":"Belonging to one person became unusual"}],"note":""}],"note":""},{"w":"pecus","l":"Latin","m":"flock","c":[{"w":"pecora","l":"Italian","m":"sheep","c":[{"w":"pecorino","l":"English","m":"sheep’s milk cheese","c":[],"note":"Italian pecora means sheep"}],"note":""}],"note":""}],"note":"","story":"Livestock was movable wealth. That history links a fee with money and farm animals.","score":64.668,"hits":["fee"]},{"w":"*wódr̥","l":"Proto-Indo-European","m":"water","c":[{"l":"Proto-Germanic","w":"*watōr","m":"water","note":"","c":[{"w":"wæter","l":"Old English","m":"water","c":[{"w":"water","l":"English","m":"liquid of rivers","c":[],"note":""}],"note":""}]},{"w":"ὕδωρ","l":"Ancient Greek","m":"water","c":[{"w":"ὕδρα","l":"Ancient Greek","m":"water snake","c":[{"w":"hydra","l":"English","m":"many-headed monster","c":[],"note":"The water snake became a monster in Greek myth."}],"note":""},{"w":"hydrogène","l":"French","m":"water former","c":[{"w":"hydrogen","l":"English","m":"lightest element","c":[],"note":""}],"note":""}],"note":""},{"w":"otor","l":"Old English","m":"river animal","c":[{"w":"otter","l":"English","m":"aquatic mammal","c":[],"note":"Its old name meant water animal"}],"note":""}],"note":"","story":"Water named a mythical snake in Greek and a real river animal in Germanic.","score":64.608,"hits":["hydrogen","water"]},{"w":"*deh₃-","l":"Proto-Indo-European","m":"give","c":[{"w":"διδόναι","l":"Ancient Greek","m":"give","c":[{"w":"δόσις","l":"Ancient Greek","m":"giving","c":[{"w":"dose","l":"English","m":"measured amount","c":[],"note":""}],"note":""}],"note":""},{"w":"dare","l":"Latin","m":"give","c":[{"w":"data","l":"Latin","m":"given","c":[{"w":"date","l":"English","m":"calendar day","c":[],"note":"A letter formula began with given"}],"note":""},{"w":"datum","l":"Latin","m":"thing given","c":[{"w":"data","l":"English","m":"recorded information","c":[],"note":"Latin plural of datum"}],"note":""},{"w":"dōnum","l":"Latin","m":"gift","c":[{"w":"donate","l":"English","m":"give freely","c":[],"note":""}],"note":""}],"note":""}],"note":"","story":"A dose was something given. A date on a letter once recorded when it was given.","score":64.566,"hits":["date"]},{"w":"*káput-","l":"Proto-Indo-European","m":"head","c":[{"w":"caput","l":"Latin","m":"head","c":[{"w":"chef","l":"Old French","m":"head or leader","c":[{"w":"chef","l":"English","m":"kitchen leader","c":[],"note":"Short for head of the kitchen"},{"w":"chief","l":"English","m":"leader","c":[],"note":""}],"note":""},{"w":"caboche","l":"Old French","m":"head","c":[{"w":"cabbage","l":"English","m":"leafy vegetable","c":[],"note":""}],"note":"A round vegetable resembles a head"},{"w":"capitāneus","l":"Latin","m":"principal","c":[{"w":"captain","l":"English","m":"commander","c":[],"note":""}],"note":""}],"note":""},{"l":"Proto-Germanic","w":"*haubudą","m":"head","note":"The older initial k sound became Germanic h.","c":[{"w":"hēafod","l":"Old English","m":"head","c":[{"w":"head","l":"English","m":"top of the body","c":[],"note":""}],"note":""}]}],"note":"","story":"The person in charge and a round vegetable both take their names from a head.","score":64.363,"hits":["cabbage","captain","chef","chief","head"]},{"w":"*nókʷts","l":"Proto-Indo-European","m":"night","c":[{"w":"nox","l":"Latin","m":"night","c":[{"w":"nocturnus","l":"Latin","m":"nightly","c":[{"w":"nocturne","l":"French","m":"night composition","c":[{"w":"nocturne","l":"English","m":"music evoking night","c":[],"note":""}],"note":""},{"w":"nocturnal","l":"English","m":"active at night","c":[],"note":""}],"note":""},{"w":"aequinoctium","l":"Latin","m":"equal night","c":[{"w":"equinox","l":"English","m":"seasonal crossing","c":[],"note":"Latin aequus adds equal to night."}],"note":""}],"note":""},{"l":"Proto-Germanic","w":"*nahts","m":"night","note":"","c":[{"w":"niht","l":"Old English","m":"night","c":[{"w":"night","l":"English","m":"dark part of day","c":[],"note":"The gh once represented a consonant like the ch in loch."}],"note":""}]}],"note":"","story":"A nocturne evokes the night. An equinox gives night and day nearly equal time.","score":64.131,"hits":["night","nocturnal"]},{"w":"*septḿ̥","l":"Proto-Indo-European","m":"seven","c":[{"l":"Proto-Germanic","w":"*sebun","m":"seven","note":"","c":[{"w":"seofon","l":"Old English","m":"seven","c":[{"w":"seven","l":"English","m":"six plus one","c":[],"note":""}],"note":""}]},{"w":"septem","l":"Latin","m":"seven","c":[{"w":"September","l":"Latin","m":"seventh month","c":[{"w":"September","l":"English","m":"ninth month","c":[],"note":"Counting from March once put it seventh."}],"note":""}],"note":""},{"w":"ἑπτά","l":"Ancient Greek","m":"seven","c":[{"w":"heptagon","l":"English","m":"seven-sided figure","c":[],"note":""},{"w":"heptathlon","l":"English","m":"seven-event contest","c":[],"note":""}],"note":""}],"note":"","story":"September keeps the number seven even though it moved to ninth place.","score":64.054,"hits":["seven"]},{"w":"*h₁es-","l":"Proto-Indo-European","m":"be","c":[{"w":"esse","l":"Latin","m":"be","c":[{"w":"essentia","l":"Latin","m":"being","c":[{"w":"essence","l":"English","m":"basic nature","c":[],"note":""}],"note":""},{"w":"praesēns","l":"Latin","m":"being before one","c":[{"w":"present","l":"English","m":"here now","c":[],"note":"The first part adds the idea of being before someone."}],"note":""},{"w":"absēns","l":"Latin","m":"being away","c":[{"w":"absent","l":"English","m":"missing","c":[],"note":""}],"note":""}],"note":""},{"w":"is","l":"Old English","m":"exists","c":[{"w":"is","l":"English","m":"form of be","c":[],"note":""}],"note":""}],"note":"","story":"Essence asks what something is. A present thing is there before you.","score":63.959,"hits":[]},{"w":"*péth₂r̥","l":"Proto-Indo-European","m":"feather","c":[{"w":"feþer","l":"Old English","m":"feather","c":[{"w":"feather","l":"English","m":"bird covering","c":[],"note":""}],"note":""},{"w":"penna","l":"Latin","m":"feather","c":[{"w":"penne","l":"Old French","m":"quill","c":[{"w":"pen","l":"English","m":"writing tool","c":[],"note":"A sharpened quill held ink"}],"note":""},{"w":"pennacchio","l":"Italian","m":"plume","c":[{"w":"panache","l":"French","m":"plume","c":[{"w":"panache","l":"English","m":"flamboyant style","c":[],"note":""}],"note":""}],"note":""},{"w":"penna","l":"Italian","m":"quill","c":[{"w":"penne","l":"English","m":"tubular pasta","c":[],"note":"Cut like the tip of a pen"}],"note":""}],"note":""}],"note":"","story":"Pens were feathers. A showy plume became a style of its own.","score":63.138,"hits":["feather","panache","pen"]},{"w":"*bʰendʰ-","l":"Proto-Indo-European","m":"bind","c":[{"w":"*bindaną","l":"Proto-Germanic","m":"bind","c":[{"w":"bindan","l":"Old English","m":"tie","c":[{"w":"bind","l":"English","m":"fasten","c":[],"note":""}],"note":""}],"note":""},{"w":"band","l":"Old Norse","m":"tie","c":[{"w":"band","l":"English","m":"group or strip","c":[],"note":"A tie can unite people"},{"w":"bond","l":"English","m":"obligation","c":[],"note":""}],"note":""},{"w":"बाँधना","l":"Hindi","m":"to tie","c":[{"w":"bandana","l":"English","m":"patterned scarf","c":[],"note":"Named for tying cloth before dyeing"}],"note":""}],"note":"","story":"A strip of cloth, a group of people and a legal promise all hold things together.","score":63.054,"hits":["band","bandana","bind"]},{"w":"*leǵ-","l":"Proto-Indo-European","m":"gather","c":[{"w":"legere","l":"Latin","m":"gather or read","c":[{"w":"colligere","l":"Latin","m":"bring together","c":[{"w":"collect","l":"English","m":"gather","c":[],"note":""}],"note":""},{"w":"ēligere","l":"Latin","m":"choose out","c":[{"w":"elect","l":"English","m":"choose by vote","c":[],"note":""}],"note":""},{"w":"lectūra","l":"Latin","m":"reading","c":[{"w":"lecture","l":"English","m":"teaching talk","c":[],"note":"A public reading became a talk"}],"note":""}],"note":""},{"w":"λέγειν","l":"Ancient Greek","m":"gather or say","c":[{"w":"λόγος","l":"Ancient Greek","m":"word or account","c":[{"w":"logic","l":"English","m":"study of reasoning","c":[],"note":""}],"note":""}],"note":""}],"note":"","story":"A collection gathers objects. An election gathers a choice from many possibilities.","score":62.877,"hits":["collect"]},{"w":"*spek-","l":"Proto-Indo-European","m":"look","c":[{"w":"specere","l":"Latin","m":"look","c":[{"w":"spectāre","l":"Latin","m":"watch","c":[{"w":"spectator","l":"English","m":"onlooker","c":[],"note":""}],"note":""},{"w":"speculārī","l":"Latin","m":"observe","c":[{"w":"speculate","l":"English","m":"consider possibilities","c":[],"note":"Observation became reflection"}],"note":""},{"w":"respicere","l":"Latin","m":"look back","c":[{"w":"respect","l":"English","m":"esteem","c":[],"note":"Looking back became paying regard"}],"note":""}],"note":""},{"w":"σκοπεῖν","l":"Ancient Greek","m":"examine","c":[{"w":"telescope","l":"English","m":"distant viewing tool","c":[],"note":"Joined to a word for far"}],"note":""}],"note":"","story":"A spectator watches a game. A telescope helps you look into the distance.","score":62.824,"hits":[]},{"w":"*séh₂ls","l":"Proto-Indo-European","m":"salt","c":[{"w":"sāl","l":"Latin","m":"salt","c":[{"w":"insalata","l":"Italian","m":"salted dish","c":[{"w":"salad","l":"English","m":"mixed dish","c":[],"note":"Through French salade"}],"note":""},{"w":"salsus","l":"Latin","m":"salted","c":[{"w":"sauce","l":"English","m":"liquid seasoning","c":[],"note":"Through French"},{"w":"salsa","l":"English","m":"spicy relish","c":[],"note":"Through Spanish"}],"note":""}],"note":""},{"w":"ἅλς","l":"Ancient Greek","m":"salt","c":[{"w":"halogen","l":"English","m":"reactive element","c":[],"note":"Combined with a word for producing"}],"note":""},{"l":"Proto-Germanic","w":"*saltą","m":"salt","note":"","c":[{"w":"sealt","l":"Old English","m":"salt","c":[{"w":"salt","l":"English","m":"crystalline seasoning","c":[],"note":""}],"note":""}]}],"note":"","story":"A salad was seasoned with salt. Halogens are literally salt producers.","score":62.758,"hits":["halogen","salt"]},{"w":"*bʰeh₂-","l":"Proto-Indo-European","m":"speak","c":[{"w":"fārī","l":"Latin","m":"speak","c":[{"w":"fābula","l":"Latin","m":"tale","c":[{"w":"fable","l":"Old French","m":"story","c":[{"w":"fable","l":"English","m":"moral tale","c":[],"note":""}],"note":""}],"note":""},{"w":"fātum","l":"Latin","m":"thing spoken","c":[{"w":"fate","l":"English","m":"destiny","c":[],"note":"A divine pronouncement settled the future"}],"note":""},{"w":"īnfāns","l":"Latin","m":"unable to speak","c":[{"w":"infant","l":"English","m":"baby","c":[],"note":"The prefix takes away speech"}],"note":""}],"note":""},{"w":"fāma","l":"Latin","m":"report","c":[{"w":"fame","l":"English","m":"renown","c":[],"note":"A report circulating by word of mouth became renown."}],"note":""}],"note":"","story":"A fable is told. Fate was what had been spoken.","score":62.601,"hits":["fable"]},{"w":"*ǵr̥h₂nóm","l":"Proto-Indo-European","m":"grain","c":[{"w":"corn","l":"Old English","m":"cereal grain","c":[{"w":"corn","l":"English","m":"maize in North America","c":[],"note":""}],"note":""},{"w":"grānum","l":"Latin","m":"grain","c":[{"w":"grain","l":"Old French","m":"seed","c":[{"w":"grain","l":"English","m":"cereal seed","c":[],"note":""}],"note":""},{"w":"granito","l":"Italian","m":"grainy","c":[{"w":"granite","l":"English","m":"speckled rock","c":[],"note":"Visible mineral grains suggested the name"}],"note":""},{"w":"grānica","l":"Latin","m":"grain store","c":[{"w":"grange","l":"Old French","m":"barn","c":[{"w":"grange","l":"English","m":"farmhouse","c":[],"note":""}],"note":""}],"note":""}],"note":""}],"note":"","story":"A grange stored grain. A granite surface looks strewn with little grains.","score":62.569,"hits":["corn","grain","grange"]},{"w":"*ḱm̥tóm","l":"Proto-Indo-European","m":"hundred","c":[{"w":"centum","l":"Latin","m":"hundred","c":[{"w":"cent","l":"French","m":"hundred","c":[{"w":"cent","l":"English","m":"hundredth of a dollar","c":[],"note":""}],"note":""},{"w":"centipeda","l":"Latin","m":"many-legged creature","c":[{"w":"centipede","l":"English","m":"many-legged animal","c":[],"note":""}],"note":"Literally a hundred feet"},{"w":"century","l":"English","m":"hundred years","c":[],"note":"A group of a hundred"}],"note":""},{"w":"hundred","l":"Old English","m":"hundred","c":[{"w":"hundred","l":"English","m":"ten tens","c":[],"note":""}],"note":""}],"note":"","story":"A coin and a many-legged animal both carry the number one hundred.","score":62.366,"hits":["cent","hundred"]},{"w":"*h₁éḱwos","l":"Proto-Indo-European","m":"horse","c":[{"w":"equus","l":"Latin","m":"horse","c":[{"w":"equestrian","l":"English","m":"of horse riding","c":[],"note":""},{"w":"equine","l":"English","m":"of horses","c":[],"note":""}],"note":""},{"w":"ἵππος","l":"Ancient Greek","m":"horse","c":[{"w":"ἱπποπόταμος","l":"Ancient Greek","m":"river horse","c":[{"w":"hippopotamus","l":"English","m":"river horse","c":[],"note":"Joined to a word for river"}],"note":""},{"w":"ἱππόδρομος","l":"Ancient Greek","m":"racecourse","c":[{"w":"hippodrome","l":"English","m":"racing arena","c":[],"note":"A course for horses"}],"note":""}],"note":""}],"note":"","story":"Greek hides a horse in a river animal. Latin keeps one in the saddle.","score":62.248,"hits":[]},{"w":"*peh₃-","l":"Proto-Indo-European","m":"drink","c":[{"w":"pōtāre","l":"Latin","m":"drink","c":[{"w":"pōtiō","l":"Latin","m":"drink","c":[{"w":"puison","l":"Old French","m":"drink or dose","c":[{"w":"poison","l":"English","m":"harmful substance","c":[],"note":"The harmful dose became the main sense"}],"note":""},{"w":"pocion","l":"Old French","m":"medicinal drink","c":[{"w":"potion","l":"English","m":"special drink","c":[],"note":""}],"note":""}],"note":""},{"w":"potable","l":"English","m":"fit to drink","c":[],"note":""}],"note":""},{"w":"πίνειν","l":"Ancient Greek","m":"drink","c":[{"w":"συμπόσιον","l":"Ancient Greek","m":"drinking together","c":[{"w":"symposium","l":"English","m":"scholarly meeting","c":[],"note":"Conversation outlasted the drinking"}],"note":""}],"note":""}],"note":"","story":"Poison and potion were drinks. Potable water is water fit to drink.","score":62.189,"hits":["potable"]},{"w":"*ten-","l":"Proto-Indo-European","m":"stretch","c":[{"w":"tendere","l":"Latin","m":"stretch","c":[{"w":"tenta","l":"Latin","m":"stretched coverings","c":[{"w":"tent","l":"English","m":"portable shelter","c":[],"note":""}],"note":""},{"w":"tentiō","l":"Latin","m":"stretching","c":[{"w":"tension","l":"English","m":"strain","c":[],"note":""}],"note":""},{"w":"attendere","l":"Latin","m":"stretch toward","c":[{"w":"attend","l":"English","m":"pay attention","c":[],"note":"The mind reaches toward something"}],"note":""}],"note":""},{"w":"τείνειν","l":"Ancient Greek","m":"stretch","c":[{"w":"τένων","l":"Ancient Greek","m":"sinew","c":[{"w":"tendon","l":"English","m":"cord joining muscle to bone","c":[],"note":""}],"note":""}],"note":""}],"note":"","story":"A tent is stretched fabric. A tendon pulls tight.","score":62.167,"hits":["tendon"]},{"w":"*wóyh₁nom","l":"Proto-Indo-European","m":"wine","c":[{"w":"vīnum","l":"Latin","m":"wine","c":[{"w":"vin","l":"Old French","m":"wine","c":[{"w":"vinaigre","l":"Old French","m":"sour wine","c":[{"w":"vinegar","l":"English","m":"acidic seasoning","c":[],"note":""}],"note":""}],"note":""},{"w":"vīnea","l":"Latin","m":"vineyard","c":[{"w":"vigne","l":"Old French","m":"grapevine","c":[{"w":"vine","l":"English","m":"climbing plant","c":[],"note":""}],"note":""}],"note":""},{"w":"wīn","l":"Old English","m":"wine","c":[{"w":"wine","l":"English","m":"fermented grape drink","c":[],"note":"Germanic speakers borrowed the Latin name of the drink."}],"note":""}],"note":""},{"w":"οἶνος","l":"Ancient Greek","m":"wine","c":[{"w":"oenology","l":"English","m":"study of wine","c":[],"note":""}],"note":""}],"note":"","story":"A vineyard grows the fruit. Vinegar is sour wine.","score":62.059,"hits":["vine","wine"]},{"w":"*leykʷ-","l":"Proto-Indo-European","m":"leave behind","c":[{"w":"relinquere","l":"Latin","m":"leave behind","c":[{"w":"reliquiae","l":"Latin","m":"remains","c":[{"w":"relic","l":"English","m":"surviving object","c":[],"note":""}],"note":""},{"w":"relictus","l":"Latin","m":"left behind","c":[{"w":"relict","l":"English","m":"survivor","c":[],"note":""}],"note":""}],"note":""},{"w":"λείπειν","l":"Ancient Greek","m":"leave","c":[{"w":"ἔκλειψις","l":"Ancient Greek","m":"disappearance","c":[{"w":"eclipse","l":"English","m":"obscuring of a body","c":[],"note":""}],"note":""},{"w":"ἔλλειψις","l":"Ancient Greek","m":"omission","c":[{"w":"ellipsis","l":"English","m":"omitted words","c":[],"note":"An omitted phrase leaves a gap."}],"note":""}],"note":""}],"note":"","story":"A relic is something left behind. An eclipse was a temporary disappearance.","score":61.664,"hits":[]},{"w":"*welh₁-","l":"Proto-Indo-European","m":"choose","c":[{"w":"willa","l":"Old English","m":"desire","c":[{"w":"will","l":"English","m":"intention","c":[],"note":""}],"note":""},{"w":"velle","l":"Latin","m":"wish","c":[{"w":"voluntās","l":"Latin","m":"free choice","c":[{"w":"voluntary","l":"English","m":"freely chosen","c":[],"note":""},{"w":"volunteer","l":"English","m":"willing helper","c":[],"note":"Through French volontaire"}],"note":""},{"w":"volitio","l":"Latin","m":"act of willing","c":[{"w":"volition","l":"English","m":"conscious choice","c":[],"note":""}],"note":""}],"note":""}],"note":"","story":"Willing something links a volunteer and a last will.","score":61.615,"hits":["volition","will"]},{"w":"*ph₂tḗr","l":"Proto-Indo-European","m":"father","c":[{"w":"pater","l":"Latin","m":"father","c":[{"w":"patrōnus","l":"Latin","m":"protector","c":[{"w":"patron","l":"English","m":"supporter","c":[],"note":"A fatherly protector became a supporter."}],"note":""},{"w":"paternus","l":"Latin","m":"of a father","c":[{"w":"paternal","l":"English","m":"fatherly","c":[],"note":""}],"note":""}],"note":""},{"w":"πατήρ","l":"Ancient Greek","m":"father","c":[{"w":"πατρίς","l":"Ancient Greek","m":"homeland","c":[{"w":"πατριώτης","l":"Ancient Greek","m":"fellow countryman","c":[{"w":"patriot","l":"English","m":"devoted citizen","c":[],"note":""}],"note":""}],"note":""}],"note":""},{"l":"Proto-Germanic","w":"*fadēr","m":"father","note":"Germanic shifted initial *p to f. Latin pater kept p.","c":[{"w":"fæder","l":"Old English","m":"father","c":[{"w":"father","l":"English","m":"male parent","c":[],"note":"Old English fæder had d where modern father has voiced th."}],"note":""}]}],"note":"","story":"A patron had a fatherly role. A patriot was tied to a fatherland.","score":61.407,"hits":["father"]},{"w":"*médʰyos","l":"Proto-Indo-European","m":"middle","c":[{"w":"medius","l":"Latin","m":"middle","c":[{"w":"merīdiēs","l":"Latin","m":"noon","c":[{"w":"meridian","l":"English","m":"line of longitude","c":[],"note":"Local noon occurs as the sun crosses it"}],"note":""},{"w":"mezzo","l":"Italian","m":"half","c":[{"w":"mezzanine","l":"English","m":"intermediate floor","c":[],"note":""}],"note":""},{"w":"mediate","l":"English","m":"come between sides","c":[],"note":""}],"note":""},{"w":"mid","l":"Old English","m":"middle","c":[{"w":"mid","l":"English","m":"halfway","c":[],"note":""}],"note":""}],"note":"","story":"A mezzanine sits between floors. A meridian once marked the middle of the day.","score":61.02,"hits":["mediate","meridian","mezzanine","mid"]},{"w":"*kʷekʷlóm","l":"Proto-Indo-European","m":"wheel","c":[{"l":"Proto-Germanic","w":"*hwehwlą","m":"wheel","note":"","c":[{"w":"hwēol","l":"Old English","m":"wheel","c":[{"w":"wheel","l":"English","m":"rotating disc","c":[],"note":""}],"note":""}]},{"w":"κύκλος","l":"Ancient Greek","m":"ring","c":[{"w":"cyclus","l":"Latin","m":"recurring period","c":[{"w":"cycle","l":"English","m":"recurring series","c":[],"note":""}],"note":""},{"w":"cyclone","l":"English","m":"rotating storm","c":[],"note":"Named for circular motion"},{"w":"bicycle","l":"English","m":"two-wheeled vehicle","c":[],"note":"Bi- supplies the number of wheels"}],"note":""}],"note":"","story":"A wheel rolls. A cycle returns to its starting point.","score":60.898,"hits":["wheel"]},{"w":"*péh₂wr̥","l":"Proto-Indo-European","m":"fire","c":[{"l":"Proto-Germanic","w":"*fōr","m":"fire","note":"","c":[{"w":"fȳr","l":"Old English","m":"fire","c":[{"w":"fire","l":"English","m":"combustion","c":[],"note":""}],"note":""}]},{"w":"πῦρ","l":"Ancient Greek","m":"fire","c":[{"w":"πυρά","l":"Ancient Greek","m":"funeral fire","c":[{"w":"pyre","l":"English","m":"heap for burning","c":[],"note":""}],"note":""},{"w":"pyrotechnics","l":"English","m":"firework craft","c":[],"note":"Fire plus skill"},{"w":"pyromania","l":"English","m":"urge to set fires","c":[],"note":"Fire plus madness"}],"note":""}],"note":"","story":"Fireworks and funeral pyres use the same Greek fire.","score":60.717,"hits":["fire","pyre"]},{"w":"*dn̥ǵʰwéh₂s","l":"Proto-Indo-European","m":"tongue","c":[{"l":"Proto-Germanic","w":"*tungǭ","m":"tongue","note":"The older initial d became t in Germanic.","c":[{"w":"tunge","l":"Old English","m":"tongue","c":[{"w":"tongue","l":"English","m":"organ of speech","c":[],"note":""}],"note":""}]},{"w":"lingua","l":"Latin","m":"tongue","c":[{"w":"langage","l":"Old French","m":"speech","c":[{"w":"language","l":"English","m":"system of speech","c":[],"note":""}],"note":""},{"w":"linguist","l":"English","m":"student of language","c":[],"note":""},{"w":"lingua","l":"Italian","m":"tongue","c":[{"w":"lingo","l":"English","m":"specialist jargon","c":[],"note":"Probably through a Romance language"}],"note":""}],"note":""}],"note":"","story":"The body part gave its name to speech in several languages.","score":60.55,"hits":["language","lingo","tongue"]}];
+let family = 0,
+  wide = true,
+  treeSVG = "",
+  notes = true;
+function ends(t) {
+  return t.c.length ? t.c.flatMap(ends) : [t.w];
+}
+const names = families.map((f, k) => num(k) + " · " + f.w + "  /  " + f.m);
+$("#choose").innerHTML = names
+  .map((n, k) => '<option value="' + k + '">' + n + "</option>")
+  .join("");
+function sample(f) {
+  let w = ends(f);
+  return (
+    {
+      "*weyd-": ["history", "envy"],
+      "*bʰer-": ["euphoria", "burden"],
+      "*ǵenh₁-": ["engine", "oxygen"],
+      "*h₃okʷ-": ["window", "autopsy"],
+      "*sed-": ["chair", "cathedral"],
+      "*ḱḗr": ["record", "heart"],
+      "*h₂stḗr": ["astronaut", "disaster"],
+      "*peh₃-": ["poison", "symposium"],
+      "*h₃dónts": ["tooth", "dandelion"],
+    }[f.w] || [w[0], w.at(-1)]
+  );
+}
+function initTree(j, matched) {
+  family = (j + families.length) % families.length;
+  let f = families[family],
+    words = ends(f);
+  $("#choose").value = family;
+  $("#matches").innerHTML = "";
+  $("#query").value = "";
+  let pair = sample(f);
+  if (matched && words.includes(matched) && !pair.includes(matched))
+    pair[0] = matched;
+  $("#forest p").textContent = f.story;
+  $("#left").innerHTML = $("#right").innerHTML = words
+    .map((w) => "<option>" + w + "</option>")
+    .join("");
+  $("#left").value = pair[0];
+  $("#right").value = pair[1];
+  drawTree();
+}
+$("#backF").onclick = () => initTree(family - 1);
+$("#nextF").onclick = () => initTree(family + 1);
+$("#choose").onchange = (e) => initTree(+e.target.value);
+$("#shuffleF").onclick = () =>
+  initTree(family + 1 + Math.floor(Math.random() * 99));
+$("#query").oninput = (e) => {
+  let q = clean(e.target.value.trim()),
+    hits = [];
+  if (q)
+    families.forEach((f, k) => {
+      let ws = ends(f),
+        w = ws.find((w) => clean(w).includes(q));
+      if (w || clean(JSON.stringify(f)).includes(q))
+        hits.push([w ? 0 : 1, k, w || ""]);
+    });
+  $("#matches").innerHTML =
+    hits
+      .sort((a, b) => a[0] - b[0])
+      .map(
+        ([_, k, w]) =>
+          '<button data-f="' +
+          k +
+          '" data-w="' +
+          w +
+          '">' +
+          names[k] +
+          " · " +
+          ends(families[k]).join(", ") +
+          "</button>",
+      )
+      .join("") || (q ? "No families found" : "");
+};
+$("#matches").onclick = (e) => {
+  let b = e.target.closest("button");
+  if (b) {
+    if (b.dataset.w) wide = false;
+    initTree(+b.dataset.f, b.dataset.w);
+  }
+};
+$("#why").onclick = () => {
+  notes = !notes;
+  $("#why").textContent = notes ? "Hide notes" : "Show notes";
+  drawTree();
+};
+const esc = (s) =>
+  s.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
+const measure = document.createElement("canvas").getContext("2d");
+function wrap(s, font, width) {
+  measure.font = font;
+  let lines = [""];
+  for (let w of s.split(" ")) {
+    let n = lines.length - 1,
+      v = (lines[n] + " " + w).trim();
+    if (lines[n] && measure.measureText(v).width > width) lines.push(w);
+    else lines[n] = v;
+  }
+  return lines;
+}
+function drawTree() {
+  let f = families[family],
+    pair = [$("#left").value, $("#right").value],
+    nodes = [],
+    lines = [],
+    leaves = 0,
+    depth = 0;
+  $("#forest h1").textContent = wide ? f.w + " · " + f.m : pair.join(" & ");
+  function layout(t, n) {
+    let children = t.c
+      .filter((c) => wide || ends(c).some((w) => pair.includes(w)))
+      .map((c) => layout(c, n + 1));
+    let x = children.length
+      ? (children[0].x + children.at(-1).x) / 2
+      : 145 + 290 * leaves++;
+    depth = Math.max(depth, n);
+    let pt = {
+      x,
+      n,
+      t,
+      gl: wrap(t.m, "italic 19px Georgia", 267),
+      why: notes && t.note ? wrap(t.note, "15px Arial", 258) : [],
+    };
+    nodes.push(pt);
+    for (let c of children) lines.push([pt, c]);
+    return pt;
+  }
+  layout(f, 0);
+  let W = 290 * leaves,
+    H = 30;
+  for (let n = 0; n <= depth; n++) {
+    let level = nodes.filter((p) => p.n === n);
+    let extra = Math.max(...level.map((p) => p.why.length)) * 19;
+    H += extra + (extra ? 12 : 0);
+    for (let p of level) p.y = H;
+    H += Math.max(...level.map((p) => p.gl.length)) * 22 + 119;
+  }
+  let svg =
+    '<svg xmlns="http://www.w3.org/2000/svg" width="' +
+    W +
+    '" height="' +
+    H +
+    '" viewBox="0 0 ' +
+    W +
+    " " +
+    H +
+    '" role="img" aria-label="Word family of ' +
+    f.w +
+    '"><rect width="100%" height="100%" fill="#f8f5eb"/>';
+  for (let [a, b] of lines) {
+    let y = a.y + 53 + 22 * a.gl.length,
+      z = b.y - 24 - b.why.length * 19 - (b.why.length ? 12 : 0),
+      m = (y + z) / 2;
+    svg +=
+      '<path d="M' +
+      a.x +
+      " " +
+      y +
+      " C" +
+      a.x +
+      " " +
+      m +
+      " " +
+      b.x +
+      " " +
+      m +
+      " " +
+      b.x +
+      " " +
+      z +
+      '" fill="none" stroke="#799586" stroke-width="1.6"/><path fill="#799586" d="M' +
+      (b.x - 4) +
+      " " +
+      (z - 3) +
+      'h8l-4 7Z"/>';
+  }
+  for (let { x, y, t, gl, why } of nodes) {
+    measure.font = "bold 28px Georgia";
+    let z = Math.min(
+      28,
+      Math.floor((28 * 262) / measure.measureText(t.w).width),
+    );
+    svg +=
+      '<g transform="translate(' +
+      x +
+      " " +
+      y +
+      ')" text-anchor="middle" font-family="Georgia,serif" fill="#173f36">';
+    why.forEach(
+      (s, k) =>
+        (svg +=
+          '<text font-family="Arial,sans-serif" font-size="15" fill="#99411e" y="' +
+          (-21 - 19 * (why.length - k)) +
+          '">' +
+          esc(s) +
+          "</text>"),
+    );
+    svg +=
+      '<text font-family="Arial,sans-serif" font-size="16">' +
+      esc(t.l) +
+      '</text><text y="34" font-size="' +
+      z +
+      '" fill="' +
+      (t.c.length ? ink : rust) +
+      '" font-weight="bold">' +
+      esc(t.w) +
+      "</text>";
+    gl.forEach(
+      (s, k) =>
+        (svg +=
+          '<text y="' +
+          (60 + 22 * k) +
+          '" font-size="19" font-style="italic">' +
+          esc(s) +
+          "</text>"),
+    );
+    svg += "</g>";
+  }
+  treeSVG =
+    svg +
+    '<text x="' +
+    W / 2 +
+    '" y="' +
+    (H - 12) +
+    '" font-size="13" text-anchor="middle" fill="#506759">Kindred · ' +
+    num(family) +
+    " · Wiktionary contributors · CC BY-SA 4.0</text></svg>";
+  $("#pan").innerHTML = treeSVG;
+  $("#pan svg").style.width = wide ? W + "px" : "min(100%, 690px)";
+  $("#pan").scrollLeft = wide
+    ? Math.max(0, nodes.at(-1).x - $("#pan").clientWidth / 2)
+    : 0;
+  $("#hint").textContent = wide
+    ? leaves + " words · Scroll sideways to follow each branch"
+    : "Two paths · " + ends(f).length + " words in the full tree";
+  $("#all").textContent = wide ? "Compare two" : "Full tree";
+  let ref = (w, label) =>
+    '<a target="_blank" rel="noopener" href="https://en.wiktionary.org/wiki/' +
+    encodeURIComponent(w) +
+    '">' +
+    label +
+    "</a>";
+  $("#refs").innerHTML =
+    '<a href="https://en.wiktionary.org/wiki/Special:Search?search=' +
+    encodeURIComponent("Reconstruction:Proto-Indo-European/" + f.w.slice(1)) +
+    '" target="_blank">' +
+    f.w +
+    "</a> · " +
+    (wide ? ends(f) : pair)
+      .map(
+        (w) =>
+          '<a target="_blank" href="https://www.etymonline.com/word/' +
+          encodeURIComponent(w) +
+          '">' +
+          w +
+          "</a>",
+      )
+      .join(" ") +
+    (f.sources
+      ? "<br>Greek path · " +
+        ref("Reconstruction:Proto-Indo-European/wéydtōr", "*wéydtōr") +
+        ref("ἵστωρ", "ἵστωρ") +
+        ' <a href="https://services.perseids.org/sg/body.1_div1.1_div2.3.html">Greek sound changes</a>'
+      : "");
+}
+$("#trees").onclick = () => {
+  let v = document.body.classList.toggle("view");
+  $("#trees").textContent = v ? "Back to pairs" : "Family trees";
+  if (v) {
+    wide = window.innerWidth >= 1100;
+    initTree(family);
+  }
+};
+$("#all").onclick = () => {
+  wide = !wide;
+  drawTree();
+};
+for (let id of ["#left", "#right"])
+  $(id).onchange = () => {
+    wide = false;
+    if ($("#left").value === $("#right").value) {
+      let other = $(id === "#left" ? "#right" : "#left");
+      other.selectedIndex = (other.selectedIndex + 1) % other.length;
+    }
+    drawTree();
+  };
+$("#download").onclick = () => {
+  let a = document.createElement("a");
+  a.download = "kindred-family-" + (family + 1) + ".svg";
+  a.href = URL.createObjectURL(new Blob([treeSVG], { type: "image/svg+xml" }));
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+};
+
+if (
+  !location.hash ||
+  location.hash === "#families" ||
+  location.hash.startsWith("#family-")
+) {
+  family = Number(location.hash.split("-")[1] || 1) - 1;
+  if (!Number.isInteger(family) || family < 0 || family >= 100) family = 0;
+  $("#trees").click();
+}
+
+  </script>
+</html>

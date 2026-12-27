@@ -1,0 +1,48 @@
+import json
+
+from engine import DATA, ROOT, generate, walk
+
+F = []
+stack = []
+for line in (DATA / "featured.txt").open():
+    n = len(line) - len(line.lstrip())
+    if not n:
+        w, m, s = line.strip().split("|")
+        l = "Proto-Indo-European"
+    else:
+        l, w, m = line.strip().split("|")
+    node = {"l": l, "w": w, "m": m, "c": []}
+    if n:
+        stack[n - 1]["c"].append(node)
+    else:
+        F.append(node)
+        node["story"] = s
+        stack = []
+    stack = stack[:n] + [node]
+
+F = generate(F)
+
+
+def embed(obj):
+    return json.dumps(obj, ensure_ascii=False, separators=(",", ":")).replace(
+        "<", r"\u003c"
+    )
+
+
+pairs = json.loads((DATA / "pairs.json").read_text())
+js = (
+    (ROOT / "src/app.js")
+    .read_text()
+    .replace("FAMILY_DATA", embed(F))
+    .replace("DATASET", embed(pairs))
+)
+html = (ROOT / "src/template.html").read_text().replace("/*APP*/", js)
+assert len(F) == 100 and len(pairs) == 130
+assert len({t["w"] for t in F}) == 100
+for t in F:
+    paths = list(walk(t))
+    assert len({p[-1]["w"] for p in paths}) == len(paths) >= 4
+    assert any(n.get("note") for p in paths for n in p)
+    assert all(n["m"] and n["w"] and n["l"] for p in paths for n in p)
+(ROOT / "index.html").write_text(html)
+print("Built", len(F), "families and", len(pairs), "pairs")

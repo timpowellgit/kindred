@@ -1,0 +1,4200 @@
+[
+  {
+    "arms": [
+      [
+        [
+          "camera obscura",
+          "new latin",
+          "dark room"
+        ]
+      ],
+      [
+        [
+          "camarada",
+          "spanish",
+          "roommate"
+        ],
+        [
+          "camarade",
+          "middle french",
+          "companion"
+        ]
+      ]
+    ],
+    "gloss": "a vaulted room",
+    "meanings": [
+      "device for taking photos",
+      "close companion"
+    ],
+    "note": "",
+    "root": [
+      "camera",
+      "latin"
+    ],
+    "story": "A camera obscura was a dark room. A comrade was someone you shared a room with.",
+    "words": [
+      "camera",
+      "comrade"
+    ]
+  },
+  {
+    "arms": [
+      [],
+      [
+        [
+          "astrum",
+          "latin",
+          "star"
+        ],
+        [
+          "disastro",
+          "italian",
+          "ill fortune"
+        ],
+        [
+          "desastre",
+          "middle french",
+          "calamity"
+        ]
+      ]
+    ],
+    "gloss": "star",
+    "meanings": [
+      "space traveller",
+      "catastrophe"
+    ],
+    "note": "",
+    "root": [
+      "ἄστρον",
+      "ancient greek"
+    ],
+    "story": "An astronaut is a star sailor. A disaster was once the work of an unlucky star.",
+    "words": [
+      "astronaut",
+      "disaster"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "tradicion",
+          "old french",
+          "handing down"
+        ],
+        [
+          "tradicioun",
+          "middle english",
+          "inherited teaching"
+        ]
+      ],
+      [
+        [
+          "traison",
+          "old french",
+          "betrayal"
+        ],
+        [
+          "tresoun",
+          "middle english",
+          "disloyalty"
+        ]
+      ]
+    ],
+    "gloss": "a handing over",
+    "meanings": [
+      "inherited custom",
+      "betrayal of a country"
+    ],
+    "note": "",
+    "root": [
+      "trāditiō",
+      "latin"
+    ],
+    "story": "Hand down a custom and it becomes tradition. Hand someone over to an enemy and it becomes treason.",
+    "words": [
+      "tradition",
+      "treason"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "coart",
+          "old french",
+          "timid person"
+        ]
+      ],
+      [
+        [
+          "cöe",
+          "old french",
+          "tail"
+        ]
+      ]
+    ],
+    "gloss": "tail",
+    "meanings": [
+      "person lacking courage",
+      "line of people"
+    ],
+    "note": "The tail image is a likely explanation.",
+    "root": [
+      "cauda",
+      "latin"
+    ],
+    "story": "A queue was a tail before it was a line. Coward probably evokes an animal with its tail down.",
+    "weak": 0,
+    "words": [
+      "coward",
+      "queue"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "egre",
+          "old french",
+          "sharp, sour"
+        ]
+      ],
+      [
+        [
+          "vinaigre",
+          "old french",
+          "sour wine"
+        ]
+      ]
+    ],
+    "gloss": "sharp, keen",
+    "meanings": [
+      "keen to act",
+      "acidic liquid for cooking"
+    ],
+    "note": "",
+    "root": [
+      "acer",
+      "latin"
+    ],
+    "story": "English kept the sharpness of enthusiasm in eager. Vinegar is literally sharp wine.",
+    "words": [
+      "eager",
+      "vinegar"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "desco",
+          "old italian",
+          "table"
+        ],
+        [
+          "deske",
+          "middle english",
+          "writing table"
+        ]
+      ],
+      [
+        [
+          "disċ",
+          "old english",
+          "plate"
+        ],
+        [
+          "dissh",
+          "middle english",
+          "bowl or plate"
+        ]
+      ]
+    ],
+    "gloss": "disc, platter",
+    "meanings": [
+      "table for working",
+      "plate or bowl"
+    ],
+    "note": "",
+    "root": [
+      "discus",
+      "latin"
+    ],
+    "story": "A dish kept the platter. In Italian the flat surface became a table, then a desk.",
+    "words": [
+      "desk",
+      "dish"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "campānia",
+          "late latin",
+          "open country"
+        ]
+      ],
+      [
+        [
+          "campio",
+          "medieval latin",
+          "fighter"
+        ],
+        [
+          "champion",
+          "old french",
+          "combatant"
+        ]
+      ]
+    ],
+    "gloss": "open field",
+    "meanings": [
+      "sparkling wine",
+      "winner of a contest"
+    ],
+    "note": "",
+    "root": [
+      "campus",
+      "latin"
+    ],
+    "story": "Champagne takes its name from a region of open country. A champion was a fighter out on the field.",
+    "words": [
+      "champagne",
+      "champion"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "ynce",
+          "old english",
+          "inch"
+        ],
+        [
+          "ynche",
+          "middle english",
+          "inch"
+        ]
+      ],
+      [
+        [
+          "once",
+          "middle french",
+          "unit of weight"
+        ],
+        [
+          "ounce",
+          "middle english",
+          "unit of weight"
+        ]
+      ]
+    ],
+    "gloss": "one twelfth",
+    "meanings": [
+      "a twelfth of a foot",
+      "a sixteenth of a pound"
+    ],
+    "note": "",
+    "root": [
+      "uncia",
+      "latin"
+    ],
+    "story": "An inch was a twelfth of a foot. An ounce was a twelfth of a Roman pound.",
+    "words": [
+      "inch",
+      "ounce"
+    ]
+  },
+  {
+    "arms": [
+      [],
+      [
+        [
+          "canevas",
+          "old northern french",
+          "hemp cloth"
+        ]
+      ]
+    ],
+    "gloss": "hemp",
+    "meanings": [
+      "hemp plant",
+      "strong woven cloth"
+    ],
+    "note": "",
+    "root": [
+      "cannabis",
+      "latin"
+    ],
+    "story": "Canvas was once named for the hemp fibres woven into it.",
+    "words": [
+      "cannabis",
+      "canvas"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "maneggiare",
+          "old italian",
+          "handle a horse"
+        ]
+      ],
+      [
+        [
+          "manovrer",
+          "old french",
+          "work by hand"
+        ]
+      ]
+    ],
+    "gloss": "hand",
+    "meanings": [
+      "take charge of",
+      "dung used as fertilizer"
+    ],
+    "note": "",
+    "root": [
+      "manus",
+      "latin"
+    ],
+    "story": "One route went through handling horses. The other went through working land by hand, then fertilizing it.",
+    "words": [
+      "manage",
+      "manure"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "capital",
+          "middle english",
+          "principal sum"
+        ]
+      ],
+      [
+        [
+          "capitāle",
+          "medieval latin",
+          "property, wealth"
+        ]
+      ]
+    ],
+    "gloss": "of the head, principal",
+    "meanings": [
+      "wealth for investment",
+      "domestic bovines"
+    ],
+    "note": "",
+    "root": [
+      "capitālis",
+      "latin"
+    ],
+    "story": "Both words once described wealth. Cattle narrowed from possessions in general to livestock.",
+    "words": [
+      "capital",
+      "cattle"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "napperon",
+          "old french",
+          "small tablecloth"
+        ],
+        [
+          "naperoun",
+          "middle english",
+          "protective cloth"
+        ]
+      ],
+      [
+        [
+          "mappa mundī",
+          "medieval latin",
+          "map of the world"
+        ],
+        [
+          "mapamonde",
+          "old french",
+          "world map"
+        ]
+      ]
+    ],
+    "gloss": "cloth, napkin",
+    "meanings": [
+      "protective garment",
+      "drawing of an area"
+    ],
+    "note": "",
+    "root": [
+      "mappa",
+      "latin"
+    ],
+    "story": "An apron was a little cloth. A medieval world map was a mappa mundi, a cloth of the world.",
+    "words": [
+      "apron",
+      "map"
+    ]
+  },
+  {
+    "arms": [
+      [],
+      [
+        [
+          "fouaille",
+          "old french",
+          "firewood"
+        ]
+      ]
+    ],
+    "gloss": "hearth",
+    "meanings": [
+      "centre of attention",
+      "material burned for heat"
+    ],
+    "note": "",
+    "root": [
+      "focus",
+      "latin"
+    ],
+    "story": "Fuel fed the hearth. The astronomer Kepler gave its name to a point where rays converge.",
+    "words": [
+      "focus",
+      "fuel"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "villāticus",
+          "latin",
+          "of a farmstead"
+        ]
+      ],
+      [
+        [
+          "villanus",
+          "late latin",
+          "estate worker"
+        ]
+      ]
+    ],
+    "gloss": "country estate",
+    "meanings": [
+      "small settlement",
+      "wicked character"
+    ],
+    "note": "",
+    "root": [
+      "villa",
+      "latin"
+    ],
+    "story": "One word named the settlement. The other named a farm worker before social prejudice turned it into an insult.",
+    "words": [
+      "village",
+      "villain"
+    ]
+  },
+  {
+    "arms": [
+      [],
+      [
+        [
+          "*rabia",
+          "vulgar latin",
+          "fury"
+        ]
+      ]
+    ],
+    "gloss": "madness, fury",
+    "meanings": [
+      "viral disease",
+      "intense anger"
+    ],
+    "note": "",
+    "root": [
+      "rabiēs",
+      "latin"
+    ],
+    "story": "French carried the word into English as fury. Medicine borrowed the Latin name for the disease.",
+    "words": [
+      "rabies",
+      "rage"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "menu",
+          "french",
+          "detailed list"
+        ]
+      ],
+      [
+        [
+          "minūta",
+          "medieval latin",
+          "small division"
+        ]
+      ]
+    ],
+    "gloss": "made small",
+    "meanings": [
+      "list of dishes",
+      "sixty seconds"
+    ],
+    "note": "",
+    "root": [
+      "minūtus",
+      "latin"
+    ],
+    "story": "A menu was a detailed list. A minute was the first small division of an hour.",
+    "words": [
+      "menu",
+      "minute"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "carrāria",
+          "late latin",
+          "road for carts"
+        ]
+      ],
+      [
+        [
+          "chariot",
+          "old french",
+          "cart"
+        ]
+      ]
+    ],
+    "gloss": "wagon",
+    "meanings": [
+      "working life",
+      "horse-drawn vehicle"
+    ],
+    "note": "",
+    "root": [
+      "carrus",
+      "latin"
+    ],
+    "story": "A career once meant a road for vehicles, then a course at speed. A chariot was one of the vehicles.",
+    "words": [
+      "career",
+      "chariot"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "adamantem",
+          "latin",
+          "very hard substance"
+        ]
+      ],
+      [
+        [
+          "adamas",
+          "latin",
+          "hard stone"
+        ]
+      ]
+    ],
+    "gloss": "unconquerable",
+    "meanings": [
+      "firm in one’s resolve",
+      "hard gemstone"
+    ],
+    "note": "",
+    "root": [
+      "ἀδάμας",
+      "ancient greek"
+    ],
+    "story": "The hardness of a legendary substance gave us a gemstone and a word for refusing to budge.",
+    "words": [
+      "adamant",
+      "diamond"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "banca",
+          "italian",
+          "bench, banking table"
+        ]
+      ],
+      [
+        [
+          "banchetto",
+          "italian",
+          "small bench, feast"
+        ]
+      ]
+    ],
+    "gloss": "bench",
+    "meanings": [
+      "unable to repay debts",
+      "large formal meal"
+    ],
+    "note": "",
+    "root": [
+      "*bankiz",
+      "proto-germanic"
+    ],
+    "story": "A banker worked at a bench. Bankruptcy evokes a broken bench, while a banquet took its name from a little one.",
+    "words": [
+      "bankrupt",
+      "banquet"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "puie",
+          "middle french",
+          "raised seat"
+        ]
+      ],
+      []
+    ],
+    "gloss": "little foot, base",
+    "meanings": [
+      "church bench",
+      "raised platform"
+    ],
+    "note": "",
+    "root": [
+      "πόδιον",
+      "ancient greek"
+    ],
+    "story": "A raised platform became a place to sit in church on one branch and a place to stand on the other.",
+    "words": [
+      "pew",
+      "podium"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "raençon",
+          "old french",
+          "payment for release"
+        ]
+      ],
+      [
+        [
+          "redemption",
+          "old french",
+          "buying back"
+        ]
+      ]
+    ],
+    "gloss": "buying back",
+    "meanings": [
+      "price for release",
+      "act of buying back"
+    ],
+    "note": "",
+    "root": [
+      "redemptio",
+      "latin"
+    ],
+    "story": "Ransom is the price of getting someone back. Redemption kept the idea of buying back in religion and finance.",
+    "words": [
+      "ransom",
+      "redemption"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "genever",
+          "dutch",
+          "juniper spirit"
+        ]
+      ],
+      [
+        [
+          "junyper",
+          "middle english",
+          "juniper"
+        ]
+      ]
+    ],
+    "gloss": "juniper",
+    "meanings": [
+      "juniper-flavoured spirit",
+      "evergreen shrub"
+    ],
+    "note": "",
+    "root": [
+      "iūniperus",
+      "latin"
+    ],
+    "story": "The name of the spirit is a shortened form of a Dutch word for the berry that flavours it.",
+    "words": [
+      "gin",
+      "juniper"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "alarme",
+          "middle french",
+          "call to arms"
+        ]
+      ],
+      [
+        [
+          "armistitium",
+          "late latin",
+          "halt in fighting"
+        ]
+      ]
+    ],
+    "gloss": "weapons",
+    "meanings": [
+      "warning of danger",
+      "agreement to stop fighting"
+    ],
+    "note": "",
+    "root": [
+      "arma",
+      "latin"
+    ],
+    "story": "One is a call to arms. The other brings the arms to a standstill.",
+    "words": [
+      "alarm",
+      "armistice"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "banchetto",
+          "italian",
+          "small bench, feast"
+        ]
+      ],
+      [
+        [
+          "benċ",
+          "old english",
+          "bench"
+        ]
+      ]
+    ],
+    "gloss": "bench",
+    "meanings": [
+      "large formal meal",
+      "long seat"
+    ],
+    "note": "",
+    "root": [
+      "*bankiz",
+      "proto-germanic"
+    ],
+    "story": "A banquet takes its name from a little bench. The furniture gave its name to the feast.",
+    "words": [
+      "banquet",
+      "bench"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "jalous",
+          "old french",
+          "possessive, envious"
+        ]
+      ],
+      [
+        [
+          "zēlus",
+          "late latin",
+          "ardour"
+        ]
+      ]
+    ],
+    "gloss": "rivalry, fervour",
+    "meanings": [
+      "fearful of losing love",
+      "great enthusiasm"
+    ],
+    "note": "",
+    "root": [
+      "ζῆλος",
+      "ancient greek"
+    ],
+    "story": "The same intensity can become devotion to a cause or fear of a rival.",
+    "words": [
+      "jealous",
+      "zeal"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "el lagarto",
+          "spanish",
+          "the lizard"
+        ]
+      ],
+      [
+        [
+          "lusard",
+          "anglo-norman",
+          "lizard"
+        ]
+      ]
+    ],
+    "gloss": "lizard",
+    "meanings": [
+      "large crocodilian",
+      "scaly reptile"
+    ],
+    "note": "Spanish phrase supplied from Etymonline.",
+    "root": [
+      "lacertus",
+      "latin"
+    ],
+    "story": "Spanish el lagarto carried its article into English. The first part of alligator is the word for “the”.",
+    "words": [
+      "alligator",
+      "lizard"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "carte",
+          "old french",
+          "sheet, card"
+        ]
+      ],
+      [
+        [
+          "cartello",
+          "italian",
+          "notice, placard"
+        ]
+      ]
+    ],
+    "gloss": "sheet of paper",
+    "meanings": [
+      "small stiff paper sheet",
+      "group fixing prices"
+    ],
+    "note": "",
+    "root": [
+      "charta",
+      "latin"
+    ],
+    "story": "A cartel was a written notice or agreement before it was a group acting together. A card kept the paper.",
+    "words": [
+      "card",
+      "cartel"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "cland",
+          "old irish",
+          "offspring"
+        ]
+      ],
+      [
+        [
+          "plante",
+          "old english",
+          "young plant"
+        ]
+      ]
+    ],
+    "gloss": "shoot, young plant",
+    "meanings": [
+      "extended family group",
+      "living thing such as a fern"
+    ],
+    "note": "",
+    "root": [
+      "planta",
+      "latin"
+    ],
+    "story": "The Irish branch used a plant shoot as an image for offspring. A clan is a family tree in a word.",
+    "words": [
+      "clan",
+      "plant"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "spirituel",
+          "old french",
+          "of the spirit"
+        ]
+      ],
+      [
+        [
+          "esprit",
+          "old french",
+          "spirit"
+        ]
+      ]
+    ],
+    "gloss": "breath, spirit",
+    "meanings": [
+      "of the inner life",
+      "elf or fairy"
+    ],
+    "note": "",
+    "root": [
+      "spiritus",
+      "latin"
+    ],
+    "story": "One branch became an adjective for the unseen. The other turned a spirit into a little supernatural being.",
+    "words": [
+      "spiritual",
+      "sprite"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "capitāneus",
+          "late latin",
+          "leader"
+        ]
+      ],
+      [
+        [
+          "chef",
+          "french",
+          "head, chief"
+        ]
+      ]
+    ],
+    "gloss": "head",
+    "meanings": [
+      "leader of a crew",
+      "professional cook"
+    ],
+    "note": "",
+    "root": [
+      "caput",
+      "latin"
+    ],
+    "story": "One person heads a crew. The other heads a kitchen. French chef still means chief.",
+    "words": [
+      "captain",
+      "chef"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "contrerole",
+          "old french",
+          "duplicate register"
+        ]
+      ],
+      [
+        [
+          "rôle",
+          "french",
+          "part in a play"
+        ]
+      ]
+    ],
+    "gloss": "little roll",
+    "meanings": [
+      "power to direct",
+      "part played by an actor"
+    ],
+    "note": "",
+    "root": [
+      "rotulus",
+      "medieval latin"
+    ],
+    "story": "A control was a second roll used to check records. A role was the roll carrying an actor’s lines.",
+    "words": [
+      "control",
+      "role"
+    ]
+  },
+  {
+    "arms": [
+      [],
+      [
+        [
+          "vut",
+          "old french",
+          "solemn promise"
+        ]
+      ]
+    ],
+    "gloss": "vow, wish",
+    "meanings": [
+      "formal choice",
+      "solemn promise"
+    ],
+    "note": "",
+    "root": [
+      "vōtum",
+      "latin"
+    ],
+    "story": "A solemn promise and a ballot both express what someone wills.",
+    "words": [
+      "vote",
+      "vow"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "scandalum",
+          "ecclesiastical latin",
+          "cause of offence"
+        ]
+      ],
+      [
+        [
+          "esclandre",
+          "old french",
+          "disgrace"
+        ]
+      ]
+    ],
+    "gloss": "stumbling block, trap",
+    "meanings": [
+      "public disgrace",
+      "false spoken accusation"
+    ],
+    "note": "",
+    "root": [
+      "σκάνδαλον",
+      "ancient greek"
+    ],
+    "story": "A literal obstacle became a moral offence. One branch came to mean damaging someone’s reputation.",
+    "words": [
+      "scandal",
+      "slander"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "colonnello",
+          "italian",
+          "commander of a column"
+        ],
+        [
+          "coronnel",
+          "middle french",
+          "regimental commander"
+        ]
+      ],
+      [
+        [
+          "columne",
+          "old french",
+          "pillar"
+        ]
+      ]
+    ],
+    "gloss": "column",
+    "meanings": [
+      "senior army officer",
+      "upright pillar"
+    ],
+    "note": "",
+    "root": [
+      "columna",
+      "latin"
+    ],
+    "story": "A colonel took his title from the column of troops he commanded.",
+    "words": [
+      "colonel",
+      "column"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "fabrique",
+          "french",
+          "manufacture"
+        ]
+      ],
+      [
+        [
+          "forge",
+          "old french",
+          "smith’s workshop"
+        ]
+      ]
+    ],
+    "gloss": "workshop, craft",
+    "meanings": [
+      "woven material",
+      "metalworking hearth"
+    ],
+    "note": "",
+    "root": [
+      "fabrica",
+      "latin"
+    ],
+    "story": "A forge kept the workshop. Fabric moved from the making of things to the material they are made of.",
+    "words": [
+      "fabric",
+      "forge"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "biographia",
+          "new latin",
+          "account of a life"
+        ]
+      ],
+      [
+        [
+          "biopsie",
+          "french",
+          "examination of tissue"
+        ]
+      ]
+    ],
+    "gloss": "life",
+    "meanings": [
+      "story of a life",
+      "tissue sampling for a test"
+    ],
+    "note": "",
+    "root": [
+      "βίος",
+      "ancient greek"
+    ],
+    "story": "A biography writes a life. A biopsy examines tissue taken from a living body.",
+    "words": [
+      "biography",
+      "biopsy"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "chaos",
+          "latin",
+          "formless void"
+        ]
+      ],
+      [
+        [
+          "gas",
+          "dutch",
+          "vapour"
+        ]
+      ]
+    ],
+    "gloss": "gap, void",
+    "meanings": [
+      "in complete disorder",
+      "fluid that fills its container"
+    ],
+    "note": "The inspiration for gas is probable.",
+    "root": [
+      "χάος",
+      "ancient greek"
+    ],
+    "story": "The chemist who coined gas probably had the Greek word behind chaos in mind.",
+    "weak": 1,
+    "words": [
+      "chaotic",
+      "gas"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "cartoccio",
+          "italian",
+          "paper cone"
+        ]
+      ],
+      [
+        [
+          "chartula",
+          "latin",
+          "small document"
+        ]
+      ]
+    ],
+    "gloss": "sheet of papyrus",
+    "meanings": [
+      "round of ammunition",
+      "formal grant of rights"
+    ],
+    "note": "",
+    "root": [
+      "χάρτης",
+      "ancient greek"
+    ],
+    "story": "A charter was a document. An early cartridge was a roll of paper holding a charge of gunpowder.",
+    "words": [
+      "cartridge",
+      "charter"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "sauce",
+          "old french",
+          "seasoning"
+        ]
+      ],
+      [
+        [
+          "salsīcia",
+          "late latin",
+          "salted meat"
+        ]
+      ]
+    ],
+    "gloss": "salted",
+    "meanings": [
+      "liquid seasoning",
+      "seasoned meat in a casing"
+    ],
+    "note": "",
+    "root": [
+      "salsus",
+      "latin"
+    ],
+    "story": "A sauce seasoned food. A sausage was seasoned meat. Both names remember the salt.",
+    "words": [
+      "sauce",
+      "sausage"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "poena",
+          "latin",
+          "punishment"
+        ]
+      ],
+      [
+        [
+          "poenalis",
+          "latin",
+          "of punishment"
+        ]
+      ]
+    ],
+    "gloss": "penalty",
+    "meanings": [
+      "physical suffering",
+      "relating to punishment"
+    ],
+    "note": "",
+    "root": [
+      "ποινή",
+      "ancient greek"
+    ],
+    "story": "A word for punishment took one route into criminal law and another into the feeling of suffering.",
+    "words": [
+      "pain",
+      "penal"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "cascata",
+          "italian",
+          "waterfall"
+        ]
+      ],
+      [
+        [
+          "casualitas",
+          "medieval latin",
+          "chance event"
+        ]
+      ]
+    ],
+    "gloss": "fall, chance",
+    "meanings": [
+      "series of falls",
+      "person killed or injured"
+    ],
+    "note": "",
+    "root": [
+      "cāsus",
+      "latin"
+    ],
+    "story": "A cascade is falling water. A casualty was first a chance event, something that befell you.",
+    "words": [
+      "cascade",
+      "casualty"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "eschés",
+          "old french",
+          "game of chess"
+        ]
+      ],
+      []
+    ],
+    "gloss": "king",
+    "meanings": [
+      "strategy board game",
+      "Persian royal title"
+    ],
+    "note": "",
+    "root": [
+      "شاه",
+      "persian"
+    ],
+    "story": "The Persian king gave his title to the game built around trapping him.",
+    "words": [
+      "chess",
+      "shah"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "grain",
+          "old french",
+          "seed, grain"
+        ]
+      ],
+      [
+        [
+          "granito",
+          "italian",
+          "grainy stone"
+        ]
+      ]
+    ],
+    "gloss": "grain",
+    "meanings": [
+      "seed of a cereal",
+      "coarse-grained rock"
+    ],
+    "note": "",
+    "root": [
+      "grānum",
+      "latin"
+    ],
+    "story": "Look closely at granite. Its name describes those visible grains in the stone.",
+    "words": [
+      "grain",
+      "granite"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "tasque",
+          "old northern french",
+          "levy, assigned work"
+        ]
+      ],
+      [
+        [
+          "taxe",
+          "middle french",
+          "charge"
+        ]
+      ]
+    ],
+    "gloss": "assess, set a charge",
+    "meanings": [
+      "job to be done",
+      "required payment to a state"
+    ],
+    "note": "",
+    "root": [
+      "taxāre",
+      "latin"
+    ],
+    "story": "A task was work imposed on someone. A tax was a charge imposed on them.",
+    "words": [
+      "task",
+      "tax"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "cage",
+          "old french",
+          "enclosure"
+        ]
+      ],
+      [
+        [
+          "gaiole",
+          "old french",
+          "cage, prison"
+        ]
+      ]
+    ],
+    "gloss": "enclosure",
+    "meanings": [
+      "barred enclosure",
+      "place of confinement"
+    ],
+    "note": "",
+    "root": [
+      "cavea",
+      "latin"
+    ],
+    "story": "A little cage travelled through French and grew into a word for a prison.",
+    "words": [
+      "cage",
+      "jail"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "piano",
+          "italian",
+          "softly, gently"
+        ]
+      ],
+      [
+        [
+          "plain",
+          "middle french",
+          "flat, level"
+        ]
+      ]
+    ],
+    "gloss": "flat, level",
+    "meanings": [
+      "keyboard instrument",
+      "flat stretch of land"
+    ],
+    "note": "",
+    "root": [
+      "plānus",
+      "latin"
+    ],
+    "story": "A plain is level land. Italian piano moved from level to gentle, then named the instrument that could play softly and loudly.",
+    "words": [
+      "piano",
+      "plain"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "specificus",
+          "late latin",
+          "of a particular kind"
+        ]
+      ],
+      [
+        [
+          "espice",
+          "old french",
+          "spice, merchandise"
+        ]
+      ]
+    ],
+    "gloss": "kind, appearance",
+    "meanings": [
+      "precise, particular",
+      "aromatic seasoning"
+    ],
+    "note": "",
+    "root": [
+      "speciēs",
+      "latin"
+    ],
+    "story": "Specific singles out a kind. Spices were once kinds of merchandise, especially valuable aromatic goods.",
+    "words": [
+      "specific",
+      "spice"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "faction",
+          "middle french",
+          "political group"
+        ]
+      ],
+      [
+        [
+          "facioun",
+          "middle english",
+          "way of making"
+        ]
+      ]
+    ],
+    "gloss": "making, doing",
+    "meanings": [
+      "group within a party",
+      "popular style"
+    ],
+    "note": "",
+    "root": [
+      "factiō",
+      "latin"
+    ],
+    "story": "Fashion followed how something is made. Faction followed a group of people acting together.",
+    "words": [
+      "faction",
+      "fashion"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "cognitīvus",
+          "medieval latin",
+          "of knowledge"
+        ]
+      ],
+      [
+        [
+          "cointe",
+          "anglo-norman",
+          "skilled, clever"
+        ]
+      ]
+    ],
+    "gloss": "known",
+    "meanings": [
+      "related to thinking",
+      "charmingly old-fashioned"
+    ],
+    "note": "",
+    "root": [
+      "cognitus",
+      "latin"
+    ],
+    "story": "Quaint once suggested skill or cleverness before it came to mean charmingly odd. Cognitive stayed close to knowing.",
+    "words": [
+      "cognitive",
+      "quaint"
+    ]
+  },
+  {
+    "arms": [
+      [],
+      [
+        [
+          "grief",
+          "old french",
+          "hardship, sorrow"
+        ]
+      ]
+    ],
+    "gloss": "heavy",
+    "meanings": [
+      "serious, solemn",
+      "deep sorrow"
+    ],
+    "note": "",
+    "root": [
+      "gravis",
+      "latin"
+    ],
+    "story": "Grave in the sense of serious and grief both carry the weight of something heavy. The burial place has a different history.",
+    "words": [
+      "grave",
+      "grief"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "arcata",
+          "italian",
+          "arched opening"
+        ]
+      ],
+      [
+        [
+          "archier",
+          "old french",
+          "bowman"
+        ]
+      ]
+    ],
+    "gloss": "bow, arch",
+    "meanings": [
+      "passage lined with arches",
+      "person who shoots a bow"
+    ],
+    "note": "",
+    "root": [
+      "arcus",
+      "latin"
+    ],
+    "story": "The archer pulls a curved bow. An arcade repeats that curve in a row of arches.",
+    "words": [
+      "arcade",
+      "archer"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "cane",
+          "old french",
+          "reed, stick"
+        ]
+      ],
+      [
+        [
+          "cannone",
+          "italian",
+          "large tube"
+        ]
+      ]
+    ],
+    "gloss": "reed, tube",
+    "meanings": [
+      "walking stick",
+      "large gun"
+    ],
+    "note": "",
+    "root": [
+      "canna",
+      "latin"
+    ],
+    "story": "A cannon is, linguistically, a very large hollow cane.",
+    "words": [
+      "cane",
+      "cannon"
+    ]
+  },
+  {
+    "arms": [
+      [],
+      [
+        [
+          "privé",
+          "old french",
+          "personal, intimate"
+        ]
+      ]
+    ],
+    "gloss": "personal, set apart",
+    "meanings": [
+      "personal, secluded",
+      "outdoor toilet"
+    ],
+    "note": "",
+    "root": [
+      "prīvātus",
+      "latin"
+    ],
+    "story": "Privy once meant private. The word also became a discreet way to name the toilet.",
+    "words": [
+      "private",
+      "privy"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "mynet",
+          "old english",
+          "coin"
+        ]
+      ],
+      [
+        [
+          "moneie",
+          "old french",
+          "coinage"
+        ]
+      ]
+    ],
+    "gloss": "mint, coinage",
+    "meanings": [
+      "place that makes coins",
+      "means of payment"
+    ],
+    "note": "",
+    "root": [
+      "monēta",
+      "latin"
+    ],
+    "story": "Mint here is the place where coins are made. Money is what comes out of it.",
+    "words": [
+      "mint",
+      "money"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "cafetería",
+          "spanish",
+          "coffeehouse"
+        ]
+      ],
+      [
+        [
+          "caféine",
+          "french",
+          "caffeine"
+        ]
+      ]
+    ],
+    "gloss": "coffee",
+    "meanings": [
+      "self-service dining hall",
+      "stimulant in coffee"
+    ],
+    "note": "",
+    "root": [
+      "قَهْوَة",
+      "arabic"
+    ],
+    "story": "A cafeteria began as a coffeehouse. Caffeine was named for the drink’s active ingredient.",
+    "words": [
+      "cafeteria",
+      "caffeine"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "futur",
+          "old french",
+          "yet to come"
+        ]
+      ],
+      [
+        [
+          "φυσική",
+          "ancient greek",
+          "study of nature"
+        ]
+      ]
+    ],
+    "gloss": "grow, become",
+    "meanings": [
+      "time yet to come",
+      "science of matter and energy"
+    ],
+    "note": "",
+    "root": [
+      "*bʰuH-",
+      "proto-indo-european"
+    ],
+    "story": "Latin followed the idea of what will be. Greek followed the way things grow into the study of nature.",
+    "words": [
+      "future",
+      "physics"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "historia",
+          "latin",
+          "inquiry, account"
+        ]
+      ],
+      [
+        [
+          "ἰδέα",
+          "ancient greek",
+          "form, appearance"
+        ]
+      ]
+    ],
+    "gloss": "see, know",
+    "meanings": [
+      "study of the past",
+      "thought or concept"
+    ],
+    "note": "",
+    "root": [
+      "*weyd-",
+      "proto-indo-european"
+    ],
+    "story": "Greek connected seeing with knowing. One branch became inquiry into the past, the other a form seen by the mind.",
+    "words": [
+      "history",
+      "idea"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "douter",
+          "old french",
+          "hesitate, fear"
+        ]
+      ],
+      [
+        [
+          "twā",
+          "old english",
+          "two"
+        ]
+      ]
+    ],
+    "gloss": "two",
+    "meanings": [
+      "uncertainty",
+      "one plus one"
+    ],
+    "note": "",
+    "root": [
+      "*dwóh₁",
+      "proto-indo-european"
+    ],
+    "story": "Doubt preserves the image of being pulled in two directions.",
+    "words": [
+      "doubt",
+      "two"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "hlysnan",
+          "old english",
+          "listen"
+        ]
+      ],
+      [
+        [
+          "hlūd",
+          "old english",
+          "noisy, audible"
+        ]
+      ]
+    ],
+    "gloss": "hear",
+    "meanings": [
+      "pay attention to sound",
+      "high in volume"
+    ],
+    "note": "",
+    "root": [
+      "*ḱlew-",
+      "proto-indo-european"
+    ],
+    "story": "One branch names what the ear does. The other describes what makes itself heard.",
+    "words": [
+      "listen",
+      "loud"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "centum",
+          "latin",
+          "hundred"
+        ]
+      ],
+      [
+        [
+          "*hundaradą",
+          "proto-germanic",
+          "hundred"
+        ]
+      ]
+    ],
+    "gloss": "hundred",
+    "meanings": [
+      "one hundredth of a dollar",
+      "ten times ten"
+    ],
+    "note": "",
+    "root": [
+      "*ḱm̥tóm",
+      "proto-indo-european"
+    ],
+    "story": "A cent is a hundredth. Hundred arrived through Germanic while cent came through Latin.",
+    "words": [
+      "cent",
+      "hundred"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "cartello",
+          "italian",
+          "placard"
+        ]
+      ],
+      [
+        [
+          "cartone",
+          "italian",
+          "large sheet of paper"
+        ]
+      ]
+    ],
+    "gloss": "paper",
+    "meanings": [
+      "group fixing prices",
+      "comic drawing"
+    ],
+    "note": "",
+    "root": [
+      "carta",
+      "latin"
+    ],
+    "story": "A cartel went through a written agreement. A cartoon was a full-size drawing on heavy paper.",
+    "words": [
+      "cartel",
+      "cartoon"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "hospital",
+          "old french",
+          "guesthouse, hospice"
+        ]
+      ],
+      [
+        [
+          "hostel",
+          "middle french",
+          "inn"
+        ]
+      ]
+    ],
+    "gloss": "relating to guests",
+    "meanings": [
+      "place for medical care",
+      "lodging for travellers"
+    ],
+    "note": "",
+    "root": [
+      "hospitālis",
+      "late latin"
+    ],
+    "story": "Both started with hospitality. One came to house travellers, the other people who needed care.",
+    "words": [
+      "hospital",
+      "hotel"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "fansy",
+          "middle english",
+          "imagination"
+        ]
+      ],
+      [
+        [
+          "fantasie",
+          "old french",
+          "imagination"
+        ]
+      ]
+    ],
+    "gloss": "imagination",
+    "meanings": [
+      "passing desire",
+      "imagined situation"
+    ],
+    "note": "",
+    "root": [
+      "φαντασία",
+      "ancient greek"
+    ],
+    "story": "Fancy is a contraction of fantasy. The short form grew into a taste for something, then a word for elaborate things.",
+    "words": [
+      "fancy",
+      "fantasy"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "cuisine",
+          "french",
+          "cooking, kitchen"
+        ]
+      ],
+      [
+        [
+          "cyċen",
+          "old english",
+          "cooking room"
+        ]
+      ]
+    ],
+    "gloss": "kitchen",
+    "meanings": [
+      "style of cooking",
+      "room for cooking"
+    ],
+    "note": "",
+    "root": [
+      "*cocīna",
+      "vulgar latin"
+    ],
+    "story": "Cuisine came through French and took on the sense of a style of cooking. Kitchen kept the room.",
+    "words": [
+      "cuisine",
+      "kitchen"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "engagier",
+          "old french",
+          "bind by a pledge"
+        ]
+      ],
+      [
+        [
+          "wedden",
+          "middle english",
+          "marry"
+        ]
+      ]
+    ],
+    "gloss": "pledge",
+    "meanings": [
+      "promise to marry",
+      "marry"
+    ],
+    "note": "",
+    "root": [
+      "*wadjōną",
+      "proto-germanic"
+    ],
+    "story": "An engagement and a wedding both began with giving a pledge.",
+    "words": [
+      "engage",
+      "wed"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "aviser",
+          "old french",
+          "consider, reflect"
+        ]
+      ],
+      []
+    ],
+    "gloss": "I see",
+    "meanings": [
+      "give guidance",
+      "moving images"
+    ],
+    "note": "",
+    "root": [
+      "videō",
+      "latin"
+    ],
+    "story": "Advice grew from how things seemed to someone. Video takes its name straight from the Latin for “I see”.",
+    "words": [
+      "advise",
+      "video"
+    ]
+  },
+  {
+    "arms": [
+      [],
+      [
+        [
+          "loyal",
+          "middle french",
+          "faithful"
+        ]
+      ]
+    ],
+    "gloss": "lawful",
+    "meanings": [
+      "permitted by law",
+      "faithful to someone"
+    ],
+    "note": "",
+    "root": [
+      "lēgālis",
+      "latin"
+    ],
+    "story": "Loyalty began as faithfulness to what the law required. Legal kept the connection to law explicit.",
+    "words": [
+      "legal",
+      "loyal"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "carier",
+          "anglo-norman",
+          "transport by cart"
+        ]
+      ],
+      [
+        [
+          "chargier",
+          "old french",
+          "load a vehicle"
+        ]
+      ]
+    ],
+    "gloss": "wagon",
+    "meanings": [
+      "transport",
+      "load or demand payment"
+    ],
+    "note": "",
+    "root": [
+      "carrus",
+      "latin"
+    ],
+    "story": "Carry meant transporting something by cart. Charge meant loading the cart. Later, a cost could be a load to bear.",
+    "words": [
+      "carry",
+      "charge"
+    ]
+  },
+  {
+    "arms": [
+      [],
+      [
+        [
+          "cealc",
+          "old english",
+          "chalk, lime"
+        ]
+      ]
+    ],
+    "gloss": "lime",
+    "meanings": [
+      "metallic element",
+      "soft white rock"
+    ],
+    "note": "",
+    "root": [
+      "calx",
+      "latin"
+    ],
+    "story": "The metal calcium owes its name to lime. Chalk took the older route through English.",
+    "words": [
+      "calcium",
+      "chalk"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "tempo",
+          "italian",
+          "time, pace"
+        ]
+      ],
+      [
+        [
+          "tens",
+          "old french",
+          "time"
+        ]
+      ]
+    ],
+    "gloss": "time",
+    "meanings": [
+      "speed of music",
+      "grammatical time"
+    ],
+    "note": "",
+    "root": [
+      "tempus",
+      "latin"
+    ],
+    "story": "Music measures time with tempo. Grammar locates an event in time with tense.",
+    "words": [
+      "tempo",
+      "tense"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "casse",
+          "old northern french",
+          "box"
+        ]
+      ],
+      [
+        [
+          "châssis",
+          "french",
+          "frame"
+        ]
+      ]
+    ],
+    "gloss": "box",
+    "meanings": [
+      "protective container",
+      "supporting frame"
+    ],
+    "note": "",
+    "root": [
+      "capsa",
+      "latin"
+    ],
+    "story": "A case holds things. A chassis is the frame that holds things together. A legal case has a different origin.",
+    "words": [
+      "case",
+      "chassis"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "place",
+          "old french",
+          "open space"
+        ]
+      ],
+      [
+        [
+          "plaza",
+          "spanish",
+          "public square"
+        ]
+      ]
+    ],
+    "gloss": "broad street",
+    "meanings": [
+      "location",
+      "public square"
+    ],
+    "note": "",
+    "root": [
+      "πλατεῖα",
+      "ancient greek"
+    ],
+    "story": "A broad street became a public square in Spanish and a location of almost any kind in English.",
+    "words": [
+      "place",
+      "plaza"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "kross",
+          "old norse",
+          "cross"
+        ]
+      ],
+      [
+        [
+          "crucial",
+          "french",
+          "decisive"
+        ]
+      ]
+    ],
+    "gloss": "cross",
+    "meanings": [
+      "two intersecting bars",
+      "vitally important"
+    ],
+    "note": "",
+    "root": [
+      "crux",
+      "latin"
+    ],
+    "story": "A crucial experiment was like a signpost at a crossroads, pointing to which way to go.",
+    "words": [
+      "cross",
+      "crucial"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "suer",
+          "anglo-norman",
+          "follow, pursue"
+        ]
+      ],
+      [
+        [
+          "suite",
+          "anglo-norman",
+          "following, retinue"
+        ]
+      ]
+    ],
+    "gloss": "follow",
+    "meanings": [
+      "take legal action",
+      "matching set of clothes"
+    ],
+    "note": "",
+    "root": [
+      "sequi",
+      "latin"
+    ],
+    "story": "To sue was to pursue a claim. A suit could be a following of attendants or a matching set of clothes.",
+    "words": [
+      "sue",
+      "suit"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "paralisie",
+          "anglo-norman",
+          "loss of movement"
+        ]
+      ],
+      [
+        [
+          "paralysis",
+          "latin",
+          "paralysis"
+        ]
+      ]
+    ],
+    "gloss": "loosening, paralysis",
+    "meanings": [
+      "impaired muscle control",
+      "loss of ability to move"
+    ],
+    "note": "",
+    "root": [
+      "παράλυσις",
+      "ancient greek"
+    ],
+    "story": "The long medical word passed through French and lost syllables on its way to palsy.",
+    "words": [
+      "palsy",
+      "paralysis"
+    ]
+  },
+  {
+    "arms": [
+      [],
+      [
+        [
+          "rai",
+          "old french",
+          "beam of light"
+        ]
+      ]
+    ],
+    "gloss": "rod, spoke, ray",
+    "meanings": [
+      "centre-to-edge distance",
+      "narrow beam of light"
+    ],
+    "note": "",
+    "root": [
+      "radius",
+      "latin"
+    ],
+    "story": "A radius runs from the centre like a wheel spoke. A ray of light draws much the same line.",
+    "words": [
+      "radius",
+      "ray"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "circulus",
+          "latin",
+          "small ring"
+        ]
+      ],
+      []
+    ],
+    "gloss": "ring",
+    "meanings": [
+      "round outline",
+      "travelling acrobatic show"
+    ],
+    "note": "",
+    "root": [
+      "circus",
+      "latin"
+    ],
+    "story": "A circus was a circular arena. Circle came from a diminutive meaning a little ring.",
+    "words": [
+      "circle",
+      "circus"
+    ]
+  },
+  {
+    "arms": [
+      [],
+      [
+        [
+          "malle",
+          "old french",
+          "male"
+        ]
+      ]
+    ],
+    "gloss": "male",
+    "meanings": [
+      "showily masculine",
+      "of the male sex"
+    ],
+    "note": "",
+    "root": [
+      "masculus",
+      "latin"
+    ],
+    "story": "Spanish supplied macho with its associations of exaggerated masculinity. Male took a French route.",
+    "words": [
+      "macho",
+      "male"
+    ]
+  },
+  {
+    "arms": [
+      [],
+      [
+        [
+          "raison",
+          "old french",
+          "reckoning, explanation"
+        ]
+      ]
+    ],
+    "gloss": "reckoning",
+    "meanings": [
+      "proportion",
+      "ability to think logically"
+    ],
+    "note": "",
+    "root": [
+      "ratiō",
+      "latin"
+    ],
+    "story": "A ratio compares quantities. Reason extended the idea of reckoning into thinking things through.",
+    "words": [
+      "ratio",
+      "reason"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "māteriālis",
+          "late latin",
+          "of matter"
+        ]
+      ],
+      [
+        [
+          "matere",
+          "middle english",
+          "substance"
+        ]
+      ]
+    ],
+    "gloss": "timber, substance",
+    "meanings": [
+      "stuff used to make things",
+      "physical substance"
+    ],
+    "note": "",
+    "root": [
+      "māteria",
+      "latin"
+    ],
+    "story": "A word for the wood you build with broadened into a word for what anything is made of.",
+    "words": [
+      "material",
+      "matter"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "acunte",
+          "anglo-norman",
+          "reckoning"
+        ]
+      ],
+      [
+        [
+          "computer",
+          "french",
+          "calculate"
+        ]
+      ]
+    ],
+    "gloss": "reckon, calculate",
+    "meanings": [
+      "record of transactions",
+      "calculate"
+    ],
+    "note": "",
+    "root": [
+      "computō",
+      "latin"
+    ],
+    "story": "An account told the result of a reckoning. To compute was to do the reckoning.",
+    "words": [
+      "account",
+      "compute"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "hǣlþ",
+          "old english",
+          "well-being"
+        ]
+      ],
+      [
+        [
+          "hāl",
+          "old english",
+          "sound, unhurt"
+        ]
+      ]
+    ],
+    "gloss": "whole, sound",
+    "meanings": [
+      "state of well-being",
+      "complete, undivided"
+    ],
+    "note": "",
+    "root": [
+      "*hailaz",
+      "proto-germanic"
+    ],
+    "story": "The old idea behind health was being whole or unharmed.",
+    "words": [
+      "health",
+      "whole"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "vocal",
+          "middle english",
+          "of the voice"
+        ]
+      ],
+      [
+        [
+          "vouel",
+          "old french",
+          "vowel"
+        ]
+      ]
+    ],
+    "gloss": "of the voice",
+    "meanings": [
+      "relating to the voice",
+      "open speech sound"
+    ],
+    "note": "",
+    "root": [
+      "vōcālis",
+      "latin"
+    ],
+    "story": "A vowel was a voiced letter. Vocal kept the broader sense of using the voice.",
+    "words": [
+      "vocal",
+      "vowel"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "gendre",
+          "middle french",
+          "kind, class"
+        ]
+      ],
+      []
+    ],
+    "gloss": "kind, class",
+    "meanings": [
+      "grammatical category",
+      "group of related species"
+    ],
+    "note": "",
+    "root": [
+      "genus",
+      "latin"
+    ],
+    "story": "Grammar grouped nouns by gender. Biology grouped related species into a genus.",
+    "words": [
+      "gender",
+      "genus"
+    ]
+  },
+  {
+    "arms": [
+      [],
+      [
+        [
+          "sire",
+          "old french",
+          "lord"
+        ]
+      ]
+    ],
+    "gloss": "older, elder",
+    "meanings": [
+      "older in age or rank",
+      "respectful form of address"
+    ],
+    "note": "",
+    "root": [
+      "senior",
+      "latin"
+    ],
+    "story": "An elder became a lord, and a lord’s title became the everyday courtesy sir.",
+    "words": [
+      "senior",
+      "sir"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "corporālis",
+          "latin",
+          "bodily"
+        ]
+      ],
+      [
+        [
+          "cors",
+          "old french",
+          "body"
+        ]
+      ]
+    ],
+    "gloss": "body",
+    "meanings": [
+      "relating to the body",
+      "dead body"
+    ],
+    "note": "",
+    "root": [
+      "corpus",
+      "latin"
+    ],
+    "story": "Corporal punishment acts on the body. Corpse narrowed from any body to a dead one.",
+    "words": [
+      "corporal",
+      "corpse"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "decimalis",
+          "medieval latin",
+          "of a tenth"
+        ]
+      ],
+      [
+        [
+          "disme",
+          "anglo-norman",
+          "tenth part"
+        ]
+      ]
+    ],
+    "gloss": "tenth",
+    "meanings": [
+      "number in base ten",
+      "ten-cent coin"
+    ],
+    "note": "",
+    "root": [
+      "decimus",
+      "latin"
+    ],
+    "story": "A decimal uses powers of ten. A dime is a tenth of a dollar.",
+    "words": [
+      "decimal",
+      "dime"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "cachier",
+          "anglo-norman",
+          "hunt, capture"
+        ]
+      ],
+      [
+        [
+          "chacier",
+          "old french",
+          "hunt"
+        ]
+      ]
+    ],
+    "gloss": "try to seize",
+    "meanings": [
+      "capture",
+      "pursue"
+    ],
+    "note": "",
+    "root": [
+      "captō",
+      "latin"
+    ],
+    "story": "Two French dialects gave English a neat division of labour. You chase first and catch if you succeed.",
+    "words": [
+      "catch",
+      "chase"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "sēcūritās",
+          "latin",
+          "freedom from worry"
+        ]
+      ],
+      [
+        [
+          "seür",
+          "old french",
+          "safe"
+        ]
+      ]
+    ],
+    "gloss": "free from care",
+    "meanings": [
+      "protection from danger",
+      "certain"
+    ],
+    "note": "",
+    "root": [
+      "sēcūrus",
+      "latin"
+    ],
+    "story": "One branch named a state of safety. The other moved toward the feeling of certainty.",
+    "words": [
+      "security",
+      "sure"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "salsa",
+          "spanish",
+          "sauce"
+        ]
+      ],
+      [
+        [
+          "sauce",
+          "old french",
+          "seasoning"
+        ]
+      ]
+    ],
+    "gloss": "salted",
+    "meanings": [
+      "spicy relish",
+      "liquid seasoning"
+    ],
+    "note": "",
+    "root": [
+      "salsus",
+      "latin"
+    ],
+    "story": "Salsa is simply Spanish for sauce. French gave English the more general word.",
+    "words": [
+      "salsa",
+      "sauce"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "estat",
+          "anglo-norman",
+          "state, condition"
+        ]
+      ],
+      []
+    ],
+    "gloss": "standing, condition",
+    "meanings": [
+      "property and possessions",
+      "social standing"
+    ],
+    "note": "",
+    "root": [
+      "status",
+      "latin"
+    ],
+    "story": "Estate once meant a person’s station in life. Status still describes where someone stands.",
+    "words": [
+      "estate",
+      "status"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "canal",
+          "old french",
+          "pipe, channel"
+        ]
+      ],
+      [
+        [
+          "chanel",
+          "old french",
+          "watercourse"
+        ]
+      ]
+    ],
+    "gloss": "pipe, watercourse",
+    "meanings": [
+      "artificial waterway",
+      "passage for water"
+    ],
+    "note": "",
+    "root": [
+      "canālis",
+      "latin"
+    ],
+    "story": "French gave English two routes for water. Canal usually means a built waterway, while a channel can occur naturally.",
+    "words": [
+      "canal",
+      "channel"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "appretiatus",
+          "late latin",
+          "valued, appraised"
+        ]
+      ],
+      [
+        [
+          "pris",
+          "old french",
+          "value, price"
+        ]
+      ]
+    ],
+    "gloss": "value, price",
+    "meanings": [
+      "recognize the worth of",
+      "amount charged"
+    ],
+    "note": "",
+    "root": [
+      "pretium",
+      "latin"
+    ],
+    "story": "To appreciate something was to put a value on it. Price names the value assigned.",
+    "words": [
+      "appreciate",
+      "price"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "cōc",
+          "old english",
+          "cook"
+        ]
+      ],
+      [
+        [
+          "cyċen",
+          "old english",
+          "cooking room"
+        ]
+      ]
+    ],
+    "gloss": "cook, ripen",
+    "meanings": [
+      "person who prepares food",
+      "room for cooking"
+    ],
+    "note": "",
+    "root": [
+      "*pekʷ-",
+      "proto-indo-european"
+    ],
+    "story": "The cook and the kitchen followed different paths from the same ancient verb.",
+    "words": [
+      "cook",
+      "kitchen"
+    ]
+  },
+  {
+    "arms": [
+      [],
+      [
+        [
+          "son",
+          "old french",
+          "sound"
+        ]
+      ]
+    ],
+    "gloss": "sound",
+    "meanings": [
+      "relating to sound",
+      "something heard"
+    ],
+    "note": "",
+    "root": [
+      "sonus",
+      "latin"
+    ],
+    "story": "Sonic took a learned route. Sound came through French. The adjective meaning healthy is unrelated.",
+    "words": [
+      "sonic",
+      "sound"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "degré",
+          "old french",
+          "step, rank"
+        ]
+      ],
+      [
+        [
+          "grade",
+          "french",
+          "rank"
+        ]
+      ]
+    ],
+    "gloss": "step",
+    "meanings": [
+      "level on a scale",
+      "level or mark"
+    ],
+    "note": "",
+    "root": [
+      "gradus",
+      "latin"
+    ],
+    "story": "A degree can mark a step on a scale. A grade can mark a step through school.",
+    "words": [
+      "degree",
+      "grade"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "pas",
+          "anglo-norman",
+          "step"
+        ]
+      ],
+      [
+        [
+          "passer",
+          "old french",
+          "go past"
+        ]
+      ]
+    ],
+    "gloss": "step",
+    "meanings": [
+      "single step",
+      "go beyond"
+    ],
+    "note": "",
+    "root": [
+      "passus",
+      "latin"
+    ],
+    "story": "A pace is a step. To pass was to move along by taking steps.",
+    "words": [
+      "pace",
+      "pass"
+    ]
+  },
+  {
+    "arms": [
+      [],
+      [
+        [
+          "warrantie",
+          "anglo-norman",
+          "guarantee"
+        ]
+      ]
+    ],
+    "gloss": "protection, assurance",
+    "meanings": [
+      "formal assurance",
+      "promise to repair defects"
+    ],
+    "note": "",
+    "root": [
+      "guarantie",
+      "old french"
+    ],
+    "story": "Different French forms of the same promise left English with both a guarantee and a warranty.",
+    "words": [
+      "guarantee",
+      "warranty"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "adrecier",
+          "old french",
+          "set straight"
+        ]
+      ],
+      []
+    ],
+    "gloss": "straight, directed",
+    "meanings": [
+      "destination for mail",
+      "guide or point the way"
+    ],
+    "note": "",
+    "root": [
+      "dīrectus",
+      "latin"
+    ],
+    "story": "To address was to set straight or direct. An address tells a letter where to go.",
+    "words": [
+      "address",
+      "direct"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "vailant",
+          "old french",
+          "brave, worthy"
+        ]
+      ],
+      [
+        [
+          "valoir",
+          "old french",
+          "be worth"
+        ]
+      ]
+    ],
+    "gloss": "be strong, be worth",
+    "meanings": [
+      "brave",
+      "estimate of worth"
+    ],
+    "note": "",
+    "root": [
+      "valēre",
+      "latin"
+    ],
+    "story": "One branch measured strength in courage. The other measured what something was worth.",
+    "words": [
+      "valiant",
+      "valuation"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "cappuccio",
+          "italian",
+          "hood"
+        ],
+        [
+          "cappuccino",
+          "italian",
+          "Capuchin friar"
+        ]
+      ],
+      [
+        [
+          "*excappāre",
+          "vulgar latin",
+          "slip out of a cloak"
+        ],
+        [
+          "escaper",
+          "old northern french",
+          "get away"
+        ]
+      ]
+    ],
+    "gloss": "cloak",
+    "meanings": [
+      "foamy espresso drink",
+      "get away"
+    ],
+    "note": "The colour comparison is a likely explanation for the drink’s name.",
+    "root": [
+      "cappa",
+      "late latin"
+    ],
+    "story": "A cappuccino takes its name from hooded friars, probably because of its colour. To escape was to slip out of a cloak someone had grabbed.",
+    "weak": 0,
+    "words": [
+      "cappuccino",
+      "escape"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "craie",
+          "french",
+          "chalk"
+        ],
+        [
+          "crayon",
+          "french",
+          "chalk pencil"
+        ]
+      ],
+      [
+        [
+          "crētāceus",
+          "latin",
+          "chalk-like"
+        ]
+      ]
+    ],
+    "gloss": "chalk",
+    "meanings": [
+      "coloured drawing stick",
+      "age of great chalk deposits"
+    ],
+    "note": "",
+    "root": [
+      "creta",
+      "latin"
+    ],
+    "story": "Chalk gave a drawing tool its name. Vast beds of the same material gave a geological period its name.",
+    "words": [
+      "crayon",
+      "Cretaceous"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "cifre",
+          "middle english",
+          "zero"
+        ]
+      ],
+      [
+        [
+          "zephirum",
+          "medieval latin",
+          "zero"
+        ],
+        [
+          "zero",
+          "italian",
+          "zero"
+        ]
+      ]
+    ],
+    "gloss": "empty, zero",
+    "meanings": [
+      "system for encoding text",
+      "number representing none"
+    ],
+    "note": "",
+    "root": [
+      "صِفْر",
+      "arabic"
+    ],
+    "story": "One Arabic word for zero reached Europe twice. Cipher went on to mean a system for writing secret messages.",
+    "words": [
+      "cipher",
+      "zero"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "gote",
+          "old french",
+          "drop, joint disease"
+        ]
+      ],
+      [
+        [
+          "goutiere",
+          "old french",
+          "rain channel"
+        ]
+      ]
+    ],
+    "gloss": "drop",
+    "meanings": [
+      "painful joint disease",
+      "channel for rainwater"
+    ],
+    "note": "",
+    "root": [
+      "gutta",
+      "latin"
+    ],
+    "story": "Gutters catch falling drops. Medieval physicians imagined that drops of bodily fluid seeped into joints and caused gout.",
+    "words": [
+      "gout",
+      "gutter"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "solo",
+          "italian",
+          "alone"
+        ]
+      ],
+      [
+        [
+          "solein",
+          "middle english",
+          "solitary"
+        ]
+      ]
+    ],
+    "gloss": "alone",
+    "meanings": [
+      "piece for one performer",
+      "gloomy and withdrawn"
+    ],
+    "note": "",
+    "root": [
+      "sōlus",
+      "latin"
+    ],
+    "story": "A solo puts one performer in the spotlight. Sullen took a turn from solitary to unfriendly.",
+    "words": [
+      "solo",
+      "sullen"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "faon",
+          "old french",
+          "young animal"
+        ]
+      ],
+      []
+    ],
+    "gloss": "offspring",
+    "meanings": [
+      "young deer",
+      "unborn developing mammal"
+    ],
+    "note": "",
+    "root": [
+      "fētus",
+      "latin"
+    ],
+    "story": "Fawn once meant a young animal of any kind. English gradually reserved it for young deer.",
+    "words": [
+      "fawn",
+      "fetus"
+    ]
+  },
+  {
+    "arms": [
+      [],
+      [
+        [
+          "īris",
+          "latin",
+          "rainbow"
+        ]
+      ]
+    ],
+    "gloss": "rainbow",
+    "meanings": [
+      "dense metallic element",
+      "coloured ring of the eye"
+    ],
+    "note": "",
+    "root": [
+      "ἶρις",
+      "ancient greek"
+    ],
+    "story": "The coloured part of the eye recalls a rainbow. The chemist who named iridium was struck by the colours of its solutions.",
+    "words": [
+      "iridium",
+      "iris"
+    ]
+  },
+  {
+    "arms": [
+      [],
+      [
+        [
+          "grotta",
+          "italian",
+          "cave"
+        ]
+      ]
+    ],
+    "gloss": "vaulted chamber",
+    "meanings": [
+      "burial chamber",
+      "small cave"
+    ],
+    "note": "",
+    "root": [
+      "crypta",
+      "latin"
+    ],
+    "story": "One underground chamber came to house the dead. Its Italian cousin became a picturesque cave.",
+    "words": [
+      "crypt",
+      "grotto"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "saccharum",
+          "new latin",
+          "sugar"
+        ]
+      ],
+      [
+        [
+          "سُكَّر",
+          "arabic",
+          "sugar"
+        ]
+      ]
+    ],
+    "gloss": "gravel, sugar crystals",
+    "meanings": [
+      "excessively sweet",
+      "sweet crystalline substance"
+    ],
+    "note": "",
+    "root": [
+      "शर्करा",
+      "sanskrit"
+    ],
+    "story": "The Sanskrit word could mean gravel or sugar. The adjective saccharine still suggests a little too much sweetness.",
+    "words": [
+      "saccharine",
+      "sugar"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "sonetto",
+          "italian",
+          "little song"
+        ]
+      ],
+      [
+        [
+          "son",
+          "old french",
+          "sound"
+        ]
+      ]
+    ],
+    "gloss": "sound",
+    "meanings": [
+      "fourteen-line poem",
+      "something heard"
+    ],
+    "note": "",
+    "root": [
+      "sonus",
+      "latin"
+    ],
+    "story": "The Italian sonetto was a little song. A sonnet keeps the music in its metre and rhyme.",
+    "words": [
+      "sonnet",
+      "sound"
+    ]
+  },
+  {
+    "arms": [
+      [],
+      [
+        [
+          "foyer",
+          "french",
+          "hearth, gathering place"
+        ]
+      ]
+    ],
+    "gloss": "hearth",
+    "meanings": [
+      "centre of attention",
+      "entrance hall"
+    ],
+    "note": "",
+    "root": [
+      "focus",
+      "latin"
+    ],
+    "story": "French foyer once meant the hearth where people gathered for warmth. The name followed the gathering into the theatre lobby.",
+    "words": [
+      "focus",
+      "foyer"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "échelon",
+          "french",
+          "rung, step"
+        ]
+      ],
+      []
+    ],
+    "gloss": "ladder",
+    "meanings": [
+      "level in a hierarchy",
+      "sequence of musical notes"
+    ],
+    "note": "",
+    "root": [
+      "scāla",
+      "latin"
+    ],
+    "story": "An echelon was a rung on a ladder. A musical scale climbs step by step.",
+    "words": [
+      "echelon",
+      "scale"
+    ]
+  },
+  {
+    "arms": [
+      [],
+      [
+        [
+          "rosa",
+          "latin",
+          "rose"
+        ]
+      ]
+    ],
+    "gloss": "rose",
+    "meanings": [
+      "silvery metal",
+      "fragrant flower"
+    ],
+    "note": "",
+    "root": [
+      "ῥόδον",
+      "ancient greek"
+    ],
+    "story": "The chemist William Wollaston named rhodium after the rosy colour of one of its salts.",
+    "words": [
+      "rhodium",
+      "rose"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "armada",
+          "spanish",
+          "fleet"
+        ]
+      ],
+      [
+        [
+          "armee",
+          "old french",
+          "armed force"
+        ]
+      ]
+    ],
+    "gloss": "armed force",
+    "meanings": [
+      "fleet of warships",
+      "land fighting force"
+    ],
+    "note": "",
+    "root": [
+      "armāta",
+      "medieval latin"
+    ],
+    "story": "Spanish sent its armed force to sea. The French branch gave English a name for troops on land.",
+    "words": [
+      "armada",
+      "army"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "sċip",
+          "old english",
+          "ship"
+        ]
+      ],
+      [
+        [
+          "esquif",
+          "middle french",
+          "small boat"
+        ]
+      ]
+    ],
+    "gloss": "ship",
+    "meanings": [
+      "large vessel",
+      "small open boat"
+    ],
+    "note": "",
+    "root": [
+      "*skipą",
+      "proto-germanic"
+    ],
+    "story": "Ship stayed in English. A relative travelled through French and returned as a much smaller vessel.",
+    "words": [
+      "ship",
+      "skiff"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "fīlāmentum",
+          "medieval latin",
+          "thread"
+        ]
+      ],
+      [
+        [
+          "fil",
+          "old french",
+          "thread"
+        ]
+      ]
+    ],
+    "gloss": "thread",
+    "meanings": [
+      "stringlike fibre",
+      "collection of documents"
+    ],
+    "note": "",
+    "root": [
+      "fīlum",
+      "latin"
+    ],
+    "story": "A filament still looks like thread. A file once kept papers together by stringing them on one.",
+    "words": [
+      "filament",
+      "file"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "coigne",
+          "old french",
+          "wedge, stamp"
+        ]
+      ],
+      [
+        [
+          "cuneifōrmis",
+          "new latin",
+          "wedge-shaped"
+        ]
+      ]
+    ],
+    "gloss": "wedge",
+    "meanings": [
+      "piece of metal money",
+      "wedge-shaped writing"
+    ],
+    "note": "",
+    "root": [
+      "cuneus",
+      "latin"
+    ],
+    "story": "A wedge became a die for stamping money. In cuneiform, a reed pressed wedge-shaped marks into clay.",
+    "words": [
+      "coin",
+      "cuneiform"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "paprika",
+          "hungarian",
+          "pepper"
+        ]
+      ],
+      [
+        [
+          "piper",
+          "old english",
+          "pepper"
+        ]
+      ]
+    ],
+    "gloss": "pepper",
+    "meanings": [
+      "ground dried red pepper",
+      "pungent seasoning"
+    ],
+    "note": "",
+    "root": [
+      "piper",
+      "latin"
+    ],
+    "story": "Paprika reached English through Hungarian. Pepper had arrived centuries earlier, long before Europeans tasted American peppers.",
+    "words": [
+      "paprika",
+      "pepper"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "étude",
+          "french",
+          "study"
+        ]
+      ],
+      [
+        [
+          "studio",
+          "italian",
+          "study, workroom"
+        ]
+      ]
+    ],
+    "gloss": "study, devotion",
+    "meanings": [
+      "practice piece for music",
+      "artist’s workroom"
+    ],
+    "note": "",
+    "root": [
+      "studium",
+      "latin"
+    ],
+    "story": "A musician practises a study. An artist works in a study. French and Italian gave English a word for each.",
+    "words": [
+      "étude",
+      "studio"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "las",
+          "old french",
+          "cord, snare"
+        ]
+      ],
+      [
+        [
+          "lazo",
+          "spanish",
+          "loop, tie"
+        ]
+      ]
+    ],
+    "gloss": "snare, noose",
+    "meanings": [
+      "cord for fastening",
+      "rope with a sliding loop"
+    ],
+    "note": "",
+    "root": [
+      "*laceum",
+      "vulgar latin"
+    ],
+    "story": "A lace fastens a shoe. A lasso catches an animal. Both make use of a loop.",
+    "words": [
+      "lace",
+      "lasso"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "plūme",
+          "old english",
+          "plum"
+        ]
+      ],
+      [
+        [
+          "prune",
+          "old french",
+          "plum"
+        ]
+      ]
+    ],
+    "gloss": "plum",
+    "meanings": [
+      "juicy stone fruit",
+      "dried plum"
+    ],
+    "note": "",
+    "root": [
+      "prūnum",
+      "latin"
+    ],
+    "story": "French prune still means a fresh plum. English kept the French word for the dried fruit.",
+    "words": [
+      "plum",
+      "prune"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "pitance",
+          "old french",
+          "allowance of food"
+        ]
+      ],
+      [
+        [
+          "pité",
+          "anglo-norman",
+          "compassion"
+        ]
+      ]
+    ],
+    "gloss": "duty, compassion",
+    "meanings": [
+      "very small payment",
+      "sympathy for suffering"
+    ],
+    "note": "",
+    "root": [
+      "pietās",
+      "latin"
+    ],
+    "story": "A pittance was once a charitable allowance of food. The word came to suggest how little someone received.",
+    "words": [
+      "pittance",
+      "pity"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "cras",
+          "old french",
+          "thick, coarse"
+        ]
+      ],
+      [
+        [
+          "graisse",
+          "old french",
+          "fat"
+        ]
+      ]
+    ],
+    "gloss": "thick, fat",
+    "meanings": [
+      "grossly insensitive",
+      "oily fat"
+    ],
+    "note": "",
+    "root": [
+      "crassus",
+      "latin"
+    ],
+    "story": "Crass moved from physical thickness to a lack of sensitivity. Grease kept the fatty sense.",
+    "words": [
+      "crass",
+      "grease"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "crêpe",
+          "french",
+          "thin pancake"
+        ]
+      ],
+      [
+        [
+          "crisp",
+          "old english",
+          "curly"
+        ]
+      ]
+    ],
+    "gloss": "curled, wrinkled",
+    "meanings": [
+      "thin pancake",
+      "firm and crunchy"
+    ],
+    "note": "",
+    "root": [
+      "crispus",
+      "latin"
+    ],
+    "story": "Think of the rippled edge of a thin pancake. Crisp once described curls before it described a satisfying crunch.",
+    "words": [
+      "crêpe",
+      "crisp"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "peregrin",
+          "middle english",
+          "foreign, wandering"
+        ]
+      ],
+      [
+        [
+          "pelegrin",
+          "old french",
+          "traveller"
+        ]
+      ]
+    ],
+    "gloss": "foreigner, traveller",
+    "meanings": [
+      "type of falcon",
+      "religious traveller"
+    ],
+    "note": "",
+    "root": [
+      "peregrīnus",
+      "latin"
+    ],
+    "story": "A pilgrim travels to a sacred place. The peregrine falcon bears an old name for a wanderer.",
+    "words": [
+      "peregrine",
+      "pilgrim"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "œuvre",
+          "french",
+          "work"
+        ]
+      ],
+      [
+        [
+          "opera",
+          "italian",
+          "work, musical drama"
+        ]
+      ]
+    ],
+    "gloss": "work, effort",
+    "meanings": [
+      "artist’s collected work",
+      "drama set to music"
+    ],
+    "note": "",
+    "root": [
+      "opera",
+      "latin"
+    ],
+    "story": "One artist’s entire output is an oeuvre. An opera is a work that brings many artists together.",
+    "words": [
+      "oeuvre",
+      "opera"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "paper",
+          "anglo-norman",
+          "writing paper"
+        ]
+      ],
+      [
+        [
+          "papirus",
+          "middle english",
+          "papyrus plant"
+        ]
+      ]
+    ],
+    "gloss": "papyrus, writing material",
+    "meanings": [
+      "sheet made from fibres",
+      "plant used for writing sheets"
+    ],
+    "note": "",
+    "root": [
+      "papȳrus",
+      "latin"
+    ],
+    "story": "The name of a writing surface made from plant strips survived a change to sheets made from pulped fibres.",
+    "words": [
+      "paper",
+      "papyrus"
+    ]
+  },
+  {
+    "arms": [
+      [],
+      [
+        [
+          "povre",
+          "middle english",
+          "poor"
+        ]
+      ]
+    ],
+    "gloss": "poor",
+    "meanings": [
+      "person living in poverty",
+      "having little money"
+    ],
+    "note": "",
+    "root": [
+      "pauper",
+      "latin"
+    ],
+    "story": "Poor travelled through French. Pauper was taken directly from Latin, especially in the language of law.",
+    "words": [
+      "pauper",
+      "poor"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "ġēar",
+          "old english",
+          "year"
+        ]
+      ],
+      [
+        [
+          "ġeāra",
+          "old english",
+          "years ago"
+        ]
+      ]
+    ],
+    "gloss": "year",
+    "meanings": [
+      "twelve months",
+      "time long past"
+    ],
+    "note": "",
+    "root": [
+      "*jērą",
+      "proto-germanic"
+    ],
+    "story": "The Old English expression for years ago survives in stories about the days of yore.",
+    "words": [
+      "year",
+      "yore"
+    ]
+  },
+  {
+    "arms": [
+      [
+        [
+          "esvuidier",
+          "old french",
+          "empty out"
+        ]
+      ],
+      []
+    ],
+    "gloss": "empty",
+    "meanings": [
+      "keep away from",
+      "lacking thought"
+    ],
+    "note": "",
+    "root": [
+      "vacuus",
+      "latin"
+    ],
+    "story": "Avoid once meant clearing something out. Vacuous took the idea of emptiness into the mind.",
+    "words": [
+      "avoid",
+      "vacuous"
+    ]
+  }
+]

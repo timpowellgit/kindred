@@ -1,0 +1,51 @@
+# Kindred
+
+How did *envy*, *history* and *video* grow out of the same word for seeing?
+
+Kindred is an offline explorer for **100 branching word families** and **130 word pairs**. Open [index.html](index.html) after downloading the repository. There is no account, API key or server. Dictionary links open external sites only when selected.
+
+Search for **history** and compare it with **envy**. The copper notes show how the Greek word for a knower became a word for inquiry. Switch to the full tree to see where *video* and *witness* fit. Each view can be saved as an SVG.
+
+![Two paths from seeing to history and envy](docs/history.png)
+
+## Rebuild and test
+
+Use Python 3.12 in a virtual environment. The included data is enough to build the app offline once dependencies are installed.
+
+```sh
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python tools/build.py
+python -m playwright install chromium
+python tools/test_browser.py
+```
+
+Use `BROWSER_CHANNEL=chrome python tools/test_browser.py` to test with an installed Google Chrome instead. The browser check also writes two ZIP files of SVGs to `build/`. The generated HTML contains all scripts and data. Edit the files in `src/` and `data/`, then rebuild.
+
+## Find more families
+
+```sh
+python tools/discover.py
+python tools/discover.py --depth 6 --min-frequency 2.3
+```
+
+The first run downloads a pinned Etymology Atlas snapshot (about 56 MB) and checks its SHA-256. Supply `--input path/to/etymologies.parquet` to use a local copy. The default search follows up to five borrowing, inheritance or derivation links from English through selected languages. It found 229 groups with four or more English words sharing a reconstructed spelling. Inspect the ranked paths in `build/candidates.json`. Each path starts at an English word and ends at the proposed root.
+
+**Candidate discovery is automatic. Historical interpretation is editorial.** The dataset can collapse homonyms, skip intervening centuries or follow the wrong part of a compound. Before adding a discovery, check each sense and branch against historical dictionaries. Extra examples can come from outside the automatic search. The current editorial pool has 112 trees, including the three original examples. The builder requires four distinct endpoints, two branches at the root and at least one path with three steps. It ranks the 108 qualifying trees and keeps the first 100.
+
+The score rewards differences in spelling (21%), path depth (19%), familiarity (18%), separate first branches (16%), differences in WordNet lexical categories (14%) and family size (12%). A default WordNet sense is a rough proxy for meaning. Missing categories receive a neutral score. This is a discovery aid, not a measure of historical certainty.
+
+## Edit a tree
+
+- `data/branches.txt` contains one tree per line. Separate the root, short explanation and branches with vertical bars. Separate paths with semicolons, historical steps with `>`, and English endpoints with commas after a colon. Attach a short note to the incoming arrow with `~`. See the language codes in `tools/engine.py`.
+- `data/featured.txt` uses one space of indentation per generation. These three trees have additional notes in the engine.
+- `tools/details.py` adds selected Germanic forms and transition notes. `data/germanic.json` and `data/matches.json` are compact Atlas lookups. `data/categories.json` contains WordNet lexical file numbers. `data/pairs.json` supplies the separate pairs view.
+
+An asterisk marks a reconstruction. Arrows can span multiple stages. Notes highlight selected sound changes, formations and changes in use. The trees have been spot-checked, and individual proposals can be disputed. Corrections with a source and the affected branch are welcome.
+
+## Data and attribution
+
+- [Wiktionary contributors](https://en.wiktionary.org/) via [etymology-db](https://github.com/droher/etymology-db) and [Etymology Atlas](https://huggingface.co/datasets/lukeslp/etymology-atlas) ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)). The data has been filtered, regrouped, annotated and supplemented. Adapted trees, entries and diagrams are shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- [Princeton WordNet 3.0](https://wordnet.princeton.edu/) supplies broad word categories. See the [WordNet license](data/WORDNET-LICENSE.txt). Frequency estimates come from [wordfreq](https://github.com/rspeer/wordfreq).
+- The app links to [Etymonline](https://www.etymonline.com/) for comparison. For the opening example see [the reconstructed agent noun](https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/w%C3%A9ydt%C5%8Dr), [the Greek entry](https://en.wiktionary.org/wiki/ἵστωρ) and [the Greek grammar](https://services.perseids.org/sg/body.1_div1.1_div2.3.html).
