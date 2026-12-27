@@ -1,28 +1,46 @@
 # Kindred
 
-How did *envy*, *history* and *video* grow out of the same word for seeing?
+**[Explore Kindred in your browser](https://timpowellgit.github.io/kindred/)** · [Fork the project](https://github.com/timpowellgit/kindred/fork)
 
-## Automatic edition
+How did *envy*, *history* and *video* grow out of a word for seeing? Follow the branches from a shared ancestor, compare two words, or try guessing the link before revealing it.
 
-Download [automatic.html](automatic.html) and open it locally. Try **weird** and **divorce** in family 17, then open the full tree to see **worth** and **version**. Each branch includes dictionary links for checking the proposed route. Browse the [ranked list](generated/families.csv), [complete trees](generated/families.json) or [run totals](generated/report.json).
+- [History and envy](https://timpowellgit.github.io/kindred/#family-1/history/envy) · [Their full family](https://timpowellgit.github.io/kindred/#family-1/all)
+- [Weird and divorce](https://timpowellgit.github.io/kindred/#family-104/weird/divorce) · [Camera and comrade](https://timpowellgit.github.io/kindred/#pair-1)
 
-The generator reads multilingual [Wiktionary](https://en.wiktionary.org/) entries extracted by [Wiktextract via Kaikki](https://kaikki.org/dictionary/rawdata.html). The scripts run without the editorial data, the earlier research files or a language model. The automatic trees, adapted definitions and diagrams are shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Entry links identify the sources.
+Search across 158 trees and 130 pairs. Use **Copy link** to send someone the exact comparison. An asterisk marks a reconstructed word. Dashed lines flag uncertain or missing steps. Sources are below each tree. These are exploratory connections, and some may be wrong.
 
-### Run from scratch
+![How history and envy connect](docs/history.png)
 
-Use Python 3.12. Allow several GB for the compressed dictionary and compact index. The browser and its tests are optional for generating the standalone HTML.
+## Fork and run
+
+Fork the repo and enable GitHub Pages from the main branch’s `/docs` folder. There is one website, with no API keys, accounts or database. For a local preview run `python3 -m http.server 8000 --directory docs` and visit [localhost](http://localhost:8000).
+
+To change the app, edit `src/` or the data files, rebuild with Python 3.12 and commit the updated `docs/index.html` along with your changes.
 
 ```sh
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-python tools/generate.py
+python tools/build.py
 python tools/test_rules.py
-python -m playwright install chromium
 python tools/test_auto.py
+python -m playwright install chromium
+python tools/test_browser.py
 ```
 
-Open `build/auto/automatic.html`. The browser test checks all 100 trees in both modes and writes `build/auto/trees.zip`. Use `--input path/to/raw.jsonl.gz` with the generator for an existing dump. To rerank from the cached index, run `python tools/generate.py --index build/auto/lexicon.jsonl --count 50 --out build/sample`. The default download URL rolls forward. The published run used the October 2026 dump with gzip SHA-256 `5ff2c072f8099f2d2ce484bd6957bf179f046d2ad37bc36555edf8bb84cb5291`. The report records the compact index hash. A newer dump can change results.
+The browser test covers every family and pair. Use `BROWSER_CHANNEL=chrome` with an installed Chrome. The build uses the checked-in data and works offline after installing dependencies.
+
+## Where the trees come from
+
+The first searches produced candidate connections. We selected examples, added intermediate steps and wrote explanations for the original 100 trees and 130 pairs. These received spot checks, not a complete scholarly review. [Replay the original experiments](research/README.md).
+
+The [discovery scripts](tools/generate.py) independently mine [Wiktionary](https://en.wiktionary.org/) via [Kaikki and Wiktextract](https://kaikki.org/dictionary/rawdata.html). The build adds 58 proposed trees from the [100 ranked candidates](generated/families.csv). When root spellings match, the annotated tree takes precedence. Spelling alone cannot safely identify the same historical sense. Proposed paths include source links for each step. The distinction describes how the data was assembled, not a confidence score.
+
+### Refresh discovery data
+
+This optional step downloads about 3 GB. Run `python tools/generate.py` and then `python tools/test_auto.py build/auto`. Inspect the results before copying `families.json`, `families.csv` and `report.json` from `build/auto/` into `generated/` and rebuilding. The search does not read the hand-selected examples.
+
+Use `--input path/to/raw.jsonl.gz` with the generator for an existing dump. To rerank from the cached index, run `python tools/generate.py --index build/auto/lexicon.jsonl --count 50 --out build/sample`. The default download URL rolls forward. The published run used the October 2026 dump with gzip SHA-256 `5ff2c072f8099f2d2ce484bd6957bf179f046d2ad37bc36555edf8bb84cb5291`. The report records the compact index hash. A newer dump can change results.
 
 ### How a family gets picked
 
@@ -32,29 +50,6 @@ Open `build/auto/automatic.html`. The browser test checks all 100 trees in both 
 4. [Export](tools/generate.py) HTML, JSON, CSV and a run report. The original searches can also be [replayed separately](research/README.md).
 
 The run found 120 eligible groups across 544 root senses. The top 100 contain 607 English words. The score estimates interest. **These are unreviewed proposals.** The extractor can select a wrong meaning or skip historical stages. Of 1,924 arrows, 383 dashed ones use a dictionary root tag that leaves the immediate route unclear. Only 254 arrows carry notes, drawn from entry information and narrow rules for visible changes. Check the sources before quoting an etymology.
-
-## Editorial edition
-
-Kindred is an offline explorer for **100 branching word families** and **130 word pairs**. Open [index.html](index.html) after downloading the repository. There is no account, API key or server. Dictionary links open external sites only when selected.
-
-Search for **history** and compare it with **envy**. The copper notes show how the Greek word for a knower became a word for inquiry. Switch to the full tree to see where *video* and *witness* fit. Each view can be saved as an SVG.
-
-![Two paths from seeing to history and envy](docs/history.png)
-
-## Rebuild and test the editorial edition
-
-Use Python 3.12 in a virtual environment. The included data is enough to build the app offline once dependencies are installed.
-
-```sh
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-python tools/build.py
-python -m playwright install chromium
-python tools/test_browser.py
-```
-
-Use `BROWSER_CHANNEL=chrome python tools/test_browser.py` to test with an installed Google Chrome instead. The browser check also writes two ZIP files of SVGs to `build/`. The generated HTML contains all scripts and data. Edit the files in `src/` and `data/`, then rebuild.
 
 ## Original Atlas search
 
