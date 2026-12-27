@@ -1,0 +1,15 @@
+exec(open('expand.py').read().split('r=collections')[0])
+r=collections.defaultdict(dict)
+for w in sorted(f):
+ if f[w]<3.3:continue
+ q=[[(w,'english')]];seen=set()
+ for path in q:
+  v=path[-1]
+  if v in seen:continue
+  seen.add(v)
+  if v[1]=='proto-indo-european':r[v][w]=path
+  if len(path)<6:
+   for b in sorted(g.get(v,[])):
+    if b[1]!='english':q.append(path+[b])
+json.dump({k[0]:v for k,v in r.items()},open('deep.json','w'))
+for k,v in sorted(r.items(),key=lambda x:-len(x[1]))[:65]:print(k[0],*v.keys())

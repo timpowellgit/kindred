@@ -2,3 +2,5 @@ wordfreq==3.1.1
 rapidfuzz==4.0.1
 duckdb==2.0.1
 playwright==1.66.1
+orjson==3.13.0
+isal==1.9.1

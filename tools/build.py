@@ -33,6 +33,7 @@ pairs = json.loads((DATA / "pairs.json").read_text())
 js = (
     (ROOT / "src/app.js")
     .read_text()
+    .replace("/*FOREST*/", (ROOT / "src/forest.js").read_text())
     .replace("FAMILY_DATA", embed(F))
     .replace("DATASET", embed(pairs))
 )

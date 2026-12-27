@@ -1,0 +1,5 @@
+import json
+old={k for k,_ in json.load(open("p.json"))}
+p=json.load(open("expanded.json"))
+for i,(k,(s,a,b)) in enumerate(p):
+ if k not in old and a[-1][1]!='proto-indo-european' and len(a[-1][0])>3 and not a[-1][0].endswith('-') and len(a)+len(b)==2:print(i,k,a[-1][0])

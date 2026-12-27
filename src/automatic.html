@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Kindred — Automatic edition</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: #f8f5eb;
+      color: #183d35;
+      font:
+        16px Georgia,
+        serif;
+    }
+    header,
+    main {
+      max-width: 1120px;
+      margin: auto;
+      padding: 0 4%;
+    }
+    header,
+    nav,
+    .line {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+    header {
+      padding-block: 20px;
+      border-bottom: 1px solid #bdc6b6;
+    }
+    b {
+      font: italic bold 32px Georgia;
+      letter-spacing: -1.5px;
+    }
+    button,
+    input,
+    summary {
+      cursor: pointer;
+      font: 14px system-ui;
+      color: inherit;
+    }
+    button,
+    input {
+      background: none;
+      border: 1px solid #bac0ae;
+      border-radius: 30px;
+      padding: 9px 14px;
+    }
+    button:hover,
+    button.active {
+      background: #183d35;
+      color: #fff;
+    }
+    main {
+      display: grid;
+      grid-template-columns: 290px 1fr;
+      gap: 5%;
+      padding-top: 24px;
+    }
+    input {
+      width: 100%;
+      cursor: text;
+    }
+    #rows {
+      margin-top: 12px;
+      max-height: 74vh;
+      overflow: auto;
+    }
+    #rows button {
+      display: block;
+      text-align: left;
+      width: 100%;
+      border: 0;
+      border-radius: 5px;
+      font: 18px Georgia;
+      padding: 11px 8px;
+    }
+    small,
+    label {
+      font: 11px system-ui;
+      letter-spacing: 1.3px;
+      text-transform: uppercase;
+    }
+    small {
+      display: inline-block;
+      min-width: 36px;
+      opacity: 0.76;
+    }
+    article {
+      text-align: center;
+      min-width: 0;
+    }
+    svg {
+      display: block;
+      width: 100%;
+      max-width: 590px;
+      margin: auto;
+    }
+    p {
+      line-height: 1.45;
+      max-width: 530px;
+      margin: 8px auto 16px;
+      font-size: clamp(18px, 2vw, 22px);
+    }
+    a {
+      color: #954327;
+      text-underline-offset: 3px;
+    }
+    footer,
+    details,
+    #note {
+      font: 14px/1.6 system-ui;
+    }
+    footer {
+      margin: 20px auto 45px;
+    }
+    details {
+      text-align: left;
+      margin-top: 18px;
+      border-top: 1px solid #bdc6b6;
+      padding: 12px 0;
+    }
+    summary {
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+    #note {
+      color: #984527;
+    }
+    #browse {
+      display: none;
+    }
+    #quiz {
+      padding: 75px 0;
+    }
+    h1 {
+      font-size: clamp(33px, 5vw, 52px);
+      font-weight: 400;
+    }
+    button:disabled {
+      opacity: 0.35;
+    }
+    #save {
+      font-size: 13px;
+    }
+    #links {
+      margin-bottom: 12px;
+    }
+    @media (max-width: 760px) {
+      main {
+        display: block;
+        padding-top: 14px;
+      }
+      aside {
+        display: none;
+      }
+      aside.open {
+        display: block;
+        margin-bottom: 22px;
+      }
+      #rows {
+        max-height: 42vh;
+      }
+      #browse {
+        display: block;
+      }
+      header {
+        padding-block: 12px;
+      }
+      b {
+        font-size: 27px;
+      }
+      button {
+        padding: 8px 11px;
+        font-size: 13px;
+      }
+      nav {
+        margin-bottom: 10px;
+      }
+      svg {
+        margin: 10px auto;
+      }
+      header label {
+        display: none;
+      }
+    }
+    header {
+      flex-wrap: wrap;
+    }
+    #forest {
+      max-width: 1600px;
+      margin: auto;
+      padding: 18px 2%;
+      text-align: center;
+    }
+    #forest nav {
+      justify-content: center;
+      flex-wrap: wrap;
+      margin: 8px auto 18px;
+    }
+    #forest select {
+      padding: 8px 10px;
+      color: inherit;
+      font: 16px Georgia;
+      background: #fff9;
+      border: 1px solid #acbdab;
+      border-radius: 8px;
+      max-width: 38vw;
+    }
+    #pan {
+      overflow: auto;
+      border-block: 1px solid #cbd3c5;
+      margin: 16px auto;
+    }
+    #pan svg {
+      max-width: none;
+      height: auto;
+    }
+    #forest p {
+      max-width: 715px;
+    }
+    #forest footer {
+      max-width: 760px;
+    }
+    #roots button {
+      font: 19px Georgia;
+    }
+    #forest a {
+      margin: 0 4px;
+    }
+    #forest h1 {
+      margin: 16px auto;
+      font-size: clamp(28px, 4vw, 43px);
+    }
+    body.view main,
+    body.view header nav {
+      display: none;
+    }
+    body:not(.view) #forest {
+      display: none;
+    }
+    @media (max-width: 760px) {
+      header b {
+        font-size: 23px;
+      }
+      header nav {
+        flex: 1 1 100%;
+        justify-content: center;
+      }
+    }
+    #lookup {
+      max-width: 490px;
+      margin: auto;
+      position: relative;
+    }
+    #matches {
+      position: absolute;
+      top: 100%;
+      max-height: 330px;
+      overflow: auto;
+      background: #f8f5eb;
+      z-index: 5;
+      box-shadow: 0 12px 18px #1332;
+    }
+    #matches button {
+      border: none;
+      border-radius: 0;
+      text-align: left;
+      width: 100%;
+    }
+    #forest #choose {
+      max-width: min(92vw, 440px);
+    }
+    #roots {
+      gap: 8px;
+    }
+    #roots button {
+      font: 14px system-ui;
+    }
+    #forest h1 {
+      font-size: clamp(24px, 3vw, 40px);
+    }
+    #forest p {
+      font-size: 18px;
+    }
+    #forest #hint {
+      font-size: 10px;
+      letter-spacing: 1px;
+    }
+    #pan svg {
+      margin: auto;
+    }
+    #forest nav {
+      margin: 8px auto;
+    }
+    @media (max-width: 760px) {
+      #forest #choose {
+        order: -1;
+        width: 100%;
+        max-width: 100%;
+      }
+      #forest h1 {
+        margin: 14px 0;
+      }
+      #forest p {
+        font-size: 16px;
+      }
+      #pan {
+        margin: 8px auto;
+      }
+      #roots button {
+        padding: 5px 14px;
+      }
+    }
+    #refs p,
+    #refs ol {
+      font:
+        15px/1.6 Georgia,
+        serif;
+    }
+    #refs summary {
+      font-weight: bold;
+    }
+    #forest #refs li {
+      margin-bottom: 6px;
+    }
+    #refs {
+      margin-bottom: 26px;
+      overflow-wrap: anywhere;
+    }
+    #forest #hint {
+      display: block;
+    }
+    #forest h1 {
+      font-size: clamp(23px, 3vw, 36px);
+    }
+    #forest p {
+      margin-bottom: 12px;
+    }
+    header a {
+      font: 14px system-ui;
+    }
+    #forest select {
+      max-width: 43vw;
+    }
+    #forest #choose {
+      max-width: 85vw;
+    }
+    #roots {
+      flex-wrap: wrap;
+    }
+    #forest #pan {
+      max-width: 100%;
+    }
+    #forest footer {
+      margin-top: 22px;
+    }
+    #forest h2 {
+      font: italic 26px Georgia;
+      margin: 0 0 14px;
+    }
+    #forest nav {
+      flex-wrap: wrap;
+    }
+    #badge {
+      color: #934124;
+      font: 12px system-ui;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+    @media (max-width: 700px) {
+      header {
+        gap: 8px;
+      }
+      #forest #choose {
+        max-width: 96%;
+      }
+    }
+  </style>
+  <body class="view">
+    <header>
+      <b>Kindred</b
+      ><span id="badge">Automatic edition · N_FAMILIES families</span
+      ><a href="#method">How it works</a>
+    </header>
+    <section id="forest">
+      <nav id="roots">
+        <button id="backF" aria-label="Previous family">←</button
+        ><select id="choose" aria-label="Select family"></select
+        ><button id="nextF" aria-label="Next family">→</button
+        ><button id="shuffleF">Shuffle</button>
+      </nav>
+      <div id="lookup">
+        <input
+          type="search"
+          id="query"
+          placeholder="Find a word, ancient form or meaning…"
+          aria-label="Search all families"
+        />
+        <div id="matches"></div>
+      </div>
+      <h1></h1>
+      <p></p>
+      <nav>
+        <select aria-label="First word" id="left"></select>
+        <i>and</i>
+        <select aria-label="Second word" id="right"></select
+        ><button id="all">Full tree</button><button id="why">Hide notes</button>
+      </nav>
+      <small id="hint"></small>
+      <div id="pan"></div>
+      <button id="download">Save this tree ↓</button>
+      <footer>
+        <h2>Follow the evidence</h2>
+        <div id="refs"></div>
+        <section id="method">
+          <strong>Machine-generated · Unreviewed</strong><br />
+          Open a word above to see the Wiktionary excerpt and the sources for
+          its steps. Dashed lines mark a root tag spanning an unknown number of
+          steps. Solid lines summarize ordered dictionary references and can
+          also skip forms. Asterisks mark reconstructions. Small notes use
+          extracted phrases and limited spelling or sound rules. Labels may
+          reflect only one historical sense. These are proposed connections, not
+          proof.<br /><br />
+          Each tree has at least four English words, two branches and a path of
+          three or more steps. Ranking rewards distinct routes, depth, familiar
+          words, spelling and gloss differences, and recorded explanations.
+          Score is not a probability.<br /><br />
+          Adapted from
+          <a href="https://en.wiktionary.org">Wiktionary contributors</a> via
+          <a href="https://kaikki.org/dictionary/rawdata.html"
+            >Kaikki / Wiktextract</a
+          >. Selected, shortened and rearranged under
+          <a href="https://creativecommons.org/licenses/by-sa/4.0/"
+            >CC BY-SA 4.0</a
+          >.
+          <a href="https://github.com/timpowellgit/kindred"
+            >Project and source</a
+          >
+        </section>
+      </footer>
+    </section>
+    <script>
+      /*APP*/
+    </script>
+  </body>
+</html>

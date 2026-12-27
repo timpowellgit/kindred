@@ -697,24 +697,8 @@ function ends(t) {
 }
 const names = families.map((f, k) => num(k) + " · " + f.w + "  /  " + f.m);
 $("#choose").innerHTML = names
-  .map((n, k) => '<option value="' + k + '">' + n + "</option>")
+  .map((n, k) => '<option value="' + k + '">' + esc(n) + "</option>")
   .join("");
-function sample(f) {
-  let w = ends(f);
-  return (
-    {
-      "*weyd-": ["history", "envy"],
-      "*bʰer-": ["euphoria", "burden"],
-      "*ǵenh₁-": ["engine", "oxygen"],
-      "*h₃okʷ-": ["window", "autopsy"],
-      "*sed-": ["chair", "cathedral"],
-      "*ḱḗr": ["record", "heart"],
-      "*h₂stḗr": ["astronaut", "disaster"],
-      "*peh₃-": ["poison", "symposium"],
-      "*h₃dónts": ["tooth", "dandelion"],
-    }[f.w] || [w[0], w.at(-1)]
-  );
-}
 function initTree(j, matched) {
   family = (j + families.length) % families.length;
   let f = families[family],
@@ -737,7 +721,7 @@ $("#backF").onclick = () => initTree(family - 1);
 $("#nextF").onclick = () => initTree(family + 1);
 $("#choose").onchange = (e) => initTree(+e.target.value);
 $("#shuffleF").onclick = () =>
-  initTree(family + 1 + Math.floor(Math.random() * 99));
+  initTree(family + 1 + Math.floor(Math.random() * (families.length - 1)));
 $("#query").oninput = (e) => {
   let q = clean(e.target.value.trim()),
     hits = [];
@@ -758,7 +742,7 @@ $("#query").oninput = (e) => {
           '" data-w="' +
           w +
           '">' +
-          names[k] +
+          esc(names[k]) +
           " · " +
           ends(families[k]).join(", ") +
           "</button>",
@@ -777,8 +761,13 @@ $("#why").onclick = () => {
   $("#why").textContent = notes ? "Hide notes" : "Show notes";
   drawTree();
 };
-const esc = (s) =>
-  s.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
+function esc(s) {
+  return s
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('\"', "&quot;");
+}
 const measure = document.createElement("canvas").getContext("2d");
 function wrap(s, font, width) {
   measure.font = font;
@@ -838,7 +827,7 @@ function drawTree() {
     " " +
     H +
     '" role="img" aria-label="Word family of ' +
-    f.w +
+    esc(f.w) +
     '"><rect width="100%" height="100%" fill="#f8f5eb"/>';
   for (let [a, b] of lines) {
     let y = a.y + 53 + 22 * a.gl.length,
@@ -861,6 +850,7 @@ function drawTree() {
       b.x +
       " " +
       z +
+      (b.t.via === "root" ? '" stroke-dasharray="6 6' : "") +
       '" fill="none" stroke="#799586" stroke-width="1.6"/><path fill="#799586" d="M' +
       (b.x - 4) +
       " " +
@@ -927,6 +917,46 @@ function drawTree() {
     ? leaves + " words · Scroll sideways to follow each branch"
     : "Two paths · " + ends(f).length + " words in the full tree";
   $("#all").textContent = wide ? "Compare two" : "Full tree";
+  showReferences(f, pair);
+}
+$("#all").onclick = () => {
+  wide = !wide;
+  drawTree();
+};
+for (let id of ["#left", "#right"])
+  $(id).onchange = () => {
+    wide = false;
+    if ($("#left").value === $("#right").value) {
+      let other = $(id === "#left" ? "#right" : "#left");
+      other.selectedIndex = (other.selectedIndex + 1) % other.length;
+    }
+    drawTree();
+  };
+$("#download").onclick = () => {
+  let a = document.createElement("a");
+  a.download = "kindred-family-" + (family + 1) + ".svg";
+  a.href = URL.createObjectURL(new Blob([treeSVG], { type: "image/svg+xml" }));
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+};
+
+function sample(f) {
+  let w = ends(f);
+  return (
+    {
+      "*weyd-": ["history", "envy"],
+      "*bʰer-": ["euphoria", "burden"],
+      "*ǵenh₁-": ["engine", "oxygen"],
+      "*h₃okʷ-": ["window", "autopsy"],
+      "*sed-": ["chair", "cathedral"],
+      "*ḱḗr": ["record", "heart"],
+      "*h₂stḗr": ["astronaut", "disaster"],
+      "*peh₃-": ["poison", "symposium"],
+      "*h₃dónts": ["tooth", "dandelion"],
+    }[f.w] || [w[0], w.at(-1)]
+  );
+}
+function showReferences(f, pair) {
   let ref = (w, label) =>
     '<a target="_blank" rel="noopener" href="https://en.wiktionary.org/wiki/' +
     encodeURIComponent(w) +
@@ -964,27 +994,6 @@ $("#trees").onclick = () => {
     initTree(family);
   }
 };
-$("#all").onclick = () => {
-  wide = !wide;
-  drawTree();
-};
-for (let id of ["#left", "#right"])
-  $(id).onchange = () => {
-    wide = false;
-    if ($("#left").value === $("#right").value) {
-      let other = $(id === "#left" ? "#right" : "#left");
-      other.selectedIndex = (other.selectedIndex + 1) % other.length;
-    }
-    drawTree();
-  };
-$("#download").onclick = () => {
-  let a = document.createElement("a");
-  a.download = "kindred-family-" + (family + 1) + ".svg";
-  a.href = URL.createObjectURL(new Blob([treeSVG], { type: "image/svg+xml" }));
-  a.click();
-  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
-};
-
 if (
   !location.hash ||
   location.hash === "#families" ||

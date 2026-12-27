@@ -1,0 +1,5 @@
+import json
+p=json.load(open('p.json'))
+for i in dict.fromkeys(open('ids').read().split()):
+ k,(s,a,b)=p[int(i)]
+ print(i,k,*a[-1],*[v[0][0] for v in [a,b] if len(v)>1])

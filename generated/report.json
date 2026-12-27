@@ -1,0 +1,14 @@
+{
+  "English words": 14151,
+  "conflicting gloss": 178,
+  "ambiguous root": 1098,
+  "roots": 544,
+  "eligible": 120,
+  "minimum": 3.0,
+  "index_sha256": "62aa12a5f253fdf2cff4bcff89f55f560255b4f4a7c2a64af59b017df446d4ee",
+  "families": 100,
+  "words": 607,
+  "steps": 1924,
+  "notes": 254,
+  "root_tags": 383
+}

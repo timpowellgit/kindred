@@ -1,0 +1,5 @@
+import json,sys
+p=json.load(open('p.json'))
+for i,(k,(s,a,b)) in enumerate(p):
+ if a[-1][1]=='proto-indo-european' or len(a[-1][0])<3 or a[-1][0].endswith('-'):continue
+ if int(sys.argv[1])<=i<int(sys.argv[2]):print(str(i),k,a[-1][0])

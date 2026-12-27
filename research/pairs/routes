@@ -1,0 +1,8 @@
+import json,duckdb
+p=json.load(open('p.json'))
+d={}
+for a,b,c in duckdb.sql("""select term1,term2,lang2 from 'e.parquet' where lang1='english' and relationship_type in ('derived','borrowed','inherited')""").fetchall():d.setdefault(a,[]).append([b,c])
+json.dump(d,open('d.json','w'))
+for i in open('ids').read().split():
+ k,(s,u,v)=p[int(i)]
+ print(i,*[' '.join(t for t,l in d[x][:7]) for x in k.split()],sep=' | ')
