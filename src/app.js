@@ -145,13 +145,14 @@ function list() {
 function show(k, hide = guess) {
   i = (Math.trunc(k) + data.length) % data.length;
   let o = data[i];
+  if (ready && !document.body.classList.contains("view")) updateLink("#pair-" + (i+1), o.words.join(" & "));
   $("#count").textContent = "Pair " + num(i) + " / " + data.length;
   $("#art").innerHTML = diagram(o);
   $("#story").textContent = o.story;
   $("#note").textContent = o.note;
   $("#answer").hidden = hide;
   $("#quiz").hidden = !hide;
-  $("h1").textContent = o.words.join(" & ");
+  $("#quiz h1").textContent = o.words.join(" & ");
   $("#mode").textContent = guess ? "Read mode" : "Guess first";
   $("#links").innerHTML = [
     "https://en.wiktionary.org/wiki/",
@@ -220,10 +221,15 @@ document.onkeydown = (e) => {
   if (e.key === "ArrowRight") show(i + 1);
   if (e.key === "ArrowLeft") show(i - 1);
 };
-show(Math.max(0, parseInt(location.hash.slice(1), 10) - 1 || 0));
+let ready = false;
+function updateLink(hash, title) {
+  document.title = title + " · Kindred";
+  if (location.hash !== hash) history.replaceState(null, "", hash);
+}
 const families = FAMILY_DATA;
 /*FOREST*/
 function sample(f) {
+  if(f.pair) return [...f.pair];
   let w = ends(f);
   return (
     {
@@ -239,7 +245,71 @@ function sample(f) {
     }[f.w] || [w[0], w.at(-1)]
   );
 }
+function evidence(f, pair) {
+  const paths = [];
+  function walk(t, p) {
+    if (!t.c.length && (wide || pair.includes(t.w))) paths.push([...p, t]);
+    for (const c of t.c) walk(c, [...p, t]);
+  }
+  walk(f, []);
+  const ref = (url, text) =>
+    '<a href="' +
+    esc(url) +
+    '" target="_blank" rel="noopener">' +
+    esc(text) +
+    "</a>";
+  $("#refs").innerHTML = paths
+    .map((path) => {
+      const leaf = path.at(-1);
+      return (
+        "<details><summary>" +
+        esc(leaf.w) +
+        " · " +
+        esc(leaf.pos) +
+        " · " +
+        (path.length - 1) +
+        " steps</summary><p>" +
+        esc(
+          leaf.text ||
+            "See the linked dictionary entries for the proposed path.",
+        ) +
+        "</p><ol>" +
+        path
+          .map(
+            (n) =>
+              "<li>" +
+              esc(n.l) +
+              " " +
+              ref(n.src, n.w) +
+              " — " +
+              esc(n.m) +
+              (n.ref
+                ? " · " +
+                  ref(
+                    n.ref,
+                    {
+                      root: "root tag",
+                      inh: "inheritance",
+                      bor: "borrowing",
+                      prose: "source text",
+                      affix: "affix analysis",
+                      der: "derivation",
+                    }[n.via] || "source",
+                  )
+                : "") +
+              "</li>",
+          )
+          .join("") +
+        "</ol></details>"
+      );
+    })
+    .join("");
+}
 function showReferences(f, pair) {
+  updateLink("#family-" + (family+1) + (wide ? "/all" : "/" + pair.map(encodeURIComponent).join("/")), $("#forest h1").textContent);
+  $("#caution").hidden = !f.pair;
+  if (f.pair) return evidence(f, pair);
+
   let ref = (w, label) =>
     '<a target="_blank" rel="noopener" href="https://en.wiktionary.org/wiki/' +
     encodeURIComponent(w) +
@@ -269,20 +339,45 @@ function showReferences(f, pair) {
         ' <a href="https://services.perseids.org/sg/body.1_div1.1_div2.3.html">Greek sound changes</a>'
       : "");
 }
+
+function viewTrees(on) {
+  document.body.classList.toggle("view", on);
+  $("#trees").textContent = on ? "Word pairs" : "Family trees";
+  $("aside").classList.remove("open");
+}
 $("#trees").onclick = () => {
-  let v = document.body.classList.toggle("view");
-  $("#trees").textContent = v ? "Back to pairs" : "Family trees";
-  if (v) {
-    wide = window.innerWidth >= 1100;
+  if(document.body.classList.contains("view")) {
+    viewTrees(false);
+    show(i);
+  } else {
+    viewTrees(true);
     initTree(family);
   }
 };
-if (
-  !location.hash ||
-  location.hash === "#families" ||
-  location.hash.startsWith("#family-")
-) {
-  family = Number(location.hash.split("-")[1] || 1) - 1;
-  if (!Number.isInteger(family) || family < 0 || family >= 100) family = 0;
-  $("#trees").click();
+function openLink() {
+  const [key,a,b] = location.hash.slice(1).split("/");
+  const pair = key.match(/^(?:pair-)?(\d+)$/);
+  ready = false;
+  show(pair ? Number(pair[1])-1 : i);
+  ready = true;
+  viewTrees(!pair);
+  if(pair) return show(i);
+  const n = Number(key.match(/^family-(\d+)$/)?.[1]) - 1;
+  wide = a === "all";
+  initTree(families[n] ? n : 0);
+  const words = ends(families[family]);
+  if(a && b && a!==b && words.map(encodeURIComponent).includes(a) && words.map(encodeURIComponent).includes(b)) {
+    $("#left").value = decodeURIComponent(a);
+    $("#right").value = decodeURIComponent(b);
+    drawTree();
+  }
 }
+window.addEventListener("hashchange",openLink);
+openLink();
+$("#share").onclick = async () => {
+  try {
+    await navigator.clipboard.writeText(location.href);
+    $("#share").textContent = "Copied!";
+    setTimeout(()=>$("#share").textContent="Copy link",1600);
+  } catch { window.prompt("Copy this link",location.href); }
+};

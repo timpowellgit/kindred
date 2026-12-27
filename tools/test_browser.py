@@ -15,9 +15,11 @@ with sync_playwright() as q:
     b = q.chromium.launch(channel=os.environ.get("BROWSER_CHANNEL") or None)
     p = b.new_page(viewport={"width": 375, "height": 812}, device_scale_factor=2)
     p.on("pageerror", lambda e: errors.append(str(e)))
-    p.goto((root / "index.html").as_uri())
+    p.goto((root / "docs/index.html").as_uri())
     with zipfile.ZipFile(out / "Families.zip", "w", 8) as z:
-        for i in range(100):
+        count = p.evaluate("families.length")
+        assert count >= 100
+        for i in range(count):
             svg, words, bad = p.evaluate(
                 """i=>{wide=true;initTree(i);let bad=[...document.querySelectorAll('#pan g')].filter(g=>g.getBBox().width>288).map(g=>g.textContent);return [treeSVG,ends(families[i]),bad]}""",
                 i,
@@ -30,6 +32,18 @@ with sync_playwright() as q:
             assert p.evaluate(
                 "()=>{wide=false;drawTree();return document.documentElement.scrollWidth<=375&&document.querySelectorAll('#pan g').length>3}"
             )
+    p.fill("#query","weird")
+    p.press("#query","Enter")
+    assert "weird" in p.inner_text("#forest h1")
+    assert p.is_visible("#caution")
+    assert p.locator("#refs details").count()==2
+    p.select_option("#right","version")
+    p.reload()
+    assert p.input_value("#right")=="version"
+    p.fill("#query","camera")
+    p.locator("#matches button[data-p]").first.click()
+    assert p.is_visible("#art")
+    p.click("#trees")
     p.fill("#query", "history")
     p.locator("#matches button").first.click()
     print(p.inner_text("#forest h1"))
@@ -56,8 +70,8 @@ with sync_playwright() as q:
     p.set_viewport_size({"width": 1440, "height": 900})
     p.click("#trees")
     assert p.evaluate(
-        "wide && document.querySelectorAll('#choose option').length===100"
+        "document.querySelectorAll('#choose option').length===families.length"
     )
     assert not errors, errors
     b.close()
-print("Checked 100 families, 130 pairs, search, comparison and quiz.")
+print(f"Checked {count} families, 130 pairs, search, comparison and quiz.")

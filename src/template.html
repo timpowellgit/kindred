@@ -3,7 +3,7 @@
   <meta charset="utf-8" /><meta
     name="viewport"
     content="width=device-width,initial-scale=1"
-  /><title>Kindred — 100 families and 130 pairs</title>
+  /><title>Kindred · Explore word origins</title>
   <style>
     * {
       box-sizing: border-box;
@@ -318,31 +318,59 @@
         padding: 5px 14px;
       }
     }
+    header {justify-content:flex-start;gap:10px}
+    header b {margin-right:auto}
+    header label {margin-right:auto}
+    .code {font:14px system-ui;text-decoration:none}
+    #lookup {max-width:640px;margin:0 auto 14px}
+    #query {font-size:16px;background:#fffcf5;padding:12px 20px}
+    #matches {width:100%;text-align:left}
+    #matches:empty {display:none}
+    #matches button {padding:12px 16px;border-bottom:1px solid #bdc6b6}
+    #caution {font:14px/1.5 system-ui;color:#954327;margin:6px auto}
+    #all {background:#173f36;color:white}
+    #forest #hint {line-height:1.6}
+    @media(max-width:550px){
+      header {gap:6px;padding-inline:3%}
+      header button,.code {font-size:12px}
+      header button {padding:8px}
+      #forest {padding-top:12px}
+      #forest select {max-width:40vw}
+      #forest #choose {width:auto;flex:1;min-width:0;order:0}
+      #roots button {padding:8px 10px}
+      #forest nav {gap:6px}
+      #forest p {padding-inline:10px}
+      #forest nav:not(#roots) i {display:none}
+      #forest nav:not(#roots) select {width:43vw;max-width:43vw}
+    }
   </style>
   <header>
-    <b>Kindred</b><button id="trees">Family trees</button
-    ><label>130 pairs · 100 families</label>
+    <b>Kindred</b>
+    <label>Explore word origins</label>
+    <button id="trees">Family trees</button>
+    <button id="share">Copy link</button>
+    <a class="code" href="https://github.com/timpowellgit/kindred">GitHub ↗</a>
     <nav>
       <button id="browse">Index</button><button id="random">Shuffle</button
       ><button id="mode">Guess first</button>
     </nav>
   </header>
   <section id="forest">
+    <div id="lookup">
+      <input
+        type="search"
+        id="query"
+        placeholder="Search words, roots and meanings…"
+        aria-label="Search word families and pairs"
+      />
+      <div id="matches"></div>
+    </div>
     <nav id="roots">
       <button id="backF" aria-label="Previous family">←</button
       ><select id="choose" aria-label="Select family"></select
       ><button id="nextF" aria-label="Next family">→</button
       ><button id="shuffleF">Shuffle</button>
     </nav>
-    <div id="lookup">
-      <input
-        type="search"
-        id="query"
-        placeholder="Find a word, ancient form or meaning…"
-        aria-label="Search all families"
-      />
-      <div id="matches"></div>
-    </div>
     <h1></h1>
     <p></p>
     <nav>
@@ -352,38 +380,22 @@
       ><button id="all">Full tree</button><button id="why">Hide notes</button>
     </nav>
     <small id="hint"></small>
+    <div id="caution" hidden>Proposed paths · Dashed lines skip unknown steps. Check sources below.</div>
     <div id="pan"></div>
     <button id="download">Save this tree ↓</button>
     <footer>
       <div id="refs"></div>
       <details>
-        <summary>How to read the trees and ranking</summary>
-        The oldest form is at the top. An asterisk marks a reconstruction. Each
-        arrow traces one part of a word’s history and can skip intermediate
-        forms. Branches can show compounds, borrowed words and later coinages.
-        The vertical spacing counts steps, not years. Small copper notes explain
-        selected changes. Where a cause is unclear, read the arrow simply as a
-        proposed relationship.<br /><br />
-        The search traced English words back up to five links through selected
-        languages in
-        <a href="https://huggingface.co/datasets/lukeslp/etymology-atlas"
-          >Etymology Atlas</a
-        >. It found 229 candidate groups of at least four words with matching
-        reconstructed forms. Some matches join unrelated senses. The display
-        uses an editorial pool of 112 trees built from search leads and
-        additional dictionary examples, including three earlier trees. The
-        software combines shared paths, adds selected Germanic forms, requires
-        four English endpoints, two initial branches and a path of three or more
-        steps, then ranks the eligible trees. Spelling distance counts for 21%,
-        path length 19%, word frequency 18%, early splits 16%, differences in
-        broad WordNet categories 14% and family size 12%. WordNet categories use
-        a default sense, so the order is approximate. These are exploratory
-        trees with spot checks. Individual origins and reconstructions can be
-        debated.<br /><br />
-        English links are dictionary lookups for comparison. Root links are
-        Wiktionary searches because spellings vary across editions. Sources
-        include
-        <a href="https://github.com/droher/etymology-db">etymology-db</a>,
+        <summary>How to read the trees</summary>
+        Start at the oldest form. An asterisk marks a reconstruction.
+        Each arrow follows a word or part of a word through time. Copper notes
+        explain selected changes. Dashed arrows mark gaps in the historical route.
+        A solid arrow may also span several stages. These trees combine dictionary
+        records and hand-written notes. Some connections are disputed or unverified.
+        <br /><br />Data from
+        <a href="https://kaikki.org/dictionary/rawdata.html">Kaikki</a>,
+        <a href="https://huggingface.co/datasets/lukeslp/etymology-atlas">Etymology Atlas</a>
+        and         <a href="https://github.com/droher/etymology-db">etymology-db</a>,
         <a href="https://en.wiktionary.org/">Wiktionary contributors</a>,
         <a href="https://wordnet.princeton.edu/">WordNet</a> and
         <a href="https://github.com/rspeer/wordfreq">wordfreq</a>. Atlas source
@@ -400,7 +412,7 @@
   <main>
     <aside>
       <button id="new" style="width: 100%; margin-bottom: 10px">
-        New pairs · 101–130 ↓</button
+        Jump to pair 101 ↓</button
       ><input
         id="find"
         placeholder="Find a word, root or meaning"
@@ -434,20 +446,6 @@
             compound. An asterisk marks a reconstructed form. Dashes flag a
             proposed connection. Solid lines are working paths, not a guarantee
             of consensus.<br /><br />
-            I searched 4,173,462 records in
-            <a href="https://huggingface.co/datasets/lukeslp/etymology-atlas"
-              >Etymology Atlas</a
-            >
-            for borrowing, inheritance and derivation links. English words of at
-            least three letters with a wordfreq score of 2.45 or higher were
-            traced back up to two database links through selected languages. A
-            single link can already span multiple historical stages. I skipped
-            very large families, near-identical spellings and words contained in
-            each other. The 8,188 candidate pairs were scored for familiarity,
-            spelling difference and short paths. I selected and ordered these
-            130 for surprise and variety, then chose historical waypoints and
-            wrote the explanations. Some families recur. This is an exploratory
-            selection with spot checks, not a scholarly review of each claim.<br /><br />
             Word data adapted from
             <a href="https://en.wiktionary.org/">Wiktionary contributors</a> via
             <a href="https://github.com/droher/etymology-db">etymology-db</a>

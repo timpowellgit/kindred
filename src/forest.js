@@ -19,9 +19,9 @@ function initTree(j, matched) {
   let pair = sample(f);
   if (matched && words.includes(matched) && !pair.includes(matched))
     pair[0] = matched;
-  $("#forest p").textContent = f.story;
+  $("#forest p").textContent = f.pair ? "These words may share a root meaning “" + f.m + "”." : f.story;
   $("#left").innerHTML = $("#right").innerHTML = words
-    .map((w) => "<option>" + w + "</option>")
+    .map((w) => "<option>" + esc(w) + "</option>")
     .join("");
   $("#left").value = pair[0];
   $("#right").value = pair[1];
@@ -32,38 +32,42 @@ $("#nextF").onclick = () => initTree(family + 1);
 $("#choose").onchange = (e) => initTree(+e.target.value);
 $("#shuffleF").onclick = () =>
   initTree(family + 1 + Math.floor(Math.random() * (families.length - 1)));
+function searchable(t) {
+  return clean([t.w, t.m, t.l, ...t.c.map(searchable)].join(" "));
+}
+const terms = families.map(searchable);
 $("#query").oninput = (e) => {
-  let q = clean(e.target.value.trim()),
-    hits = [];
-  if (q)
-    families.forEach((f, k) => {
-      let ws = ends(f),
-        w = ws.find((w) => clean(w).includes(q));
-      if (w || clean(JSON.stringify(f)).includes(q))
-        hits.push([w ? 0 : 1, k, w || ""]);
+  const q = clean(e.target.value.trim());
+  const hits = [];
+  if(q) {
+    families.forEach((f,k)=>{
+      const ws = ends(f);
+      const w = ws.find(w=>clean(w)===q) || ws.find(w=>clean(w).includes(q));
+      if(w || terms[k].includes(q))
+        hits.push([w ? clean(w)===q ? 0 : 1 : 2, '<button data-f="'+k+'" data-w="'+esc(w||"")+'">'+esc(names[k])+' · '+esc(ws.join(", "))+'</button>']);
     });
-  $("#matches").innerHTML =
-    hits
-      .sort((a, b) => a[0] - b[0])
-      .map(
-        ([_, k, w]) =>
-          '<button data-f="' +
-          k +
-          '" data-w="' +
-          w +
-          '">' +
-          esc(names[k]) +
-          " · " +
-          ends(families[k]).join(", ") +
-          "</button>",
-      )
-      .join("") || (q ? "No families found" : "");
+    data.forEach((o,k)=>{
+      const ws = o.words.map(clean);
+      if(ws.some(w=>w.includes(q)) || clean([...o.root,o.gloss,...o.meanings].join(" ")).includes(q))
+        hits.push([ws.includes(q)?0:2, '<button data-p="'+k+'">Pair · '+esc(o.words.join(" & "))+'</button>']);
+    });
+  }
+  $("#matches").innerHTML = hits.sort((a,b)=>a[0]-b[0]).map(h=>h[1]).join("") || (q?"No matching words":"");
 };
-$("#matches").onclick = (e) => {
-  let b = e.target.closest("button");
-  if (b) {
-    if (b.dataset.w) wide = false;
-    initTree(+b.dataset.f, b.dataset.w);
+$("#query").onkeydown = e => {
+  if(e.key==="Enter") $("#matches button")?.click();
+  if(e.key==="Escape") $("#matches").innerHTML="";
+};
+$("#matches").onclick = e => {
+  const b = e.target.closest("button");
+  if(!b) return;
+  if(b.dataset.p!==undefined) {
+    viewTrees(false);
+    $("#find").value="";
+    show(+b.dataset.p,false);
+  } else {
+    wide = !b.dataset.w;
+    initTree(+b.dataset.f,b.dataset.w);
   }
 };
 $("#why").onclick = () => {
@@ -98,27 +102,29 @@ function drawTree() {
     leaves = 0,
     depth = 0;
   $("#forest h1").textContent = wide ? f.w + " · " + f.m : pair.join(" & ");
+  const column = !wide && $("#pan").clientWidth < 500 ? 230 : 290;
   function layout(t, n) {
     let children = t.c
       .filter((c) => wide || ends(c).some((w) => pair.includes(w)))
+      .sort((a,b)=> wide ? 0 : Number(ends(b).includes(pair[0]))-Number(ends(a).includes(pair[0])))
       .map((c) => layout(c, n + 1));
     let x = children.length
       ? (children[0].x + children.at(-1).x) / 2
-      : 145 + 290 * leaves++;
+      : column * (0.5 + leaves++);
     depth = Math.max(depth, n);
     let pt = {
       x,
       n,
       t,
-      gl: wrap(t.m, "italic 19px Georgia", 267),
-      why: notes && t.note ? wrap(t.note, "15px Arial", 258) : [],
+      gl: wrap(t.m, "italic 19px Georgia", column-23),
+      why: notes && t.note ? wrap(t.note, "16px Arial", column-32) : [],
     };
     nodes.push(pt);
     for (let c of children) lines.push([pt, c]);
     return pt;
   }
   layout(f, 0);
-  let W = 290 * leaves,
+  let W = column * leaves,
     H = 30;
   for (let n = 0; n <= depth; n++) {
     let level = nodes.filter((p) => p.n === n);
@@ -171,7 +177,7 @@ function drawTree() {
     measure.font = "bold 28px Georgia";
     let z = Math.min(
       28,
-      Math.floor((28 * 262) / measure.measureText(t.w).width),
+      Math.floor((28 * (column-28)) / measure.measureText(t.w).width),
     );
     svg +=
       '<g transform="translate(' +
@@ -182,7 +188,7 @@ function drawTree() {
     why.forEach(
       (s, k) =>
         (svg +=
-          '<text font-family="Arial,sans-serif" font-size="15" fill="#99411e" y="' +
+          '<text font-family="Arial,sans-serif" font-size="16" fill="#99411e" y="' +
           (-21 - 19 * (why.length - k)) +
           '">' +
           esc(s) +
