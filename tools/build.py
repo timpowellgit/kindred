@@ -53,10 +53,16 @@ js = (
     (ROOT / "src/app.js")
     .read_text()
     .replace("/*FOREST*/", (ROOT / "src/forest.js").read_text())
+    .replace("/*EXPLORE*/", (ROOT / "src/explore.js").read_text())
     .replace("FAMILY_DATA", embed(F))
     .replace("DATASET", embed(pairs))
 )
-html = (ROOT / "src/template.html").read_text().replace("/*APP*/", js)
+html = (
+    (ROOT / "src/template.html")
+    .read_text()
+    .replace("/*APP*/", js)
+    .replace("/*EXPLORE_CSS*/", (ROOT / "src/explore.css").read_text())
+)
 assert F and pairs
 assert len({t["w"] for t in F}) == len(F)
 for t in F:

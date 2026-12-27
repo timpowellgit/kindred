@@ -145,7 +145,8 @@ function list() {
 function show(k, hide = guess) {
   i = (Math.trunc(k) + data.length) % data.length;
   let o = data[i];
-  if (ready && !document.body.classList.contains("view")) updateLink("#pair-" + (i+1), o.words.join(" & "));
+  if (ready && !document.body.classList.contains("view"))
+    updateLink("#pair-" + (i + 1), o.words.join(" & "));
   $("#count").textContent = "Pair " + num(i) + " / " + data.length;
   $("#art").innerHTML = diagram(o);
   $("#story").textContent = o.story;
@@ -212,7 +213,8 @@ $("#save").onclick = () => {
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 };
 document.onkeydown = (e) => {
-  if ($("#change").open) return;
+  if ($("#change").open || document.body.classList.contains("exploring"))
+    return;
   if (["INPUT", "SELECT"].includes(e.target.tagName)) return;
   if (document.body.classList.contains("view")) {
     if (e.key === "ArrowLeft") initTree(family - 1);
@@ -230,7 +232,7 @@ function updateLink(hash, title) {
 const families = FAMILY_DATA;
 /*FOREST*/
 function sample(f) {
-  if(f.pair) return [...f.pair];
+  if (f.pair) return [...f.pair];
   let w = ends(f);
   return (
     {
@@ -307,7 +309,12 @@ function evidence(f, pair) {
     .join("");
 }
 function showReferences(f, pair) {
-  updateLink("#family-" + (family+1) + (wide ? "/all" : "/" + pair.map(encodeURIComponent).join("/")), $("#forest h1").textContent);
+  updateLink(
+    "#family-" +
+      (family + 1) +
+      (wide ? "/all" : "/" + pair.map(encodeURIComponent).join("/")),
+    $("#forest h1").textContent,
+  );
   $("#caution").hidden = !f.pair;
   if (f.pair) return evidence(f, pair);
 
@@ -347,7 +354,11 @@ function viewTrees(on) {
   $("aside").classList.remove("open");
 }
 $("#trees").onclick = () => {
-  if(document.body.classList.contains("view")) {
+  if (document.body.classList.contains("exploring")) {
+    location.hash = "pair-1";
+    return;
+  }
+  if (document.body.classList.contains("view")) {
     viewTrees(false);
     show(i);
   } else {
@@ -355,30 +366,63 @@ $("#trees").onclick = () => {
     initTree(family);
   }
 };
+/*EXPLORE*/
 function openLink() {
-  const [key,a,b] = location.hash.slice(1).split("/");
+  if ($("#change").open) $("#change").close();
+  const page = location.hash.slice(1).split("/")[0];
+  const exploring = ["connect", "word", "shifts", "metaphors", "node"].includes(
+    page,
+  );
+  document.body.classList.toggle("exploring", exploring);
+  document
+    .querySelectorAll("#sections a")
+    .forEach((a) =>
+      a.toggleAttribute(
+        "aria-current",
+        a.dataset.page ===
+          (exploring ? (page === "node" ? "word" : page) : "families") &&
+          !page.startsWith("pair-"),
+      ),
+    );
+  window.scrollTo(0, 0);
+  if (exploring) {
+    viewTrees(true);
+    ready = true;
+    return explore(page);
+  }
+  turn++;
+
+  const [key, a, b] = location.hash.slice(1).split("/");
   const pair = key.match(/^(?:pair-)?(\d+)$/);
   ready = false;
-  show(pair ? Number(pair[1])-1 : i);
+  show(pair ? Number(pair[1]) - 1 : i);
   ready = true;
   viewTrees(!pair);
-  if(pair) return show(i);
+  if (pair) return show(i);
   const n = Number(key.match(/^family-(\d+)$/)?.[1]) - 1;
   wide = a === "all";
   initTree(families[n] ? n : 0);
   const words = ends(families[family]);
-  if(a && b && a!==b && words.map(encodeURIComponent).includes(a) && words.map(encodeURIComponent).includes(b)) {
+  if (
+    a &&
+    b &&
+    a !== b &&
+    words.map(encodeURIComponent).includes(a) &&
+    words.map(encodeURIComponent).includes(b)
+  ) {
     $("#left").value = decodeURIComponent(a);
     $("#right").value = decodeURIComponent(b);
     drawTree();
   }
 }
-window.addEventListener("hashchange",openLink);
+window.addEventListener("hashchange", openLink);
 openLink();
 $("#share").onclick = async () => {
   try {
     await navigator.clipboard.writeText(location.href);
     $("#share").textContent = "Copied!";
-    setTimeout(()=>$("#share").textContent="Copy link",1600);
-  } catch { window.prompt("Copy this link",location.href); }
+    setTimeout(() => ($("#share").textContent = "Copy link"), 1600);
+  } catch {
+    window.prompt("Copy this link", location.href);
+  }
 };

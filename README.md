@@ -11,6 +11,16 @@ Search across 158 trees and 130 pairs. Use **Copy link** to send someone the exa
 
 ![How history and envy connect](docs/history.png)
 
+## Explore the data
+
+- [Connect two words](https://timpowellgit.github.io/kindred/#connect/hotel/hospital) searches two ancestry indexes covering 51,625 distinct English spellings. It also surfaces existing diagrams. The shortest shared route in the dictionary index need not be the complete historical route. The Atlas fallback only compares explicit ancestor records. Homonyms, missing stages and ambiguous compounds can mislead either search. No match leaves the question open.
+- [Word history](https://timpowellgit.github.io/kindred/#word/nice) includes 26,996 English headwords with archaic or obsolete senses and 16,282 cited examples. Senses are grouped by entry, ordered by example year where available. A quotation dates a use, not the birth of a sense. Terms without a known transition are shown separately.
+- [Explore branches](https://timpowellgit.github.io/kindred/#family-1/all) with the + and − controls. Select a form for nearby branches, related words and matching semantic records. A match on spelling and language can include meanings from different origins.
+- [Meaning shifts](https://timpowellgit.github.io/kindred/#shifts/tongue) covers 31,979 records, including coexisting senses and derived words. Filter by language, relationship and review status. A question mark indicates uncertainty and a dash leaves the direction unspecified.
+- [Metaphors](https://timpowellgit.github.io/kindred/#metaphors/light) explores 11,882 English and 2,486 Old English category links. Filters cover period, evidence strength and map. Dates are for the earliest evidence of a category link, not each example.
+
+All searches run in your browser. Data is loaded from the same site on demand. No model, external search service or key is required.
+
 ## Fork and run
 
 Fork the repo and enable GitHub Pages from the main branch’s `/docs` folder. There is one website, with no API keys, accounts or database. For a local preview run `python3 -m http.server 8000 --directory docs` and visit [localhost](http://localhost:8000).
@@ -27,9 +37,28 @@ python tools/test_changes.py
 python tools/test_auto.py
 python -m playwright install chromium
 python tools/test_browser.py
+python tools/test_assets.py
+python tools/test_explore.py
 ```
 
 The browser test covers every family and pair. Use `BROWSER_CHANNEL=chrome` with an installed Chrome. The build uses the checked-in data and works offline after installing dependencies.
+
+### Optional research data refresh
+
+The site needs the whole `docs/` directory, including `assets/`. For a full rebuild run the following from the repository root. Use the same Wiktextract snapshot for both passes. The original dump is about 3 GB and stays in the ignored build directory. The final command uses curl to submit public table searches for all categories, then reads the CSV downloads. No visitor contacts those services during a search.
+
+```sh
+python tools/generate.py
+python tools/discover.py
+python tools/histories.py build/auto/wiktextract.jsonl.gz
+python tools/network.py build/auto/lexicon.jsonl build/atlas.parquet
+python tools/sources.py --download
+python tools/build.py
+python tools/test_assets.py
+python tools/test_explore.py
+```
+
+Inspect the generated data before committing. The integration checks assert counts for the current snapshot. To reuse local CSVs and the dictionary extract, omit `--download`. The cached files in `build/lab/` are `english.csv`, `old-english.csv`, `lexemes.tsv` and `history.json`.
 
 ## Where the trees come from
 
@@ -84,6 +113,10 @@ The score rewards differences in spelling (21%), path depth (19%), familiarity (
 An asterisk marks a reconstruction. Arrows can span multiple stages. Notes highlight selected sound changes, formations and changes in use. The trees have been spot-checked, and individual proposals can be disputed. Corrections with a source and the affected branch are welcome.
 
 ## Data and attribution
+
+- [Wiktionary contributors](https://en.wiktionary.org/) via [Kaikki/Wiktextract](https://kaikki.org/dictionary/rawdata.html), adapted under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The history pass selects archaic and obsolete senses of English words and up to one short historical quotation per sense with a source reference beginning in 1000–1899. Quoted works are credited with their individual examples.
+- Zalizniak A. et al. (2024). [Database of Semantic Shifts](https://datsemshift.ru/). Moscow, Institute of Linguistics, Russian Academy of Sciences. [Lexibank CLDF edition](https://zenodo.org/records/11041625), [source snapshot](https://github.com/lexibank/datsemshift/tree/783be8651466abebeff53b8a7308d807f0e0e9d9). Selected fields from the lexemes table, excluding suspended records. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- University of Glasgow, [Mapping Metaphor with the Historical Thesaurus](https://mappingmetaphor.arts.gla.ac.uk/). English and Old English map table exports, combined and reformatted for search under [CC BY 4.0](https://mappingmetaphor.arts.gla.ac.uk/how-to-use/copyright/).
 
 - [Wiktionary contributors](https://en.wiktionary.org/) via [etymology-db](https://github.com/droher/etymology-db) and [Etymology Atlas](https://huggingface.co/datasets/lukeslp/etymology-atlas) ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)). The data has been filtered, regrouped, annotated and supplemented. Adapted trees, entries and diagrams are shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - [Princeton WordNet 3.0](https://wordnet.princeton.edu/) supplies broad word categories. See the [WordNet license](data/WORDNET-LICENSE.txt). Frequency estimates come from [wordfreq](https://github.com/rspeer/wordfreq).

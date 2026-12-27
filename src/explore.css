@@ -1,0 +1,315 @@
+#sections {
+  display: flex;
+  justify-content: center;
+  gap: clamp(10px, 3vw, 38px);
+  margin: auto;
+  padding: 0 8px;
+  border-bottom: 1px solid #183d3521;
+}
+#sections a {
+  font: 500 15px system-ui;
+  padding: 12px 0;
+  color: inherit;
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+}
+#sections a[aria-current],
+#sections a:hover {
+  border-color: #a44221;
+  color: #954327;
+}
+body.exploring main,
+body.exploring header nav,
+body.exploring #forest,
+body:not(.exploring) #explorer {
+  display: none;
+}
+#pan .inspect {
+  cursor: pointer;
+}
+#pan .inspect:hover text,
+#pan .inspect:focus text {
+  text-decoration: underline;
+  fill: #954327;
+}
+#explorer {
+  max-width: 810px;
+  margin: 0 auto;
+  padding: 20px 18px 64px;
+  overflow-wrap: anywhere;
+}
+#explorer h1 {
+  margin: 8px auto 12px;
+  font-size: clamp(32px, 5vw, 46px);
+  text-align: center;
+}
+#explorer h2 {
+  font: normal 26px Georgia;
+  margin: 0 0 12px;
+}
+#explorer h3 {
+  font: normal 22px Georgia;
+  margin: 8px 0;
+}
+#explorer p {
+  max-width: none;
+  margin: 6px 0 10px;
+  font: 17px/1.45 Georgia;
+}
+#explorer .caption,
+#explorer .status,
+#explorer cite,
+#explorer .about {
+  display: block;
+  font: 14px/1.55 system-ui;
+  color: #506759;
+  margin: 6px auto;
+}
+#explorer .intro {
+  text-align: center;
+  max-width: 610px;
+  margin: 8px auto 16px;
+}
+#labform,
+.filters,
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+#labform {
+  margin: 18px auto 10px;
+  max-width: 680px;
+}
+#labform input,
+#explorer select {
+  border: 1px solid #bac0ae;
+  color: inherit;
+  background: #fffdf7;
+  font: 16px system-ui;
+  padding: 11px 15px;
+  flex: 1 1 30%;
+  width: 0;
+  min-width: 0;
+}
+#labform button,
+#explorer button.primary {
+  background: #173f36;
+  color: white;
+  padding: 12px 20px;
+}
+#explorer select {
+  border-radius: 8px;
+  padding: 9px;
+  max-width: 100%;
+  flex: 1 1 140px;
+}
+#explorer .chips {
+  margin: 10px 0;
+  gap: 7px;
+}
+#explorer .samples {
+  justify-content: center;
+  margin-bottom: 22px;
+}
+.chips a,
+#explorer .pill {
+  font: 14px system-ui;
+  color: #173f36;
+  padding: 6px 11px;
+  border-radius: 20px;
+  border: 1px solid #b7c7b7;
+  text-decoration: none;
+}
+.chips a:hover,
+#explorer .pill:hover {
+  background: #e3eadd;
+}
+#explorer .slab {
+  border-top: 1px solid #bdc6b6;
+  padding: 20px 0;
+}
+#explorer .kicker {
+  font: 600 11px/1.5 system-ui;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  color: #954327;
+}
+#explorer .entry {
+  margin: 10px 0 6px 5px;
+  border-left: 1px solid #9bb8a9;
+  padding: 0 0 16px 22px;
+  position: relative;
+}
+#explorer .entry:before {
+  content: "";
+  width: 9px;
+  height: 9px;
+  background: #a44221;
+  border-radius: 50%;
+  position: absolute;
+  left: -5px;
+  top: 5px;
+}
+#explorer blockquote {
+  margin: 12px 0;
+  padding: 14px 18px;
+  background: #fffaf0;
+  font: italic 18px/1.5 Georgia;
+}
+#explorer cite {
+  font-size: 13px;
+}
+#explorer .fork {
+  text-align: center;
+  margin: 20px auto;
+  background: #fffaf0;
+  border-block: 1px solid #bdc6b6;
+  padding: 15px 5px;
+}
+#explorer .arms {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  position: relative;
+  padding-top: 16px;
+  margin-top: 18px;
+}
+.arms:before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 25%;
+  width: 50%;
+  height: 15px;
+  border: 1px solid #799586;
+  border-bottom: 0;
+}
+.arms:after {
+  content: "";
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  height: 15px;
+  border-left: 1px solid #799586;
+}
+#explorer .step {
+  font-size: 21px;
+  margin: auto;
+  padding: 4px;
+  max-width: 320px;
+}
+#explorer .step em {
+  display: block;
+  font-size: 16px;
+  line-height: 1.3;
+  margin: 5px 0;
+}
+#explorer .step .caption {
+  font-size: 12px;
+}
+#explorer .step + .step:before {
+  content: "↓";
+  color: #799586;
+  display: block;
+}
+#explorer .origin {
+  text-align: center;
+}
+#explorer .count {
+  font: 14px system-ui;
+  color: #506759;
+  margin: 14px 0;
+}
+#explorer .arrow {
+  color: #a44221;
+  padding: 0 6px;
+}
+#explorer footer {
+  border-top: 1px solid #bdc6b6;
+  padding-top: 16px;
+  margin-top: 24px;
+}
+#explorer details {
+  margin: 8px 0;
+  padding: 10px 0;
+}
+#explorer .trail {
+  background: #fffaf0;
+  padding: 16px 20px;
+  border-radius: 8px;
+}
+#explorer summary {
+  font: 16px system-ui;
+}
+@media (max-width: 560px) {
+  #sections {
+    gap: 0;
+    justify-content: space-evenly;
+    padding: 0;
+  }
+  #sections a {
+    font-size: 12px;
+  }
+  #explorer {
+    padding: 12px;
+  }
+  #labform button {
+    padding: 11px 14px;
+  }
+  #labform input {
+    padding: 10px 12px;
+  }
+  #labform input + input {
+    flex-basis: 30%;
+  }
+  #explorer .step {
+    font-size: 18px;
+  }
+}
+#pan .fold {
+  cursor: pointer;
+}
+#pan .fold:hover circle,
+#pan .fold:focus circle {
+  fill: #d6e2d6;
+}
+#cards .slab {
+  text-align: left;
+}
+#cards h3 {
+  line-height: 1.35;
+}
+#cards article > a {
+  font: 14px system-ui;
+}
+#explorer .samplepair {
+  font-size: 22px;
+  padding: 13px;
+  border-top: 1px solid #d9ddcf;
+}
+#explorer .direct {
+  display: block;
+}
+#explorer .direct:before {
+  border: 0;
+  border-left: 1px solid #799586;
+  left: 50%;
+}
+#explorer .direct > div:empty {
+  display: none;
+}
+#explorer .trail article {
+  text-align: left;
+  padding: 10px 0;
+}
+#explorer .trail article h3 {
+  font-size: 18px;
+}
+#explorer .trail article a {
+  max-width: 100%;
+}
+#explorer .trail .trail {
+  padding-inline: 0;
+}

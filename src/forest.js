@@ -1,3 +1,4 @@
+const folded = new Set();
 let family = 0,
   wide = true,
   treeSVG = "",
@@ -10,6 +11,7 @@ $("#choose").innerHTML = names
   .map((n, k) => '<option value="' + k + '">' + esc(n) + "</option>")
   .join("");
 function initTree(j, matched) {
+  folded.clear();
   family = (j + families.length) % families.length;
   let f = families[family],
     words = ends(f);
@@ -19,7 +21,9 @@ function initTree(j, matched) {
   let pair = sample(f);
   if (matched && words.includes(matched) && !pair.includes(matched))
     pair[0] = matched;
-  $("#forest p").textContent = f.pair ? "These words may share a root meaning “" + f.m + "”." : f.story;
+  $("#forest p").textContent = f.pair
+    ? "These words may share a root meaning “" + f.m + "”."
+    : f.story;
   $("#left").innerHTML = $("#right").innerHTML = words
     .map((w) => "<option>" + esc(w) + "</option>")
     .join("");
@@ -39,35 +43,70 @@ const terms = families.map(searchable);
 $("#query").oninput = (e) => {
   const q = clean(e.target.value.trim());
   const hits = [];
-  if(q) {
-    families.forEach((f,k)=>{
+  if (q) {
+    families.forEach((f, k) => {
       const ws = ends(f);
-      const w = ws.find(w=>clean(w)===q) || ws.find(w=>clean(w).includes(q));
-      if(w || terms[k].includes(q))
-        hits.push([w ? clean(w)===q ? 0 : 1 : 2, '<button data-f="'+k+'" data-w="'+esc(w||"")+'">'+esc(names[k])+' · '+esc(ws.join(", "))+'</button>']);
+      const w =
+        ws.find((w) => clean(w) === q) || ws.find((w) => clean(w).includes(q));
+      if (w || terms[k].includes(q))
+        hits.push([
+          w ? (clean(w) === q ? 0 : 1) : 2,
+          '<button data-f="' +
+            k +
+            '" data-w="' +
+            esc(w || "") +
+            '">' +
+            esc(names[k]) +
+            " · " +
+            esc(ws.join(", ")) +
+            "</button>",
+        ]);
     });
-    data.forEach((o,k)=>{
+    data.forEach((o, k) => {
       const ws = o.words.map(clean);
-      if(ws.some(w=>w.includes(q)) || clean([...o.root,o.gloss,...o.meanings].join(" ")).includes(q))
-        hits.push([ws.includes(q)?0:2, '<button data-p="'+k+'">Pair · '+esc(o.words.join(" & "))+'</button>']);
+      if (
+        ws.some((w) => w.includes(q)) ||
+        clean([...o.root, o.gloss, ...o.meanings].join(" ")).includes(q)
+      )
+        hits.push([
+          ws.includes(q) ? 0 : 2,
+          '<button data-p="' +
+            k +
+            '">Pair · ' +
+            esc(o.words.join(" & ")) +
+            "</button>",
+        ]);
     });
   }
-  $("#matches").innerHTML = hits.sort((a,b)=>a[0]-b[0]).map(h=>h[1]).join("") || (q?"No matching words":"");
+  $("#matches").innerHTML =
+    hits
+      .sort((a, b) => a[0] - b[0])
+      .map((h) => h[1])
+      .join("") +
+    (q
+      ? '<button data-more="1">Look up “' +
+        esc(e.target.value.trim()) +
+        "” in Word history →</button>"
+      : "");
 };
-$("#query").onkeydown = e => {
-  if(e.key==="Enter") $("#matches button")?.click();
-  if(e.key==="Escape") $("#matches").innerHTML="";
+$("#query").onkeydown = (e) => {
+  if (e.key === "Enter") $("#matches button")?.click();
+  if (e.key === "Escape") $("#matches").innerHTML = "";
 };
-$("#matches").onclick = e => {
+$("#matches").onclick = (e) => {
   const b = e.target.closest("button");
-  if(!b) return;
-  if(b.dataset.p!==undefined) {
+  if (!b) return;
+  if (b.dataset.more) {
+    location.hash = wordURL("English", $("#query").value.trim());
+    return;
+  }
+  if (b.dataset.p !== undefined) {
     viewTrees(false);
-    $("#find").value="";
-    show(+b.dataset.p,false);
+    $("#find").value = "";
+    show(+b.dataset.p, false);
   } else {
     wide = !b.dataset.w;
-    initTree(+b.dataset.f,b.dataset.w);
+    initTree(+b.dataset.f, b.dataset.w);
   }
 };
 $("#why").onclick = () => {
@@ -104,9 +143,14 @@ function drawTree() {
   $("#forest h1").textContent = wide ? f.w + " · " + f.m : pair.join(" & ");
   const column = !wide && $("#pan").clientWidth < 500 ? 230 : 290;
   function layout(t, n) {
-    let children = t.c
+    let children = (wide && folded.has(t) ? [] : t.c)
       .filter((c) => wide || ends(c).some((w) => pair.includes(w)))
-      .sort((a,b)=> wide ? 0 : Number(ends(b).includes(pair[0]))-Number(ends(a).includes(pair[0])))
+      .sort((a, b) =>
+        wide
+          ? 0
+          : Number(ends(b).includes(pair[0])) -
+            Number(ends(a).includes(pair[0])),
+      )
       .map((c) => layout(c, n + 1));
     let x = children.length
       ? (children[0].x + children.at(-1).x) / 2
@@ -116,8 +160,8 @@ function drawTree() {
       x,
       n,
       t,
-      gl: wrap(t.m, "italic 19px Georgia", column-23),
-      why: notes && t.note ? wrap(t.note, "16px Arial", column-32) : [],
+      gl: wrap(t.m, "italic 19px Georgia", column - 23),
+      why: notes && t.note ? wrap(t.note, "16px Arial", column - 32) : [],
     };
     nodes.push(pt);
     for (let c of children) lines.push([pt, c]);
@@ -177,7 +221,7 @@ function drawTree() {
     measure.font = "bold 28px Georgia";
     let z = Math.min(
       28,
-      Math.floor((28 * (column-28)) / measure.measureText(t.w).width),
+      Math.floor((28 * (column - 28)) / measure.measureText(t.w).width),
     );
     svg +=
       '<g transform="translate(' +
@@ -228,42 +272,115 @@ function drawTree() {
   // Add controls to the live SVG only. A saved diagram stays self-contained.
   let interactive = false;
   const groups = $("#pan").querySelectorAll("g");
-  for (const [parent,child] of lines) {
+  for (const [parent, child] of lines) {
     if (!child.why.length || !child.t.changes?.length) continue;
     interactive = true;
     const g = groups[nodes.indexOf(child)];
-    const button = document.createElementNS("http://www.w3.org/2000/svg","g");
-    button.setAttribute("role","button");
-    button.setAttribute("tabindex","0");
-    button.setAttribute("class","explain");
-    button.setAttribute("aria-label","Sources for " + child.t.w + ". " + child.t.note);
+    const button = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    button.setAttribute("role", "button");
+    button.setAttribute("tabindex", "0");
+    button.setAttribute("class", "explain");
+    button.setAttribute(
+      "aria-label",
+      "Sources for " + child.t.w + ". " + child.t.note,
+    );
     const labels = [...g.children].slice(0, child.why.length);
     g.prepend(button);
     button.append(...labels);
-    const box=button.getBBox();
-    const hit=document.createElementNS(button.namespaceURI,"rect");
-    for (const [k,v] of Object.entries({x:box.x-4,y:box.y-6,width:box.width+8,height:box.height+12,fill:"transparent"})) hit.setAttribute(k,v);
+    const box = button.getBBox();
+    const hit = document.createElementNS(button.namespaceURI, "rect");
+    for (const [k, v] of Object.entries({
+      x: box.x - 4,
+      y: box.y - 6,
+      width: box.width + 8,
+      height: box.height + 12,
+      fill: "transparent",
+    }))
+      hit.setAttribute(k, v);
     button.prepend(hit);
-    button.onclick=()=>showChange(parent.t,child.t);
-    button.onkeydown=e=>{
-      if (e.key==="Enter" || e.key===" ") {
+    button.onclick = () => showChange(parent.t, child.t);
+    button.onkeydown = (e) => {
+      if (e.key === "Enter" || e.key === " ") {
         e.preventDefault();
         button.onclick();
       }
     };
   }
-  $("#tip").hidden = !interactive;
+  nodes.forEach(({ t }, idx) => {
+    const g = groups[idx];
+    const label = document.createElementNS(g.namespaceURI, "g");
+    label.setAttribute("class", "inspect");
+    label.setAttribute("tabindex", "0");
+    label.setAttribute("role", "link");
+    label.setAttribute("aria-label", "Explore " + t.w + " in " + t.l);
+    label.append(...[...g.children].filter((el) => el.tagName === "text"));
+    g.append(label);
+    if (wide && t.c.length) {
+      const toggle = document.createElementNS(g.namespaceURI, "g");
+      toggle.setAttribute(
+        "transform",
+        "translate(0," + (73 + nodes[idx].gl.length * 22) + ")",
+      );
+      toggle.setAttribute("class", "fold");
+      toggle.setAttribute("role", "button");
+      toggle.setAttribute("tabindex", "0");
+      toggle.setAttribute("aria-expanded", String(!folded.has(t)));
+      toggle.setAttribute(
+        "aria-label",
+        (folded.has(t) ? "Expand " : "Collapse ") + t.w,
+      );
+      toggle.innerHTML =
+        '<circle r="15" fill="#f8f5eb" stroke="#799586"/><text y="7" font-family="Arial" font-size="22">' +
+        (folded.has(t) ? "+" : "−") +
+        "</text>";
+      g.append(toggle);
+      toggle.onclick = () => {
+        const x = toggle.getBoundingClientRect().x;
+        if (folded.has(t)) folded.delete(t);
+        else folded.add(t);
+        drawTree();
+        const next = [...$("#pan").querySelectorAll(".fold")].find(
+          (z) => z.ref === t,
+        );
+        if (next) {
+          $("#pan").scrollLeft += next.getBoundingClientRect().x - x;
+          next.focus({ preventScroll: true });
+        }
+      };
+      toggle.ref = t;
+      toggle.onkeydown = (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          toggle.onclick();
+        }
+      };
+    }
+    label.onclick = () => {
+      location.hash = wordURL(t.l, t.w);
+    };
+    label.onkeydown = (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        label.onclick();
+      }
+    };
+  });
+  $("#tip").hidden = false;
+  $("#tip").textContent =
+    "Tap any word to explore its branches." +
+    (interactive ? " Underlined notes open sources." : "");
   $("#pan svg").style.width = wide ? W + "px" : "min(100%, 690px)";
   $("#pan").scrollLeft = wide
     ? Math.max(0, nodes.at(-1).x - $("#pan").clientWidth / 2)
     : 0;
   $("#hint").textContent = wide
-    ? leaves + " words · Scroll sideways to follow each branch"
+    ? ends(f).length + " words · Use + and − to expand or fold branches"
     : "Two paths · " + ends(f).length + " words in the full tree";
   $("#all").textContent = wide ? "Compare two" : "Full tree";
   showReferences(f, pair);
 }
 $("#all").onclick = () => {
+  folded.clear();
   wide = !wide;
   drawTree();
 };
@@ -284,28 +401,31 @@ $("#download").onclick = () => {
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 };
 
-function showChange(parent,child) {
-  $("#change-title").textContent=parent.w+" → "+child.w;
-  const body=$("#change-body");
+function showChange(parent, child) {
+  $("#change-title").textContent = parent.w + " → " + child.w;
+  const body = $("#change-body");
   body.replaceChildren();
-  for(const item of child.changes) {
-    const panel=document.createElement("section");
+  for (const item of child.changes) {
+    const panel = document.createElement("section");
     body.append(panel);
-    function add(tag,text) {
-      const el=document.createElement(tag);
-      el.textContent=text;
+    function add(tag, text) {
+      const el = document.createElement(tag);
+      el.textContent = text;
       panel.append(el);
       return el;
     }
-    const entry=item.url.startsWith("https://en.wiktionary.org/wiki/");
-    add("small",item.kind);
-    add("p",item.text);
-    if(item.evidence && item.evidence!==item.text)
-      add(entry?"blockquote":"p",item.evidence).className="basis";
-    const link=add("a",entry?"Read the dictionary entry ↗":"Read the rule ↗");
-    link.href=item.url;
-    link.target="_blank";
-    link.rel="noopener noreferrer";
+    const entry = item.url.startsWith("https://en.wiktionary.org/wiki/");
+    add("small", item.kind);
+    add("p", item.text);
+    if (item.evidence && item.evidence !== item.text)
+      add(entry ? "blockquote" : "p", item.evidence).className = "basis";
+    const link = add(
+      "a",
+      entry ? "Read the dictionary entry ↗" : "Read the rule ↗",
+    );
+    link.href = item.url;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
   }
   $("#change").showModal();
 }
