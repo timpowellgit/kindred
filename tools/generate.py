@@ -9,6 +9,7 @@ import urllib.request
 from pathlib import Path
 
 from automatic import ROOT, generate
+from changes import apply, extract_changes
 from extract import extract
 from isal import igzip
 
@@ -58,6 +59,7 @@ def main():
         with igzip.open(raw, "rb") as f:
             extract(f, index)
     trees, report = generate(index, a.minimum, a.count)
+    apply(trees, extract_changes(trees, index))
     nodes = [n for t in trees for n in walk(t)]
     report.update(
         minimum=a.minimum,

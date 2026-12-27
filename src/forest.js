@@ -225,6 +225,34 @@ function drawTree() {
     num(family) +
     " · Wiktionary contributors · CC BY-SA 4.0</text></svg>";
   $("#pan").innerHTML = treeSVG;
+  // Add controls to the live SVG only. A saved diagram stays self-contained.
+  let interactive = false;
+  const groups = $("#pan").querySelectorAll("g");
+  for (const [parent,child] of lines) {
+    if (!child.why.length || !child.t.changes?.length) continue;
+    interactive = true;
+    const g = groups[nodes.indexOf(child)];
+    const button = document.createElementNS("http://www.w3.org/2000/svg","g");
+    button.setAttribute("role","button");
+    button.setAttribute("tabindex","0");
+    button.setAttribute("class","explain");
+    button.setAttribute("aria-label","Sources for " + child.t.w + ". " + child.t.note);
+    const labels = [...g.children].slice(0, child.why.length);
+    g.prepend(button);
+    button.append(...labels);
+    const box=button.getBBox();
+    const hit=document.createElementNS(button.namespaceURI,"rect");
+    for (const [k,v] of Object.entries({x:box.x-4,y:box.y-6,width:box.width+8,height:box.height+12,fill:"transparent"})) hit.setAttribute(k,v);
+    button.prepend(hit);
+    button.onclick=()=>showChange(parent.t,child.t);
+    button.onkeydown=e=>{
+      if (e.key==="Enter" || e.key===" ") {
+        e.preventDefault();
+        button.onclick();
+      }
+    };
+  }
+  $("#tip").hidden = !interactive;
   $("#pan svg").style.width = wide ? W + "px" : "min(100%, 690px)";
   $("#pan").scrollLeft = wide
     ? Math.max(0, nodes.at(-1).x - $("#pan").clientWidth / 2)
@@ -255,3 +283,29 @@ $("#download").onclick = () => {
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 };
+
+function showChange(parent,child) {
+  $("#change-title").textContent=parent.w+" → "+child.w;
+  const body=$("#change-body");
+  body.replaceChildren();
+  for(const item of child.changes) {
+    const panel=document.createElement("section");
+    body.append(panel);
+    function add(tag,text) {
+      const el=document.createElement(tag);
+      el.textContent=text;
+      panel.append(el);
+      return el;
+    }
+    const entry=item.url.startsWith("https://en.wiktionary.org/wiki/");
+    add("small",item.kind);
+    add("p",item.text);
+    if(item.evidence && item.evidence!==item.text)
+      add(entry?"blockquote":"p",item.evidence).className="basis";
+    const link=add("a",entry?"Read the dictionary entry ↗":"Read the rule ↗");
+    link.href=item.url;
+    link.target="_blank";
+    link.rel="noopener noreferrer";
+  }
+  $("#change").showModal();
+}

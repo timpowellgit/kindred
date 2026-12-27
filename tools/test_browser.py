@@ -32,20 +32,34 @@ with sync_playwright() as q:
             assert p.evaluate(
                 "()=>{wide=false;drawTree();return document.documentElement.scrollWidth<=375&&document.querySelectorAll('#pan g').length>3}"
             )
-    p.fill("#query","weird")
-    p.press("#query","Enter")
+    p.fill("#query", "weird")
+    p.press("#query", "Enter")
     assert "weird" in p.inner_text("#forest h1")
     assert p.is_visible("#caution")
-    assert p.locator("#refs details").count()==2
-    p.select_option("#right","version")
+    assert p.locator("#refs details").count() == 2
+    p.locator('.explain[aria-label*="weird"]').click()
+    assert "uncanny" in p.inner_text("#change")
+    assert (
+        p.locator("#change a")
+        .first.get_attribute("href")
+        .startswith("https://en.wiktionary.org/wiki/weird")
+    )
+    p.keyboard.press("Escape")
+    p.click("#why")
+    assert p.locator(".explain").count() == 0
+    p.click("#why")
+    p.select_option("#right", "version")
     p.reload()
-    assert p.input_value("#right")=="version"
-    p.fill("#query","camera")
+    assert p.input_value("#right") == "version"
+    p.fill("#query", "camera")
     p.locator("#matches button[data-p]").first.click()
     assert p.is_visible("#art")
     p.click("#trees")
     p.fill("#query", "history")
     p.locator("#matches button").first.click()
+    p.locator('.explain[aria-label*="wístōr"]').press("Enter")
+    assert "dental" in p.inner_text("#change")
+    p.click("#change button")
     print(p.inner_text("#forest h1"))
     p.locator("#pan svg").screenshot(path=str(out / "history.png"))
     p.click("#why")

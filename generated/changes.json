@@ -1,0 +1,3986 @@
+[
+  [
+    [
+      [
+        "Old French",
+        "envie",
+        "envy, desire",
+        null,
+        null
+      ],
+      [
+        "English",
+        "envy",
+        "want what another has",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle English envie.",
+      "url": "https://en.wiktionary.org/wiki/envy#English",
+      "evidence": "From Middle English envie, from Old French envie, from Latin invidia (“envy”), from invidere (“to look at with malice”), from in- (“on, upon”) + videre (“to look, see”)."
+    }
+  ],
+  [
+    [
+      [
+        "Latin",
+        "videō",
+        "I see",
+        null,
+        null
+      ],
+      [
+        "English",
+        "video",
+        "moving images",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Borrowing",
+      "text": "English borrowed the word from Latin.",
+      "url": "https://en.wiktionary.org/wiki/video#English",
+      "evidence": "From the root vide of Latin videō (“to see”) + -o, formed in analogy to audio."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*weyd-",
+        "see, know",
+        null,
+        null
+      ],
+      [
+        "Proto-Indo-European",
+        "*wéydtōr",
+        "knower",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Word formation",
+      "text": "*weyd- “to see” + *-tōr “agentive nominal suffix”",
+      "url": "https://en.wiktionary.org/wiki/Reconstruction%3AProto-Indo-European/w%C3%A9ydt%C5%8Dr#Proto-Indo-European",
+      "evidence": "From *weyd- (“to see”) + *-tōr (agentive nominal suffix)."
+    }
+  ],
+  [
+    [
+      [
+        "Ancient Greek",
+        "ἱστορία",
+        "knowledge by inquiry",
+        null,
+        null
+      ],
+      [
+        "Latin",
+        "historia",
+        "account of events",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Borrowing",
+      "text": "Latin borrowed the word from Ancient Greek.",
+      "url": "https://en.wiktionary.org/wiki/historia#Latin",
+      "evidence": "Borrowed from Ancient Greek ἱστορία (historía, “learning through research, narration of what is learned”), from ἱστορέω (historéō, “to learn through research, to inquire”), from ἵστωρ (hístōr, “the one who knows, the expert, the judge”)."
+    }
+  ],
+  [
+    [
+      [
+        "Old French",
+        "estoire",
+        "chronicle, tale",
+        null,
+        null
+      ],
+      [
+        "English",
+        "history",
+        "study of the past",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle English historie.",
+      "url": "https://en.wiktionary.org/wiki/history#English",
+      "evidence": "From Middle English historie, from Old French estoire, estorie (“chronicle, history, story”) (French histoire), from Latin historia, from Ancient Greek ἱστορίᾱ (historíā, “learning through research”), from ἱστορέω (historéō, “to research, i"
+    }
+  ],
+  [
+    [
+      [
+        "Latin",
+        "idea",
+        "archetype",
+        null,
+        null
+      ],
+      [
+        "English",
+        "idea",
+        "thought or concept",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Borrowing",
+      "text": "English borrowed the word from Latin.",
+      "url": "https://en.wiktionary.org/wiki/idea#English",
+      "evidence": "Borrowed from Latin idea (“a (Platonic) idea; archetype”), from Ancient Greek ἰδέα (idéa, “notion, pattern”), from εἴδω (eídō, “to see”), ultimately from Proto-Indo-European *weyd- (“to know; see”)."
+    }
+  ],
+  [
+    [
+      [
+        "Latin",
+        "sufferre",
+        "bear up, endure",
+        null,
+        null
+      ],
+      [
+        "Old French",
+        "sofrir",
+        "put up with",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Vulgar Latin *sufferīre.",
+      "url": "https://en.wiktionary.org/wiki/sofrir#Old_French",
+      "evidence": "From Vulgar Latin *sufferīre, from Latin sufferre."
+    }
+  ],
+  [
+    [
+      [
+        "Latin",
+        "metaphora",
+        "a figurative transfer",
+        null,
+        null
+      ],
+      [
+        "English",
+        "metaphor",
+        "figure of speech",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle French métaphore.",
+      "url": "https://en.wiktionary.org/wiki/metaphor#English",
+      "evidence": "From Middle French métaphore, from Latin metaphora, from Ancient Greek μεταφορά (metaphorá), from μεταφέρω (metaphérō, “to transfer, apply”), from μετά (metá, “with, across, after”) + φέρω (phérō, “to bear, carry”)."
+    }
+  ],
+  [
+    [
+      [
+        "Ancient Greek",
+        "εὔφορος",
+        "easy to bear",
+        null,
+        null
+      ],
+      [
+        "Ancient Greek",
+        "εὐφορία",
+        "ease of bearing",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Word formation",
+      "text": "εὔφορος “bearing well” + -ῐ́ᾱ",
+      "url": "https://en.wiktionary.org/wiki/%CE%B5%E1%BD%90%CF%86%CE%BF%CF%81%CE%AF%CE%B1#Ancient_Greek",
+      "evidence": "From εὔφορος (eúphoros, “bearing well”) + -ῐ́ᾱ (-ĭ́ā), from εὖ (eû, “well”) + φέρω (phérō, “to bear”)."
+    }
+  ],
+  [
+    [
+      [
+        "Latin",
+        "phosphorus",
+        "morning star",
+        null,
+        null
+      ],
+      [
+        "English",
+        "phosphorus",
+        "a chemical element",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Borrowing",
+      "text": "English borrowed the word from Latin.",
+      "url": "https://en.wiktionary.org/wiki/phosphorus#English",
+      "evidence": "Borrowed from Latin phōsphorus, from Ancient Greek φωσφόρος (phōsphóros, “the bearer of light”), from φῶς (phôs, “light”) + φέρω (phérō, “to bear, carry”)."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Germanic",
+        "*beraną",
+        "carry, give birth",
+        null,
+        null
+      ],
+      [
+        "Old English",
+        "beran",
+        "carry, endure",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-West Germanic *beran.",
+      "url": "https://en.wiktionary.org/wiki/beran#Old_English",
+      "evidence": "From Proto-West Germanic *beran, from Proto-Germanic *beraną, from Proto-Indo-European *bʰéreti."
+    }
+  ],
+  [
+    [
+      [
+        "Old Norse",
+        "vindauga",
+        "wind eye",
+        null,
+        null
+      ],
+      [
+        "English",
+        "window",
+        "glazed opening",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle English wyndowe.",
+      "url": "https://en.wiktionary.org/wiki/window#English",
+      "evidence": "From Middle English wyndowe, wyndown, from Old Norse vindauga (“window”, literally “wind-eye; wind-hole”), equivalent to wind + eye."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Germanic",
+        "*augô",
+        "eye",
+        null,
+        null
+      ],
+      [
+        "Old English",
+        "ēage",
+        "eye",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-West Germanic *augā.",
+      "url": "https://en.wiktionary.org/wiki/eage#Old_English",
+      "evidence": "From Proto-West Germanic *augā, from Proto-Germanic *augô."
+    }
+  ],
+  [
+    [
+      [
+        "Latin",
+        "rēgula",
+        "straight stick",
+        null,
+        null
+      ],
+      [
+        "Old French",
+        "reule",
+        "standard",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Borrowing",
+      "text": "Old French borrowed the word from Latin.",
+      "url": "https://en.wiktionary.org/wiki/reule#Old_French",
+      "evidence": "Semi-learned term borrowed from Latin regula."
+    }
+  ],
+  [
+    [
+      [
+        "Ancient Greek",
+        "ἕδρα",
+        "seat",
+        null,
+        null
+      ],
+      [
+        "Ancient Greek",
+        "καθέδρα",
+        "chair",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Word formation",
+      "text": "κατά “down” + ἕδρα “seat”",
+      "url": "https://en.wiktionary.org/wiki/%CE%BA%CE%B1%CE%B8%CE%AD%CE%B4%CF%81%CE%B1#Ancient_Greek",
+      "evidence": "From κατά (katá, “down”) + ἕδρα (hédra, “seat”)."
+    }
+  ],
+  [
+    [
+      [
+        "Ancient Greek",
+        "καθέδρα",
+        "chair",
+        null,
+        null
+      ],
+      [
+        "Latin",
+        "cathedra",
+        "bishop’s seat",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Borrowing",
+      "text": "Latin borrowed the word from Ancient Greek.",
+      "url": "https://en.wiktionary.org/wiki/cathedra#Latin",
+      "evidence": "From Ancient Greek καθέδρα (kathédra), from κατά (katá, “down”) + ἕδρα (hédra, “seat”)."
+    }
+  ],
+  [
+    [
+      [
+        "Latin",
+        "cathedra",
+        "bishop’s seat",
+        null,
+        null
+      ],
+      [
+        "English",
+        "chair",
+        "seat",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle English chayere.",
+      "url": "https://en.wiktionary.org/wiki/chair#English",
+      "evidence": "From Middle English chayere, chayer, chayre, from Old French chaiere, chaere, from Latin cathedra (“seat”), from Ancient Greek καθέδρα (kathédra), from κατά (katá, “down”) + ἕδρα (hédra, “seat”). Partially displaced native stool and settle,"
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Germanic",
+        "*sitjaną",
+        "sit",
+        null,
+        null
+      ],
+      [
+        "Old English",
+        "sittan",
+        "sit",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-West Germanic *sittjan.",
+      "url": "https://en.wiktionary.org/wiki/sittan#Old_English",
+      "evidence": "From Proto-West Germanic *sittjan, from Proto-Germanic *sitjaną, from Proto-Indo-European *sédyeti."
+    }
+  ],
+  [
+    [
+      [
+        "Old English",
+        "sittan",
+        "sit",
+        null,
+        null
+      ],
+      [
+        "English",
+        "sit",
+        "rest on a seat",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle English sitten.",
+      "url": "https://en.wiktionary.org/wiki/sit#Etymology_1",
+      "evidence": "From Middle English sitten, from Old English sittan, from Proto-West Germanic *sittjan, from Proto-Germanic *sitjaną, from Proto-Indo-European *sed- (“sit”)."
+    }
+  ],
+  [
+    [
+      [
+        "Latin",
+        "genius",
+        "guardian spirit at birth",
+        null,
+        null
+      ],
+      [
+        "English",
+        "genius",
+        "exceptional talent",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Borrowing",
+      "text": "English borrowed the word from Latin.",
+      "url": "https://en.wiktionary.org/wiki/genius#English",
+      "evidence": "From Latin genius (“inborn nature; a tutelary deity of a person or place; wit, brilliance”), from gignō (“to beget, produce”), Old Latin genō, from the Proto-Indo-European root *ǵenh₁-."
+    }
+  ],
+  [
+    [
+      [
+        "French",
+        "genre",
+        "kind, style",
+        null,
+        null
+      ],
+      [
+        "English",
+        "genre",
+        "category of art",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Borrowing",
+      "text": "English borrowed the word from French.",
+      "url": "https://en.wiktionary.org/wiki/genre#English",
+      "evidence": "Unadapted borrowing from French genre, from Old French gen(d)re, borrowed from Latin genere."
+    }
+  ],
+  [
+    [
+      [
+        "Latin",
+        "genus",
+        "birth, kind, family",
+        null,
+        null
+      ],
+      [
+        "English",
+        "genus",
+        "group of related species",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Borrowing",
+      "text": "English borrowed the word from Latin.",
+      "url": "https://en.wiktionary.org/wiki/genus#English",
+      "evidence": "Borrowed from Latin genus (“birth, origin, a race, sort, kind”) from the root gen- in Latin gignō (“to beget, produce”)."
+    }
+  ],
+  [
+    [
+      [
+        "French",
+        "-gène",
+        "producing",
+        null,
+        null
+      ],
+      [
+        "French",
+        "hydrogène",
+        "water former",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Word formation",
+      "text": "hydro- + -gène",
+      "url": "https://en.wiktionary.org/wiki/hydrog%C3%A8ne#Etymology_1",
+      "evidence": "From hydro- + -gène. Coined by French nobleman and chemist Antoine Lavoisier in 1783."
+    }
+  ],
+  [
+    [
+      [
+        "French",
+        "hydrogène",
+        "water former",
+        null,
+        null
+      ],
+      [
+        "English",
+        "hydrogen",
+        "lightest element",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Borrowing",
+      "text": "English borrowed the word from French.",
+      "url": "https://en.wiktionary.org/wiki/hydrogen#English",
+      "evidence": "Borrowed from French hydrogène (“hydrogen”), coined by the French chemists Louis-Bernard Guyton de Morveau (1737–1816) and Antoine Lavoisier (1743–1794) from hydro- (prefix meaning ‘water’) + -gène (suffix denoting a producer of something),"
+    }
+  ],
+  [
+    [
+      [
+        "Ancient Greek",
+        "πούς",
+        "foot",
+        null,
+        null
+      ],
+      [
+        "Ancient Greek",
+        "πόδιον",
+        "little foot",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Word formation",
+      "text": "πούς “foot” + -ιον “diminutive suffix”",
+      "url": "https://en.wiktionary.org/wiki/%CF%80%CF%8C%CE%B4%CE%B9%CE%BF%CE%BD#Ancient_Greek",
+      "evidence": "From πούς (poús, “foot”) + -ιον (-ion, diminutive suffix)."
+    }
+  ],
+  [
+    [
+      [
+        "Ancient Greek",
+        "πόδιον",
+        "little foot",
+        null,
+        null
+      ],
+      [
+        "Latin",
+        "podium",
+        "base",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Borrowing",
+      "text": "Latin borrowed the word from Ancient Greek.",
+      "url": "https://en.wiktionary.org/wiki/podium#Latin",
+      "evidence": "Borrowed from Ancient Greek πόδιον (pódion, “base”), from diminutive of πούς (poús, “foot”)."
+    }
+  ],
+  [
+    [
+      [
+        "Latin",
+        "podium",
+        "base",
+        null,
+        null
+      ],
+      [
+        "English",
+        "podium",
+        "raised platform",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Borrowing",
+      "text": "English borrowed the word from Latin.",
+      "url": "https://en.wiktionary.org/wiki/podium#English",
+      "evidence": "Borrowed from Latin podium, from Ancient Greek πόδιον (pódion, “base”), a diminutive of πούς (poús, “foot”)."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*pṓds",
+        "foot",
+        null,
+        null
+      ],
+      [
+        "Latin",
+        "pēs",
+        "foot",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-Italic *pets.",
+      "url": "https://en.wiktionary.org/wiki/pes#Latin",
+      "evidence": "From Proto-Italic *pets, from Proto-Indo-European *pṓds (compare Sanskrit पद् (pád), Ancient Greek πούς (poús) and Old English fōt, whence English foot)."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Germanic",
+        "*fōts",
+        "foot",
+        null,
+        null
+      ],
+      [
+        "Old English",
+        "fōt",
+        "foot",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-West Germanic *fōt.",
+      "url": "https://en.wiktionary.org/wiki/fot#Old_English",
+      "evidence": "From Proto-West Germanic *fōt, from Proto-Germanic *fōts, from Proto-Indo-European *pṓds.\nThe nominative and accusative plural fēt is the result of an umlaut: the first vowel in Proto-West Germanic plural *fōti shifted into a close-mid fron"
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*wenh₁-",
+        "desire",
+        null,
+        null
+      ],
+      [
+        "Latin",
+        "venēnum",
+        "potion or poison",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-Italic *weneznom.",
+      "url": "https://en.wiktionary.org/wiki/venenum#Latin",
+      "evidence": "From Proto-Italic *weneznom (“lust, desire”), from Proto-Indo-European *wenh₁- (“to strive, wish, love”). See also Sanskrit वनति (vanati, “gain, wish, erotic lust”), Latin Venus, veneror, venia, vēnor and English wish."
+    }
+  ],
+  [
+    [
+      [
+        "Old French",
+        "venim",
+        "poison",
+        null,
+        null
+      ],
+      [
+        "English",
+        "venom",
+        "animal toxin",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle English venym.",
+      "url": "https://en.wiktionary.org/wiki/venom#English",
+      "evidence": "From Middle English venym, from Old French venim, from Vulgar Latin *venīmen, from Early Medieval Latin venīnum, from Classical Latin venēnum (“drug; poison; a charm”), ultimately derived from Proto-Indo-European *wenh₁- (“to love”)."
+    }
+  ],
+  [
+    [
+      [
+        "Old English",
+        "wȳsċan",
+        "desire",
+        null,
+        null
+      ],
+      [
+        "English",
+        "wish",
+        "desire",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle English wisshen.",
+      "url": "https://en.wiktionary.org/wiki/wish#English",
+      "evidence": "From Middle English wisshen, wischen, wüschen, from Old English wȳsċan (“to wish”), from Proto-West Germanic *wunskijan, from Proto-Germanic *wunskijaną (“to wish”), from Proto-Indo-European *wenh₁- (“to wish, love”)."
+    }
+  ],
+  [
+    [
+      [
+        "Latin",
+        "sēmen",
+        "seed",
+        null,
+        null
+      ],
+      [
+        "Latin",
+        "sēminārium",
+        "seed plot",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Word formation",
+      "text": "sēmen “seed” + -ārium “place for”",
+      "url": "https://en.wiktionary.org/wiki/seminarium#Latin",
+      "evidence": "From sēmen (“seed”) + -ārium (“place for”), that is, a place for sowing the seeds of knowledge. Root cognate with Czech semeniště."
+    }
+  ],
+  [
+    [
+      [
+        "Latin",
+        "sēminārium",
+        "seed plot",
+        null,
+        null
+      ],
+      [
+        "English",
+        "seminary",
+        "training college",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Borrowing",
+      "text": "English borrowed the word from Latin.",
+      "url": "https://en.wiktionary.org/wiki/seminary#English",
+      "evidence": "From Latin sēminārium, from sēmen (“seed”)."
+    }
+  ],
+  [
+    [
+      [
+        "Latin",
+        "pāstor",
+        "shepherd",
+        null,
+        null
+      ],
+      [
+        "English",
+        "pastor",
+        "religious leader",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle English pastour.",
+      "url": "https://en.wiktionary.org/wiki/pastor#English",
+      "evidence": "From Middle English pastour, from Old French pastor (Modern French pasteur), from Latin pāstor."
+    }
+  ],
+  [
+    [
+      [
+        "Old English",
+        "fōda",
+        "nourishment",
+        null,
+        null
+      ],
+      [
+        "English",
+        "food",
+        "nourishment",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle English fode.",
+      "url": "https://en.wiktionary.org/wiki/food#English",
+      "evidence": "From Middle English fode, foode, from Old English fōda (“food”), from Proto-West Germanic *fōdō, from Proto-Germanic *fōdô (“food”), from Proto-Indo-European *peh₂- (“to guard, graze, feed”)."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*peh₂-",
+        "protect or feed",
+        null,
+        null
+      ],
+      [
+        "Old English",
+        "fēdan",
+        "nourish",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-West Germanic *fōdijan.",
+      "url": "https://en.wiktionary.org/wiki/fedan#Old_English",
+      "evidence": "From Proto-West Germanic *fōdijan, from Proto-Germanic *fōdijaną, from Proto-Indo-European *peh₂-."
+    }
+  ],
+  [
+    [
+      [
+        "Old French",
+        "corage",
+        "heart or spirit",
+        null,
+        null
+      ],
+      [
+        "English",
+        "courage",
+        "bravery",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle English corage.",
+      "url": "https://en.wiktionary.org/wiki/courage#English",
+      "evidence": "From Middle English corage, from Old French corage (French courage), from Vulgar Latin *corāticum, from Latin cor (“heart”). Distantly related to cardiac (“of the heart”), which is from Greek, but from the same Proto-Indo-European root. Dis"
+    }
+  ],
+  [
+    [
+      [
+        "Old English",
+        "heorte",
+        "heart",
+        null,
+        null
+      ],
+      [
+        "English",
+        "heart",
+        "organ pumping blood",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle English harte.",
+      "url": "https://en.wiktionary.org/wiki/heart#English",
+      "evidence": "PIE word\n *ḱḗr\nEtymology tree\nProto-Indo-European *ḱerd-\nProto-Indo-European *ḱérd\nProto-Germanic *hertô\nProto-West Germanic *hertā\nOld English heorte\nMiddle English herte\nEnglish heart\nFrom Middle English harte, heorrte, hert, herte, hiert"
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Germanic",
+        "*tehun",
+        "ten",
+        null,
+        null
+      ],
+      [
+        "Old English",
+        "tīen",
+        "ten",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-West Germanic *tehun.",
+      "url": "https://en.wiktionary.org/wiki/tien#Old_English",
+      "evidence": "Inherited from Proto-West Germanic *tehun, from Proto-Germanic *tehun, from Proto-Indo-European *déḱm̥.\nThe vocalism (for expected *tēon, as in tēoþa) has presumably been levelled in from inflected forms that were subject to i-umlaut."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*déḱm̥",
+        "ten",
+        null,
+        null
+      ],
+      [
+        "Latin",
+        "decem",
+        "ten",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-Italic *dekem.",
+      "url": "https://en.wiktionary.org/wiki/decem#Latin",
+      "evidence": "From Proto-Italic *dekem, from Proto-Indo-European *déḱm̥."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*déḱm̥",
+        "ten",
+        null,
+        null
+      ],
+      [
+        "Ancient Greek",
+        "δέκα",
+        "ten",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-Hellenic *dékə.",
+      "url": "https://en.wiktionary.org/wiki/%CE%B4%CE%AD%CE%BA%CE%B1#Ancient_Greek",
+      "evidence": "From Proto-Hellenic *dékə, from Proto-Indo-European *déḱm̥."
+    }
+  ],
+  [
+    [
+      [
+        "Ancient Greek",
+        "δέκα",
+        "ten",
+        null,
+        null
+      ],
+      [
+        "Ancient Greek",
+        "δεκάς",
+        "group of ten",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Word formation",
+      "text": "δέκᾰ + -ᾰ́ς",
+      "url": "https://en.wiktionary.org/wiki/%CE%B4%CE%B5%CE%BA%CE%AC%CF%82#Ancient_Greek",
+      "evidence": "Derived from δέκᾰ (dékă) + -ᾰ́ς (-ắs); compare δυάς (duás), τριάς (triás), τετράς (tetrás), χιλιάς (khiliás), μυριάς (muriás). Formal similarities with Proto-Slavic *desętь, Lithuanian dešimt, Latvian desmit (dental suff"
+    }
+  ],
+  [
+    [
+      [
+        "Old English",
+        "wæġn",
+        "cart",
+        null,
+        null
+      ],
+      [
+        "English",
+        "wain",
+        "wagon",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle English wayn.",
+      "url": "https://en.wiktionary.org/wiki/wain#Etymology_1",
+      "evidence": "From Middle English wayn, from Old English wæġn, from Proto-West Germanic *wagn, from Proto-Germanic *wagnaz, from Proto-Indo-European *woǵʰnos, from *weǵʰ- (“to bring, transport”)."
+    }
+  ],
+  [
+    [
+      [
+        "Latin",
+        "viāticum",
+        "travel provisions",
+        null,
+        null
+      ],
+      [
+        "English",
+        "voyage",
+        "long journey",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Spelling",
+      "text": "The modern spelling is under the influence of Modern French voyage.",
+      "url": "https://en.wiktionary.org/wiki/voyage#English",
+      "evidence": "The modern spelling is under the influence of Modern French voyage."
+    }
+  ],
+  [
+    [
+      [
+        "Ancient Greek",
+        "τέκτων",
+        "builder",
+        null,
+        null
+      ],
+      [
+        "Ancient Greek",
+        "ἀρχιτέκτων",
+        "chief builder",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Word formation",
+      "text": "ἀρχι- “chief” + τέκτων “builder”",
+      "url": "https://en.wiktionary.org/wiki/%E1%BC%80%CF%81%CF%87%CE%B9%CF%84%CE%AD%CE%BA%CF%84%CF%89%CE%BD#Ancient_Greek",
+      "evidence": "From ἀρχι- (arkhi-, “chief”) + τέκτων (téktōn, “builder”)."
+    }
+  ],
+  [
+    [
+      [
+        "Ancient Greek",
+        "ἀρχιτέκτων",
+        "chief builder",
+        null,
+        null
+      ],
+      [
+        "English",
+        "architect",
+        "designer of buildings",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle French architecte.",
+      "url": "https://en.wiktionary.org/wiki/architect#English",
+      "evidence": "From Middle French architecte, from Latin architectus, from Ancient Greek ἀρχιτέκτων (arkhitéktōn, “master builder”), from ἀρχι- (arkhi-, “chief”) + τέκτων (téktōn, “builder”). By surface analysis, archi- + -tect."
+    }
+  ],
+  [
+    [
+      [
+        "Ancient Greek",
+        "θέμα",
+        "thing set down",
+        null,
+        null
+      ],
+      [
+        "English",
+        "theme",
+        "subject",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle English teme.",
+      "url": "https://en.wiktionary.org/wiki/theme#English",
+      "evidence": "From Middle English teme, from Old French teme, tesme (French thème), from Latin thema, from Ancient Greek θέμα (théma), from τίθημι (títhēmi, “to put, place”), reduplicative from Proto-Indo-European *dʰeh₁- (“to put, place, do”) (whence al"
+    }
+  ],
+  [
+    [
+      [
+        "Latin",
+        "vigilia",
+        "watch",
+        null,
+        null
+      ],
+      [
+        "English",
+        "vigil",
+        "wakeful watch",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle English vigile.",
+      "url": "https://en.wiktionary.org/wiki/vigil#English",
+      "evidence": "From Middle English vigile (“a devotional watching”), from Old French vigile, from Latin vigilia (“wakefulness, watch”), from vigil (“awake”), from Proto-Indo-European *weǵ- (“to be strong, lively, awake”)."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*weǵ-",
+        "be awake",
+        null,
+        null
+      ],
+      [
+        "Old English",
+        "wacan",
+        "wake up",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-West Germanic *wakan.",
+      "url": "https://en.wiktionary.org/wiki/wacan#Old_English",
+      "evidence": "From Proto-West Germanic *wakan, from Proto-Germanic *wakaną, from Proto-Indo-European *weǵ- (“to be strong, be lively, be vigilant”)."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Germanic",
+        "*raudaz",
+        "red",
+        null,
+        null
+      ],
+      [
+        "Old English",
+        "rēad",
+        "red",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-West Germanic *raud.",
+      "url": "https://en.wiktionary.org/wiki/read#Old_English",
+      "evidence": "Etymology tree\nProto-Indo-European *h₁rewdʰ-\nProto-Indo-European *-os\nProto-Indo-European *-ós\nProto-Indo-European *-ós\nProto-Indo-European *h₁rowdʰós\nProto-Germanic *raudaz\nProto-West Germanic *raud\nOld English rēad\nFrom Proto-West Germani"
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*h₁rewdʰ-",
+        "red",
+        null,
+        null
+      ],
+      [
+        "Old English",
+        "rūst",
+        "corrosion",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-West Germanic *rust.",
+      "url": "https://en.wiktionary.org/wiki/rust#Old_English",
+      "evidence": "From Proto-West Germanic *rust, from Proto-Germanic *rustaz (“rust”), from Proto-Indo-European *rudʰso- (“red”), from Proto-Indo-European *h₁rewdʰ- (“red”)."
+    }
+  ],
+  [
+    [
+      [
+        "Old English",
+        "ferian",
+        "carry across",
+        null,
+        null
+      ],
+      [
+        "English",
+        "ferry",
+        "boat for crossings",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle English ferien.",
+      "url": "https://en.wiktionary.org/wiki/ferry#English",
+      "evidence": "The verb is from Middle English ferien (“to carry, convey”), from Old English ferian, from Proto-West Germanic *farjan, from Proto-Germanic *farjaną, which see for cognates. This verb is the causative of Proto-Germanic *faraną (“to go, trav"
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*ǵneh₃-",
+        "know",
+        null,
+        null
+      ],
+      [
+        "Old English",
+        "cunnan",
+        "know how",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-West Germanic *kunnan.",
+      "url": "https://en.wiktionary.org/wiki/cunnan#Old_English",
+      "evidence": "Inherited from Proto-West Germanic *kunnan, from Proto-Germanic *kunnaną, from Proto-Indo-European *ǵneh₃- (“to know”)."
+    }
+  ],
+  [
+    [
+      [
+        "Old English",
+        "cnāwan",
+        "recognize",
+        null,
+        null
+      ],
+      [
+        "English",
+        "know",
+        "understand",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle English knowen.",
+      "url": "https://en.wiktionary.org/wiki/know#Etymology_1",
+      "evidence": "From Middle English knowen, from Old English cnāwan (“to know, perceive, recognise”), from Proto-West Germanic *knāan, from Proto-Germanic *knēaną (“to know”), from Proto-Indo-European *ǵneh₃- (“to know”)."
+    }
+  ],
+  [
+    [
+      [
+        "Latin",
+        "aquaeductus",
+        "water conduit",
+        null,
+        null
+      ],
+      [
+        "English",
+        "aqueduct",
+        "water channel",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Borrowing",
+      "text": "English borrowed the word from Latin.",
+      "url": "https://en.wiktionary.org/wiki/aqueduct#English",
+      "evidence": "Adapted borrowing from Latin aquaeductus (“conveyance of water”), from aqua (“water”) + dūcō (“to lead”, “to bring”); compare the French aqueduc."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Germanic",
+        "*werką",
+        "labour",
+        null,
+        null
+      ],
+      [
+        "Old English",
+        "weorc",
+        "labour",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-West Germanic *werk.",
+      "url": "https://en.wiktionary.org/wiki/weorc#Old_English",
+      "evidence": "From Proto-West Germanic *werk, from Proto-Germanic *werką, from Proto-Indo-European *wérǵom."
+    }
+  ],
+  [
+    [
+      [
+        "Old English",
+        "wyrhta",
+        "maker",
+        null,
+        null
+      ],
+      [
+        "English",
+        "wright",
+        "skilled maker",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle English wrighte.",
+      "url": "https://en.wiktionary.org/wiki/wright#Etymology_1",
+      "evidence": "From Middle English wrighte, wriȝte, wruhte, wurhte, from Old English wyrhta (“worker, maker”), from Proto-West Germanic *wurhtijō (as in *wurkijan). Related to wrought and work."
+    }
+  ],
+  [
+    [
+      [
+        "Latin",
+        "pauper",
+        "poor",
+        null,
+        null
+      ],
+      [
+        "English",
+        "pauper",
+        "destitute person",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Borrowing",
+      "text": "This was a learned borrowing from Latin.",
+      "url": "https://en.wiktionary.org/wiki/pauper#English",
+      "evidence": "Learned borrowing from Latin pauper (“poor”). Originally a legal term."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Germanic",
+        "*standaną",
+        "stand",
+        null,
+        null
+      ],
+      [
+        "Old English",
+        "standan",
+        "stand",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-West Germanic *standan.",
+      "url": "https://en.wiktionary.org/wiki/standan#Old_English",
+      "evidence": "From Proto-West Germanic *standan, from Proto-Germanic *standaną, from Proto-Indo-European *steh₂-."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Germanic",
+        "*gulþą",
+        "gold",
+        null,
+        null
+      ],
+      [
+        "Old English",
+        "gold",
+        "yellow metal",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-West Germanic *golþ.",
+      "url": "https://en.wiktionary.org/wiki/gold#Old_English",
+      "evidence": "From Proto-West Germanic *golþ, from Proto-Germanic *gulþą, from Proto-Indo-European *ǵʰĺ̥tom."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*ǵʰelh₃-",
+        "yellow or green",
+        null,
+        null
+      ],
+      [
+        "Old English",
+        "ġeolu",
+        "yellow",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-West Germanic *gelu.",
+      "url": "https://en.wiktionary.org/wiki/geolu#Old_English",
+      "evidence": "From Proto-West Germanic *gelu, from Proto-Germanic *gelwaz, from Proto-Indo-European *ǵʰelh₃- (“green, yellow”)."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*ǵʰelh₃-",
+        "yellow or green",
+        null,
+        null
+      ],
+      [
+        "Ancient Greek",
+        "χλωρός",
+        "greenish yellow",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-Hellenic *kʰlōrós.",
+      "url": "https://en.wiktionary.org/wiki/%CF%87%CE%BB%CF%89%CF%81%CF%8C%CF%82#Ancient_Greek",
+      "evidence": "From Proto-Hellenic *kʰlōrós, from Proto-Indo-European *ǵʰelh₃-. Related to χλοερός (khloerós, “verdant”) and χλόη (khlóē, “the green of new growth”). Exact cognate with Phrygian γλουρος (glouros), which could be closely related under the G"
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Germanic",
+        "*ahtōu",
+        "eight",
+        null,
+        null
+      ],
+      [
+        "Old English",
+        "eahta",
+        "eight",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-West Germanic *ahtō.",
+      "url": "https://en.wiktionary.org/wiki/eahta#Old_English",
+      "evidence": "From Proto-West Germanic *ahtō, from Proto-Germanic *ahtōu, from Proto-Indo-European *oḱtṓw."
+    }
+  ],
+  [
+    [
+      [
+        "Old English",
+        "eahta",
+        "eight",
+        null,
+        null
+      ],
+      [
+        "English",
+        "eight",
+        "twice four",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle English eighte.",
+      "url": "https://en.wiktionary.org/wiki/eight#Etymology_1",
+      "evidence": "PIE word\n *oḱtṓw\nEtymology tree\nProto-Indo-European *oḱtṓw\nProto-Germanic *ahtōu\nProto-West Germanic *ahtō\nOld English eahta\nMiddle English eighte\nEnglish eight\nFrom Middle English eighte, aught, eahte, ahte, from Old English eahta, from Pr"
+    }
+  ],
+  [
+    [
+      [
+        "Ancient Greek",
+        "ὀκτώπους",
+        "eight-footed",
+        null,
+        null
+      ],
+      [
+        "English",
+        "octopus",
+        "marine mollusc",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Latin octōpūs.",
+      "url": "https://en.wiktionary.org/wiki/octopus#English",
+      "evidence": "Borrowed from Latin octōpūs, from Ancient Greek ὀκτώπους (oktṓpous), from ὀκτώ (oktṓ, “eight”) + πούς (poús, “foot”). Piecewise doublet of octopod and octopede."
+    }
+  ],
+  [
+    [
+      [
+        "French",
+        "cuisine",
+        "kitchen",
+        null,
+        null
+      ],
+      [
+        "English",
+        "cuisine",
+        "style of cooking",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Borrowing",
+      "text": "English borrowed the word from French.",
+      "url": "https://en.wiktionary.org/wiki/cuisine#English",
+      "evidence": "Borrowed from French cuisine (“cooking, culinary art, kitchen”), from Late Latin cocīna, from earlier coquīna (“kitchen”)."
+    }
+  ],
+  [
+    [
+      [
+        "Old English",
+        "cyċen",
+        "cooking room",
+        null,
+        null
+      ],
+      [
+        "English",
+        "kitchen",
+        "room for cooking",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle English kichene.",
+      "url": "https://en.wiktionary.org/wiki/kitchen#English",
+      "evidence": "From Middle English kichene, kichen, from Old English cyċen, cyċene, from Proto-West Germanic *kukinā, a borrowing from Late Latin cocīna, from earlier coquīna (“kitchen; cuisine”), from coquō (“to cook”), from Proto-Indo-European *pekʷ- (“"
+    }
+  ],
+  [
+    [
+      [
+        "Old French",
+        "bescuit",
+        "hard bread",
+        null,
+        null
+      ],
+      [
+        "English",
+        "biscuit",
+        "baked snack",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle English bisquyte.",
+      "url": "https://en.wiktionary.org/wiki/biscuit#English",
+      "evidence": "PIE word\n *dwóh₁\nEtymology tree\nProto-Indo-European *dwóh₁\n▲\nProto-Indo-European *trísinflu.\nProto-Indo-European *dwís\nProto-Italic *dwis\nOld Latin duis\nLatin bis\nProto-Indo-European *pekʷ-\nProto-Indo-European *-eti\nProto-Indo-European *pék"
+    }
+  ],
+  [
+    [
+      [
+        "Old French",
+        "clamer",
+        "call out",
+        null,
+        null
+      ],
+      [
+        "English",
+        "claim",
+        "assert a right",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle English claimen.",
+      "url": "https://en.wiktionary.org/wiki/claim#English",
+      "evidence": "From Middle English claimen, borrowed from Old French clamer (“to call, name, send for”), from Latin clāmō, clāmāre (“to call, cry out”), from Proto-Indo-European *kelh₁- (“to shout”), which is imitative.\nSee also Lithuanian kalba (“languag"
+    }
+  ],
+  [
+    [
+      [
+        "Latin",
+        "complexus",
+        "entwined",
+        null,
+        null
+      ],
+      [
+        "English",
+        "complex",
+        "made of many parts",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through French complexe.",
+      "url": "https://en.wiktionary.org/wiki/complex#English",
+      "evidence": "From French complexe, from Latin complexus, past participle of complector (“to entwine, encircle, compass, infold”), from com- (“together”) and plectō (“to weave, braid”). May be analyzed as com- + -plex. See complect."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*méh₂tēr",
+        "mother",
+        null,
+        null
+      ],
+      [
+        "Ancient Greek",
+        "μήτηρ",
+        "mother",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-Hellenic *mā́tēr.",
+      "url": "https://en.wiktionary.org/wiki/%CE%BC%CE%AE%CF%84%CE%B7%CF%81#Ancient_Greek",
+      "evidence": "From Proto-Hellenic *mā́tēr (compare Mycenaean Greek 𐀔𐀳𐀩 (ma-te-re), Doric μᾱ́τηρ (mā́tēr)), from Proto-Indo-European *méh₂tēr."
+    }
+  ],
+  [
+    [
+      [
+        "Ancient Greek",
+        "μήτηρ",
+        "mother",
+        null,
+        null
+      ],
+      [
+        "Ancient Greek",
+        "μητρόπολις",
+        "mother city",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Word formation",
+      "text": "μήτηρ “mother” + πόλῐς “city state; city”",
+      "url": "https://en.wiktionary.org/wiki/%CE%BC%CE%B7%CF%84%CF%81%CF%8C%CF%80%CE%BF%CE%BB%CE%B9%CF%82#Ancient_Greek",
+      "evidence": "From μήτηρ (mḗtēr, “mother”) + πόλῐς (pólĭs, “city state; city”)."
+    }
+  ],
+  [
+    [
+      [
+        "Ancient Greek",
+        "μητρόπολις",
+        "mother city",
+        null,
+        null
+      ],
+      [
+        "English",
+        "metropolis",
+        "major city",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Late Latin mētropolis.",
+      "url": "https://en.wiktionary.org/wiki/metropolis#English",
+      "evidence": "Borrowed from Late Latin mētropolis, from Ancient Greek μητρόπολις (mētrópolis, “mother city”), from μήτηρ (mḗtēr, “mother”) + πόλις (pólis, “city (state)”). By surface analysis, metro- + -polis."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*méh₂tēr",
+        "mother",
+        null,
+        null
+      ],
+      [
+        "Latin",
+        "māter",
+        "mother",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-Italic *mātēr.",
+      "url": "https://en.wiktionary.org/wiki/mater#Latin",
+      "evidence": "From Proto-Italic *mātēr, from Proto-Indo-European *méh₂tēr."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Germanic",
+        "*mōdēr",
+        "mother",
+        null,
+        null
+      ],
+      [
+        "Old English",
+        "mōdor",
+        "mother",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-West Germanic *mōder.",
+      "url": "https://en.wiktionary.org/wiki/modor#Old_English",
+      "evidence": "From Proto-West Germanic *mōder, from Proto-Germanic *mōdēr, from Proto-Indo-European *méh₂tēr."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Germanic",
+        "*taikijaną",
+        "show or instruct",
+        null,
+        null
+      ],
+      [
+        "Old English",
+        "tǣċan",
+        "show or instruct",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-West Germanic *taikijan.",
+      "url": "https://en.wiktionary.org/wiki/t%C3%A6can#Old_English",
+      "evidence": "From Proto-West Germanic *taikijan, from Proto-Germanic *taikijaną."
+    }
+  ],
+  [
+    [
+      [
+        "Ancient Greek",
+        "κύων",
+        "dog",
+        null,
+        null
+      ],
+      [
+        "Ancient Greek",
+        "κυνικός",
+        "doglike",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Word formation",
+      "text": "κῠ́ων “dog” + -ῐκός",
+      "url": "https://en.wiktionary.org/wiki/%CE%BA%CF%85%CE%BD%CE%B9%CE%BA%CF%8C%CF%82#Ancient_Greek",
+      "evidence": "From κῠ́ων (kŭ́ōn, “dog”) + -ῐκός (-ĭkós)."
+    }
+  ],
+  [
+    [
+      [
+        "Ancient Greek",
+        "κυνικός",
+        "doglike",
+        null,
+        null
+      ],
+      [
+        "English",
+        "cynic",
+        "distrustful person",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle English cynike.",
+      "url": "https://en.wiktionary.org/wiki/cynic#English",
+      "evidence": "From Middle English cynike, cynicke, from Middle French cynique, from Latin cynicus, from Ancient Greek κυνικός (kunikós), originally derived from the portico in Athens called Κυνόσαργες (Kunósarges), the earliest home of the Cynic school,"
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*h₁nómn̥",
+        "name",
+        null,
+        null
+      ],
+      [
+        "Latin",
+        "nōmen",
+        "name",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-Italic *nōmn̥.",
+      "url": "https://en.wiktionary.org/wiki/nomen#Latin",
+      "evidence": "From Proto-Italic *nōmn̥, from Proto-Indo-European *h₁nómn̥ (“name”). The long ō (and spurious g in compounds) is from false association with gnōscō (“know, recognize”). In the grammatical sense of “noun”, it is a semantic loan from Ancient"
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*h₁nómn̥",
+        "name",
+        null,
+        null
+      ],
+      [
+        "Ancient Greek",
+        "ὄνομα",
+        "name",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-Hellenic *ónomə.",
+      "url": "https://en.wiktionary.org/wiki/%E1%BD%84%CE%BD%CE%BF%CE%BC%CE%B1#Ancient_Greek",
+      "evidence": "From Proto-Hellenic *ónomə, from Proto-Indo-European *h₁nómn̥ (“name”)."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Germanic",
+        "*namô",
+        "name",
+        null,
+        null
+      ],
+      [
+        "Old English",
+        "nama",
+        "name",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-West Germanic *namō.",
+      "url": "https://en.wiktionary.org/wiki/nama#Old_English",
+      "evidence": "From Proto-West Germanic *namō, from Proto-Germanic *namô, from Proto-Indo-European *h₁nómn̥."
+    }
+  ],
+  [
+    [
+      [
+        "Old French",
+        "joindre",
+        "put together",
+        null,
+        null
+      ],
+      [
+        "English",
+        "join",
+        "connect",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle English joinen.",
+      "url": "https://en.wiktionary.org/wiki/join#English",
+      "evidence": "From Middle English joinen, joynen, joignen, from Old French joindre, juindre, jungre, from Latin iungō (“join, yoke”, verb), from Proto-Indo-European *yewg- (“to join, unite”)."
+    }
+  ],
+  [
+    [
+      [
+        "Latin",
+        "medicus",
+        "healer",
+        null,
+        null
+      ],
+      [
+        "English",
+        "medical",
+        "of healing",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through French médical.",
+      "url": "https://en.wiktionary.org/wiki/medical#English",
+      "evidence": "Borrowed from French médical, from Medieval Latin medicālis, from Latin medicus. Replaced Old English lǣċe (“doctor (physician)”), which is cognate with Icelandic læknir (“doctor”)."
+    }
+  ],
+  [
+    [
+      [
+        "Latin",
+        "libīdō",
+        "desire",
+        null,
+        null
+      ],
+      [
+        "English",
+        "libido",
+        "sexual desire",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Borrowing",
+      "text": "This was a learned borrowing from Latin.",
+      "url": "https://en.wiktionary.org/wiki/libido#English",
+      "evidence": "Learned borrowing from Latin libīdō (“lust, desire”). Used originally in psychoanalytic contexts."
+    }
+  ],
+  [
+    [
+      [
+        "Ancient Greek",
+        "κλίμα",
+        "slope",
+        null,
+        null
+      ],
+      [
+        "English",
+        "climate",
+        "usual weather",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle English climat.",
+      "url": "https://en.wiktionary.org/wiki/climate#English",
+      "evidence": "From Middle English climat, from Old French climat, from Latin clima, from Ancient Greek κλίμα (klíma, “latitude”, literally “inclination”)."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*ḱley-",
+        "lean",
+        null,
+        null
+      ],
+      [
+        "Old English",
+        "hlinian",
+        "recline",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-West Germanic *hlinēn.",
+      "url": "https://en.wiktionary.org/wiki/hlinian#Old_English",
+      "evidence": "From Proto-West Germanic *hlinēn, from Proto-Germanic *hlināną, from Proto-Indo-European *ḱley-."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*h₃dónts",
+        "tooth",
+        null,
+        null
+      ],
+      [
+        "Latin",
+        "dēns",
+        "tooth",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-Italic *dents.",
+      "url": "https://en.wiktionary.org/wiki/dens#Latin",
+      "evidence": "Derived from Proto-Italic *dents, from Proto-Indo-European *h₃dónts."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*h₃dónts",
+        "tooth",
+        null,
+        null
+      ],
+      [
+        "Ancient Greek",
+        "ὀδούς",
+        "tooth",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-Hellenic *odónts.",
+      "url": "https://en.wiktionary.org/wiki/%E1%BD%80%CE%B4%CE%BF%CF%8D%CF%82#Ancient_Greek",
+      "evidence": "From Proto-Hellenic *odónts, from Proto-Indo-European *h₃dónts (“tooth”)."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*legʰ-",
+        "lie down",
+        null,
+        null
+      ],
+      [
+        "Old English",
+        "licgan",
+        "recline",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-West Germanic *liggjan.",
+      "url": "https://en.wiktionary.org/wiki/licgan#Old_English",
+      "evidence": "From Proto-West Germanic *liggjan, Proto-Germanic *ligjaną, from Proto-Indo-European *legʰ-."
+    }
+  ],
+  [
+    [
+      [
+        "Latin",
+        "sectiō",
+        "cutting",
+        null,
+        null
+      ],
+      [
+        "English",
+        "section",
+        "part of a whole",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle English seccioun.",
+      "url": "https://en.wiktionary.org/wiki/section#English",
+      "evidence": "From Middle English seccioun, from Old French section, from Latin sectiō (“cutting, cutting off, excision, amputation of diseased parts of the body, etc.”), from sectus, past participle of secāre (“to cut”). More at saw."
+    }
+  ],
+  [
+    [
+      [
+        "Old English",
+        "sīþe",
+        "cutting tool",
+        null,
+        null
+      ],
+      [
+        "English",
+        "scythe",
+        "curved mowing blade",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle English sythe.",
+      "url": "https://en.wiktionary.org/wiki/scythe#English",
+      "evidence": "From Middle English sythe, sithe, from Old English sīþe, sīgþe, sigdi (“sickle”), from Proto-West Germanic *sigiþi, from Proto-Germanic *sigiþiz, *sigiþō, derived from *seg- (“saw”), from Proto-Indo-European *sek- (“to cut”).\nImmediate Germ"
+    }
+  ],
+  [
+    [
+      [
+        "Latin",
+        "trīnitās",
+        "threefold unity",
+        null,
+        null
+      ],
+      [
+        "English",
+        "trinity",
+        "group of three",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle English trinite.",
+      "url": "https://en.wiktionary.org/wiki/trinity#English",
+      "evidence": "From Middle English trinite, from Anglo-Norman trinite and Old French ternite (modern French trinité), from Latin trīnitās, from trīnī (“three each”), from trēs (“three”). By surface analysis, trine + -ity. Displaced native Old English þrin"
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*tréyes",
+        "three",
+        null,
+        null
+      ],
+      [
+        "Ancient Greek",
+        "τρεῖς",
+        "three",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-Hellenic *tréyes.",
+      "url": "https://en.wiktionary.org/wiki/%CF%84%CF%81%CE%B5%E1%BF%96%CF%82#Ancient_Greek",
+      "evidence": "From Proto-Hellenic *tréyes, from Proto-Indo-European *tréyes."
+    }
+  ],
+  [
+    [
+      [
+        "Italian",
+        "disastro",
+        "ill fortune",
+        null,
+        null
+      ],
+      [
+        "English",
+        "disaster",
+        "catastrophe",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle French desastre.",
+      "url": "https://en.wiktionary.org/wiki/disaster#English",
+      "evidence": "From Middle French desastre, from Italian disastro, from dis- + astro (“star”), from Latin astrum (“star”), from Ancient Greek ἄστρον (ástron, “star”), from Proto-Indo-European *h₂stḗr."
+    }
+  ],
+  [
+    [
+      [
+        "Old English",
+        "steorra",
+        "star",
+        null,
+        null
+      ],
+      [
+        "English",
+        "star",
+        "luminous celestial body",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle English sterre.",
+      "url": "https://en.wiktionary.org/wiki/star#English",
+      "evidence": "From Middle English sterre, from Old English steorra (“star”), from Proto-West Germanic *sterrō, variant of *sternō, from Proto-Germanic *sternô, *sternǭ (“star”), from Proto-Indo-European *h₂stḗr (“star”)."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Germanic",
+        "*durz",
+        "door",
+        null,
+        null
+      ],
+      [
+        "Old English",
+        "duru",
+        "door",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-West Germanic *dur.",
+      "url": "https://en.wiktionary.org/wiki/duru#Old_English",
+      "evidence": "From Proto-West Germanic *dur, from Proto-Germanic *durz."
+    }
+  ],
+  [
+    [
+      [
+        "Old English",
+        "duru",
+        "door",
+        null,
+        null
+      ],
+      [
+        "English",
+        "door",
+        "movable entrance",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle English dore.",
+      "url": "https://en.wiktionary.org/wiki/door#English",
+      "evidence": "From Middle English dore, dor, from Old English duru (“door”), dor (“gate”), from Proto-West Germanic *dur, from Proto-Germanic *durz, from Proto-Indo-European *dʰwṓr, from *dʰwer- (“doorway, door, gate”)."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*h₂eyu-",
+        "lifespan",
+        null,
+        null
+      ],
+      [
+        "Latin",
+        "aevum",
+        "age",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-Italic *aiwom.",
+      "url": "https://en.wiktionary.org/wiki/aevum#Etymology_1",
+      "evidence": "From earlier aevom, from Proto-Italic *aiwom (“period, age”), from Proto-Indo-European *h₂eyu- (“long time, lifetime”)."
+    }
+  ],
+  [
+    [
+      [
+        "Ancient Greek",
+        "αἰών",
+        "lifetime",
+        null,
+        null
+      ],
+      [
+        "English",
+        "eon",
+        "vast span of time",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Latin aeon.",
+      "url": "https://en.wiktionary.org/wiki/eon#English",
+      "evidence": "From Latin aeon, from Ancient Greek αἰών (aiṓn, “age, era”)."
+    }
+  ],
+  [
+    [
+      [
+        "Old English",
+        "fīf",
+        "five",
+        null,
+        null
+      ],
+      [
+        "English",
+        "five",
+        "fingers on one hand",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle English fyf.",
+      "url": "https://en.wiktionary.org/wiki/five#English",
+      "evidence": "PIE word\n *pénkʷe\nEtymology tree\nProto-Indo-European *pénkʷe\nProto-Germanic *fimf\nProto-West Germanic *fimf\nOld English fīf\nMiddle English fyf\nEnglish five\nFrom Middle English fyf, fyve, from Old English fīf (“five”), from Proto-West German"
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*pénkʷe",
+        "five",
+        null,
+        null
+      ],
+      [
+        "Ancient Greek",
+        "πέντε",
+        "five",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-Hellenic *pénkʷe.",
+      "url": "https://en.wiktionary.org/wiki/%CF%80%CE%AD%CE%BD%CF%84%CE%B5#Ancient_Greek",
+      "evidence": "From Proto-Hellenic *pénkʷe, from Proto-Indo-European *pénkʷe."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Germanic",
+        "*wulfaz",
+        "wolf",
+        null,
+        null
+      ],
+      [
+        "Old English",
+        "wulf",
+        "wolf",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-West Germanic *wulf.",
+      "url": "https://en.wiktionary.org/wiki/wulf#Old_English",
+      "evidence": "From Proto-West Germanic *wulf, from Proto-Germanic *wulfaz, from Proto-Indo-European *wĺ̥kʷos."
+    }
+  ],
+  [
+    [
+      [
+        "Latin",
+        "lupus",
+        "wolf",
+        null,
+        null
+      ],
+      [
+        "English",
+        "lupus",
+        "autoimmune disease",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Borrowing",
+      "text": "English borrowed the word from Latin.",
+      "url": "https://en.wiktionary.org/wiki/lupus#English",
+      "evidence": "Borrowed from Latin lupus (“wolf”)."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*wĺ̥kʷos",
+        "wolf",
+        null,
+        null
+      ],
+      [
+        "Ancient Greek",
+        "λύκος",
+        "wolf",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-Hellenic *lúkos.",
+      "url": "https://en.wiktionary.org/wiki/%CE%BB%CF%8D%CE%BA%CE%BF%CF%82#Ancient_Greek",
+      "evidence": "From Proto-Hellenic *lúkos, from Proto-Indo-European *wĺ̥kʷos (“wolf”) with metathesis."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*lewk-",
+        "shine",
+        null,
+        null
+      ],
+      [
+        "Ancient Greek",
+        "λευκός",
+        "white",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-Hellenic *leukós.",
+      "url": "https://en.wiktionary.org/wiki/%CE%BB%CE%B5%CF%85%CE%BA%CF%8C%CF%82#Ancient_Greek",
+      "evidence": "From Proto-Hellenic *leukós, from Proto-Indo-European *lewk- (“white; light; bright”)."
+    }
+  ],
+  [
+    [
+      [
+        "German",
+        "Leukämie",
+        "white blood",
+        null,
+        null
+      ],
+      [
+        "English",
+        "leukemia",
+        "blood cancer",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Borrowing",
+      "text": "English borrowed the word from German.",
+      "url": "https://en.wiktionary.org/wiki/leukemia#English",
+      "evidence": "From German Leukämie, from Ancient Greek λευκός (leukós, “white”) + αἷμα (haîma, “blood”). By surface analysis, leuk- + -emia."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*melh₂-",
+        "grind",
+        null,
+        null
+      ],
+      [
+        "Old English",
+        "melu",
+        "flour",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-West Germanic *melu.",
+      "url": "https://en.wiktionary.org/wiki/melu#Old_English",
+      "evidence": "From Proto-West Germanic *melu, from Proto-Germanic *melwą, from Proto-Indo-European *melh₂- (“grind”)."
+    }
+  ],
+  [
+    [
+      [
+        "Latin",
+        "advocātus",
+        "person called to help",
+        null,
+        null
+      ],
+      [
+        "English",
+        "advocate",
+        "supporter",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle English advocat.",
+      "url": "https://en.wiktionary.org/wiki/advocate#English",
+      "evidence": "From Middle English advocat, advoket, from Old French advocat, from Latin advocātus (“an advocate”), from the substantivization of the perfect passive participle of advocāre (“to call for”) (see -ate (noun-forming suffix)), from a calque of"
+    }
+  ],
+  [
+    [
+      [
+        "Latin",
+        "vocātiō",
+        "calling",
+        null,
+        null
+      ],
+      [
+        "English",
+        "vocation",
+        "chosen occupation",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle English vocacioun.",
+      "url": "https://en.wiktionary.org/wiki/vocation#English",
+      "evidence": "From Middle English vocacioun, from Old French vocation, from Latin vocātiō."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Germanic",
+        "*etaną",
+        "eat",
+        null,
+        null
+      ],
+      [
+        "Old English",
+        "etan",
+        "eat",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-West Germanic *etan.",
+      "url": "https://en.wiktionary.org/wiki/etan#Old_English",
+      "evidence": "From Proto-West Germanic *etan, from Proto-Germanic *etaną, from Proto-Indo-European *h₁ed-."
+    }
+  ],
+  [
+    [
+      [
+        "Old Norse",
+        "vængr",
+        "wing",
+        null,
+        null
+      ],
+      [
+        "English",
+        "wing",
+        "limb for flight",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle English winge.",
+      "url": "https://en.wiktionary.org/wiki/wing#English",
+      "evidence": "From Middle English winge, wenge, from Old Norse vængr (\"wing of a flying animal, wing of a building\"; compare vængi (“ship's cabin”)), from Proto-Germanic *wēingijaz, from Proto-Indo-European *h₂weh₁- (“to blow”), thus related to wind."
+    }
+  ],
+  [
+    [
+      [
+        "Italian",
+        "gelato",
+        "frozen",
+        null,
+        null
+      ],
+      [
+        "English",
+        "gelato",
+        "Italian ice cream",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Borrowing",
+      "text": "English borrowed the word from Italian.",
+      "url": "https://en.wiktionary.org/wiki/gelato#English",
+      "evidence": "Borrowed from Italian gelato (“ice cream”), from Latin gelātus, derived from gelū (“frost, chill”), ultimately from the Proto-Indo-European *gel- (“cold”)."
+    }
+  ],
+  [
+    [
+      [
+        "Latin",
+        "societās",
+        "fellowship",
+        null,
+        null
+      ],
+      [
+        "English",
+        "society",
+        "community",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle French societé.",
+      "url": "https://en.wiktionary.org/wiki/society#English",
+      "evidence": "Borrowed from Middle French societé, from Old French societé, from Latin societās, societātem (“fellowship, association, alliance, union, community”), from socius (“associated, allied; partner, companion, ally”), from Proto-Indo-European *s"
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*gʰóstis",
+        "guest or stranger",
+        null,
+        null
+      ],
+      [
+        "Latin",
+        "hostis",
+        "stranger or enemy",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-Italic *hostis.",
+      "url": "https://en.wiktionary.org/wiki/hostis#Latin",
+      "evidence": "From Proto-Italic *hostis, from Proto-Indo-European *gʰóstis (“guest, stranger”), whence also Proto-Germanic *gastiz (English guest) and Proto-Slavic *gostь. Varro (de lingua latina 5.4) confirms this: tum eō verbō dīcēbant peregrīnum …, nu"
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Germanic",
+        "*fedwōr",
+        "four",
+        null,
+        null
+      ],
+      [
+        "Old English",
+        "fēower",
+        "four",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-West Germanic *feuwar.",
+      "url": "https://en.wiktionary.org/wiki/feower#Old_English",
+      "evidence": "From Proto-West Germanic *feuwar, from Proto-Germanic *fedwōr, from Proto-Indo-European *kʷetwóres."
+    }
+  ],
+  [
+    [
+      [
+        "Latin",
+        "quadrātus",
+        "squared",
+        null,
+        null
+      ],
+      [
+        "English",
+        "quadratic",
+        "of the second degree",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through French quadratique.",
+      "url": "https://en.wiktionary.org/wiki/quadratic#English",
+      "evidence": "From French quadratique (1765), from Latin quadrātus + -ique (English -ic), form of quadrō (“to make square”), from quādrus (“square”), ultimately from Proto-Indo-European *kʷetwóres (“four”), whence also Latin quartus (“fourth”)."
+    }
+  ],
+  [
+    [
+      [
+        "Italian",
+        "gusto",
+        "taste or pleasure",
+        null,
+        null
+      ],
+      [
+        "English",
+        "gusto",
+        "enthusiasm",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Borrowing",
+      "text": "English borrowed the word from Italian.",
+      "url": "https://en.wiktionary.org/wiki/gusto#English",
+      "evidence": "Borrowed from Italian gusto, from Latin gustus (“taste”)."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*ǵews-",
+        "taste",
+        null,
+        null
+      ],
+      [
+        "Old English",
+        "ċēosan",
+        "test or choose",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-West Germanic *keusan.",
+      "url": "https://en.wiktionary.org/wiki/ceosan#Old_English",
+      "evidence": "From Proto-West Germanic *keusan, from Proto-Germanic *keusaną, from Proto-Indo-European *ǵews- (“taste, choose”)."
+    }
+  ],
+  [
+    [
+      [
+        "Latin",
+        "humilis",
+        "low",
+        null,
+        null
+      ],
+      [
+        "English",
+        "humiliate",
+        "shame someone",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Late Latin humiliātus.",
+      "url": "https://en.wiktionary.org/wiki/humiliate#English",
+      "evidence": "Borrowed from Late Latin humiliātus, perfect passive participle of humiliō (“to abase, humble”) (see -ate (verb-forming suffix)), from Latin humilis (“lowly, humble”), from humus (“ground; earth, soil”); see humble."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*dʰéǵʰōm",
+        "earth",
+        null,
+        null
+      ],
+      [
+        "Ancient Greek",
+        "χθών",
+        "earth",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-Hellenic *kʰtʰṓn.",
+      "url": "https://en.wiktionary.org/wiki/%CF%87%CE%B8%CF%8E%CE%BD#Ancient_Greek",
+      "evidence": "From Proto-Hellenic *kʰtʰṓn (earlier Proto-Hellenic *tʰkʰṓn), from Proto-Indo-European *dʰéǵʰōm, with regular transference to n-stem (cf. εἷς (heîs), χῐών (khĭṓn)) and metathesizing of the Proto-Indo-European cluster *dʰǵʰ-, since Greek sto"
+    }
+  ],
+  [
+    [
+      [
+        "Old Norse",
+        "skyrta",
+        "shirt",
+        null,
+        null
+      ],
+      [
+        "English",
+        "skirt",
+        "lower garment",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle English scyrt.",
+      "url": "https://en.wiktionary.org/wiki/skirt#English",
+      "evidence": "From Middle English scyrt, skirt, skyrte, skyrthe, skyrtte, from Old Norse skyrta, from Proto-Germanic *skurtijǭ (“apron; skirt”), from *skurtaz (“short; deficient”), from *skertaną (“to cut off”), from Proto-Indo-European *(s)ker- (“to cut"
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*(s)ker-",
+        "cut",
+        null,
+        null
+      ],
+      [
+        "Old Norse",
+        "skor",
+        "notch",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-Germanic *skurō.",
+      "url": "https://en.wiktionary.org/wiki/skor#Old_Norse",
+      "evidence": "Inherited from Proto-Germanic *skurō, from Proto-Indo-European *(s)ker-."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*(s)ker-",
+        "cut",
+        null,
+        null
+      ],
+      [
+        "Old English",
+        "sċieran",
+        "cut",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-West Germanic *skeran.",
+      "url": "https://en.wiktionary.org/wiki/scieran#Old_English",
+      "evidence": "From Proto-West Germanic *skeran, from Proto-Germanic *skeraną, from Proto-Indo-European *(s)ker-."
+    }
+  ],
+  [
+    [
+      [
+        "Old English",
+        "sċieran",
+        "cut",
+        null,
+        null
+      ],
+      [
+        "English",
+        "shear",
+        "clip wool",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle English sheren.",
+      "url": "https://en.wiktionary.org/wiki/shear#English",
+      "evidence": "From Middle English sheren, scheren, from Old English sċieran (“to shear; to shave”), from Proto-West Germanic *skeran, from Proto-Germanic *skeraną, from Proto-Indo-European *(s)ker- (“to cut”)."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*dem-",
+        "build",
+        null,
+        null
+      ],
+      [
+        "Old English",
+        "timber",
+        "building material",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-West Germanic *timr.",
+      "url": "https://en.wiktionary.org/wiki/timber#Old_English",
+      "evidence": "From Proto-West Germanic *timr, from Proto-Germanic *timrą, from Proto-Indo-European *dem- (“build, house”) (see Proto-Indo-European *dṓm)."
+    }
+  ],
+  [
+    [
+      [
+        "Old English",
+        "timber",
+        "building material",
+        null,
+        null
+      ],
+      [
+        "English",
+        "timber",
+        "wood for building",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle English tymber.",
+      "url": "https://en.wiktionary.org/wiki/timber#English",
+      "evidence": "From Middle English tymber, from Old English timber, from Proto-West Germanic *timr, from Proto-Germanic *timrą (“building; timber”), from Proto-Indo-European *dem- (“to build; to arrange”) (see Proto-Indo-European *dṓm (“home, house”))."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*gʷṓws",
+        "cow",
+        null,
+        null
+      ],
+      [
+        "Ancient Greek",
+        "βοῦς",
+        "ox",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-Hellenic *gʷous.",
+      "url": "https://en.wiktionary.org/wiki/%CE%B2%CE%BF%E1%BF%A6%CF%82#Ancient_Greek",
+      "evidence": "From Proto-Hellenic *gʷous (compare Mycenaean Greek 𐀦𐀃 (qo-o /⁠gʷōns⁠/)), from Proto-Indo-European *gʷṓws."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*bʰreg-",
+        "break",
+        null,
+        null
+      ],
+      [
+        "Old English",
+        "brecan",
+        "shatter",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-West Germanic *brekan.",
+      "url": "https://en.wiktionary.org/wiki/brecan#Old_English",
+      "evidence": "From Proto-West Germanic *brekan, from Proto-Germanic *brekaną, from Proto-Indo-European *bʰreg-."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*péḱu",
+        "cattle or wealth",
+        null,
+        null
+      ],
+      [
+        "Latin",
+        "pecū",
+        "cattle",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-Italic *peku.",
+      "url": "https://en.wiktionary.org/wiki/pecu#Latin",
+      "evidence": "From Proto-Italic *peku, from Proto-Indo-European *péḱu (“cattle”). See also pecus, pecoris (“livestock, herd”) and pecus, pecudis."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Germanic",
+        "*watōr",
+        "water",
+        null,
+        null
+      ],
+      [
+        "Old English",
+        "wæter",
+        "water",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-West Germanic *watar.",
+      "url": "https://en.wiktionary.org/wiki/w%C3%A6ter#Old_English",
+      "evidence": "From Proto-West Germanic *watar, from Proto-Germanic *watōr, from Proto-Indo-European *wédōr, collective of *wódr̥."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*wódr̥",
+        "water",
+        null,
+        null
+      ],
+      [
+        "Ancient Greek",
+        "ὕδωρ",
+        "water",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-Hellenic *údōr.",
+      "url": "https://en.wiktionary.org/wiki/%E1%BD%95%CE%B4%CF%89%CF%81#Ancient_Greek",
+      "evidence": "From Proto-Hellenic *údōr, from Proto-Indo-European *wódr̥ (genitive *wednós (“of water”)), with ω (ō) from the plural), from the root *wed- (whence also ῡ̔́ω (hū́ō, “to water, to let rain, to rain”))."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Germanic",
+        "*haubudą",
+        "head",
+        null,
+        null
+      ],
+      [
+        "Old English",
+        "hēafod",
+        "head",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-West Germanic *haubud.",
+      "url": "https://en.wiktionary.org/wiki/heafod#Old_English",
+      "evidence": "From Proto-West Germanic *haubud, from Proto-Germanic *haubudą, from Proto-Indo-European *káput-."
+    }
+  ],
+  [
+    [
+      [
+        "Latin",
+        "nox",
+        "night",
+        null,
+        null
+      ],
+      [
+        "Latin",
+        "nocturnus",
+        "nightly",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Word formation",
+      "text": "nox “night” + urnus “suffix forming adjectives”",
+      "url": "https://en.wiktionary.org/wiki/nocturnus#Latin",
+      "evidence": "From nox (“night”, oblique stem: noct-) + -urnus (suffix forming adjectives), on the analogy of diurnus."
+    }
+  ],
+  [
+    [
+      [
+        "Latin",
+        "nocturnus",
+        "nightly",
+        null,
+        null
+      ],
+      [
+        "French",
+        "nocturne",
+        "night composition",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Borrowing",
+      "text": "This was a learned borrowing from Latin.",
+      "url": "https://en.wiktionary.org/wiki/nocturne#French",
+      "evidence": "Learned borrowing from Latin nocturnus."
+    }
+  ],
+  [
+    [
+      [
+        "French",
+        "nocturne",
+        "night composition",
+        null,
+        null
+      ],
+      [
+        "English",
+        "nocturne",
+        "music evoking night",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Borrowing",
+      "text": "English borrowed the word from French.",
+      "url": "https://en.wiktionary.org/wiki/nocturne#English",
+      "evidence": "Borrowed from French nocturne (literally “nocturnal”), from Latin nocturnus."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Germanic",
+        "*nahts",
+        "night",
+        null,
+        null
+      ],
+      [
+        "Old English",
+        "niht",
+        "night",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-West Germanic *nahti.",
+      "url": "https://en.wiktionary.org/wiki/niht#Old_English",
+      "evidence": "From Proto-West Germanic *nahti, inflected form of *naht, from Proto-Germanic *nahts, from Proto-Indo-European *nókʷts; the alternative forms næht, neaht directly continue Proto-West Germanic *naht."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*septḿ̥",
+        "seven",
+        null,
+        null
+      ],
+      [
+        "Ancient Greek",
+        "ἑπτά",
+        "seven",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-Hellenic *heptə́.",
+      "url": "https://en.wiktionary.org/wiki/%E1%BC%91%CF%80%CF%84%CE%AC#Ancient_Greek",
+      "evidence": "From Proto-Hellenic *heptə́, from Proto-Indo-European *septḿ̥."
+    }
+  ],
+  [
+    [
+      [
+        "Old English",
+        "feþer",
+        "feather",
+        null,
+        null
+      ],
+      [
+        "English",
+        "feather",
+        "bird covering",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle English fethere.",
+      "url": "https://en.wiktionary.org/wiki/feather#English",
+      "evidence": "From Middle English fethere, from Old English feþer, from Proto-West Germanic *feþru, from Proto-Germanic *feþrō, from Proto-Indo-European *péth₂r̥ (“feather, wing”), from *peth₂- (“to fly”)."
+    }
+  ],
+  [
+    [
+      [
+        "Italian",
+        "pennacchio",
+        "plume",
+        null,
+        null
+      ],
+      [
+        "French",
+        "panache",
+        "plume",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle French pennache.",
+      "url": "https://en.wiktionary.org/wiki/panache#French",
+      "evidence": "Inherited from Middle French pennache (“plume of feathers”), borrowed from Italian pennacchio, from Late Latin pinnāculum."
+    }
+  ],
+  [
+    [
+      [
+        "French",
+        "panache",
+        "plume",
+        null,
+        null
+      ],
+      [
+        "English",
+        "panache",
+        "flamboyant style",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Borrowing",
+      "text": "English borrowed the word from French.",
+      "url": "https://en.wiktionary.org/wiki/panache#English",
+      "evidence": "Unadapted borrowing from French panache, from Middle French pennache (“plume of feathers”), from Italian pennacchio, from Late Latin pinnāculum."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Germanic",
+        "*bindaną",
+        "bind",
+        null,
+        null
+      ],
+      [
+        "Old English",
+        "bindan",
+        "tie",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-West Germanic *bindan.",
+      "url": "https://en.wiktionary.org/wiki/bindan#Old_English",
+      "evidence": "From Proto-West Germanic *bindan, from Proto-Germanic *bindaną, from Proto-Indo-European *bʰendʰ- (“to bind”)."
+    }
+  ],
+  [
+    [
+      [
+        "Old English",
+        "bindan",
+        "tie",
+        null,
+        null
+      ],
+      [
+        "English",
+        "bind",
+        "fasten",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle English bynden.",
+      "url": "https://en.wiktionary.org/wiki/bind#English",
+      "evidence": "From Middle English bynden, from Old English bindan, from Proto-West Germanic *bindan, from Proto-Germanic *bindaną, from Proto-Indo-European *bʰéndʰ-e-ti, from *bʰendʰ- (“to tie”).\nSee also West Frisian bine, Dutch binden, Low German binne"
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Germanic",
+        "*saltą",
+        "salt",
+        null,
+        null
+      ],
+      [
+        "Old English",
+        "sealt",
+        "salt",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-West Germanic *salt.",
+      "url": "https://en.wiktionary.org/wiki/sealt#Old_English",
+      "evidence": "From Proto-West Germanic *salt, from Proto-Germanic *saltą (“salt”), *saltaz (“salty”), from Proto-Indo-European *seh₂l-.\nAkin to Old Frisian salt, Old Dutch *salt, Old Saxon salt, Old High German salz, Old Norse salt."
+    }
+  ],
+  [
+    [
+      [
+        "Latin",
+        "fābula",
+        "tale",
+        null,
+        null
+      ],
+      [
+        "Old French",
+        "fable",
+        "story",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Borrowing",
+      "text": "Old French borrowed the word from Latin.",
+      "url": "https://en.wiktionary.org/wiki/fable#Old_French",
+      "evidence": "Borrowed from Latin fabula."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*ǵr̥h₂nóm",
+        "grain",
+        null,
+        null
+      ],
+      [
+        "Old English",
+        "corn",
+        "cereal grain",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-West Germanic *korn.",
+      "url": "https://en.wiktionary.org/wiki/corn#Old_English",
+      "evidence": "Inherited from Proto-West Germanic *korn, from Proto-Germanic *kurną, from Proto-Indo-European *ǵr̥h₂nóm (“grain”)."
+    }
+  ],
+  [
+    [
+      [
+        "Italian",
+        "granito",
+        "grainy",
+        null,
+        null
+      ],
+      [
+        "English",
+        "granite",
+        "speckled rock",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through French granit.",
+      "url": "https://en.wiktionary.org/wiki/granite#English",
+      "evidence": "From French granit (“granite”), from Italian granito (“granite”), from granire (“to granulate”), from grano (“grain”), from Latin grānum (“grain”)."
+    }
+  ],
+  [
+    [
+      [
+        "Old French",
+        "grange",
+        "barn",
+        null,
+        null
+      ],
+      [
+        "English",
+        "grange",
+        "farmhouse",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle English graunge.",
+      "url": "https://en.wiktionary.org/wiki/grange#English",
+      "evidence": "From Middle English graunge, borrowed from Old French grange (“granary; barn; small farm”), from Vulgar Latin *grānica, from Latin grānum (“grain”)."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*ḱm̥tóm",
+        "hundred",
+        null,
+        null
+      ],
+      [
+        "Latin",
+        "centum",
+        "hundred",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-Italic *kəntom.",
+      "url": "https://en.wiktionary.org/wiki/centum#Latin",
+      "evidence": "From Proto-Italic *kəntom, from Proto-Indo-European *ḱm̥tóm. Formal cognates include Sanskrit श॒त (śatá), Old Church Slavonic съто (sŭto), and Old English hund (whence English hundred, with an attached suffix)."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*h₁éḱwos",
+        "horse",
+        null,
+        null
+      ],
+      [
+        "Latin",
+        "equus",
+        "horse",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-Italic *ekwos.",
+      "url": "https://en.wiktionary.org/wiki/equus#Latin",
+      "evidence": "Inherited from Proto-Italic *ekwos, from Proto-Indo-European *h₁éḱwos (“horse”)."
+    }
+  ],
+  [
+    [
+      [
+        "Ancient Greek",
+        "ἵππος",
+        "horse",
+        null,
+        null
+      ],
+      [
+        "Ancient Greek",
+        "ἱπποπόταμος",
+        "river horse",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Word formation",
+      "text": "ῐ̔́ππος “horse” + ποτᾰμός “river”",
+      "url": "https://en.wiktionary.org/wiki/%E1%BC%B1%CF%80%CF%80%CE%BF%CF%80%CF%8C%CF%84%CE%B1%CE%BC%CE%BF%CF%82#Ancient_Greek",
+      "evidence": "From ῐ̔́ππος (hĭ́ppos, “horse”) + ποτᾰμός (potămós, “river”)."
+    }
+  ],
+  [
+    [
+      [
+        "Old French",
+        "pocion",
+        "medicinal drink",
+        null,
+        null
+      ],
+      [
+        "English",
+        "potion",
+        "special drink",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle English pocioun.",
+      "url": "https://en.wiktionary.org/wiki/potion#English",
+      "evidence": "From Middle English pocioun, borrowed from Old French pocion, from Latin pōtiō (“a drinking”), pōtiōnis, from pōtāre (“to drink”). Displaced native Old English drenċ whence Modern English drench."
+    }
+  ],
+  [
+    [
+      [
+        "Old French",
+        "vinaigre",
+        "sour wine",
+        null,
+        null
+      ],
+      [
+        "English",
+        "vinegar",
+        "acidic seasoning",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle English vynegre.",
+      "url": "https://en.wiktionary.org/wiki/vinegar#English",
+      "evidence": "From Middle English vynegre, from Old French vinaigre from Old French vyn egre, based on Latin vīnum (“wine”) + Latin ācer (“sour”). Displaced Old English æċed (survived in Middle English eced)."
+    }
+  ],
+  [
+    [
+      [
+        "Latin",
+        "vīnea",
+        "vineyard",
+        null,
+        null
+      ],
+      [
+        "Old French",
+        "vigne",
+        "grapevine",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Vulgar Latin vinia.",
+      "url": "https://en.wiktionary.org/wiki/vigne#Old_French",
+      "evidence": "From Vulgar Latin vinia, from Latin vīnea (“vines in a vineyard”), from vīneus (“related to wine”), from vīnum (“wine”), from Proto-Italic *wīnom, from Proto-Indo-European *wóyh₁nom (“vine, wine”), from *weh₁y- (“to twist, wrap”)."
+    }
+  ],
+  [
+    [
+      [
+        "Ancient Greek",
+        "ἔλλειψις",
+        "omission",
+        null,
+        null
+      ],
+      [
+        "English",
+        "ellipsis",
+        "omitted words",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Latin ellīpsis.",
+      "url": "https://en.wiktionary.org/wiki/ellipsis#English",
+      "evidence": "Unadapted borrowing from Latin ellīpsis, from Ancient Greek ἔλλειψις (élleipsis, “omission”)."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*ph₂tḗr",
+        "father",
+        null,
+        null
+      ],
+      [
+        "Latin",
+        "pater",
+        "father",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-Italic *patēr.",
+      "url": "https://en.wiktionary.org/wiki/pater#Latin",
+      "evidence": "From Proto-Italic *patēr, from Proto-Indo-European *ph₂tḗr. As a titular suffix, shares cognate roots with Old Latin Diēspiter (“Father Jove”), Latin Iuppiter (“Jupiter”)."
+    }
+  ],
+  [
+    [
+      [
+        "Latin",
+        "patrōnus",
+        "protector",
+        null,
+        null
+      ],
+      [
+        "English",
+        "patron",
+        "supporter",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle English patroun.",
+      "url": "https://en.wiktionary.org/wiki/patron#English",
+      "evidence": "From Middle English patroun, patrone, from Old French patron, from Latin patrōnus, derived from pater (“father”)."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*ph₂tḗr",
+        "father",
+        null,
+        null
+      ],
+      [
+        "Ancient Greek",
+        "πατήρ",
+        "father",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-Hellenic *patḗr.",
+      "url": "https://en.wiktionary.org/wiki/%CF%80%CE%B1%CF%84%CE%AE%CF%81#Ancient_Greek",
+      "evidence": "From Proto-Hellenic *patḗr (compare Mycenaean Greek 𐀞𐀳 (pa-te)), from Proto-Indo-European *ph₂tḗr."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Germanic",
+        "*fadēr",
+        "father",
+        null,
+        null
+      ],
+      [
+        "Old English",
+        "fæder",
+        "father",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-West Germanic *fader.",
+      "url": "https://en.wiktionary.org/wiki/f%C3%A6der#Old_English",
+      "evidence": "From Proto-West Germanic *fader, from Proto-Germanic *fadēr, from Proto-Indo-European *ph₂tḗr.\nOld Germanic cognates: Old Frisian feder, Old Saxon fadar, Old Dutch fader, Old High German fater, Old Norse faðir, Gothic 𐍆𐌰𐌳𐌰𐍂 (fadar)."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*médʰyos",
+        "middle",
+        null,
+        null
+      ],
+      [
+        "Latin",
+        "medius",
+        "middle",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-Italic *meðios.",
+      "url": "https://en.wiktionary.org/wiki/medius#Latin",
+      "evidence": "From Proto-Italic *meðios, from Proto-Indo-European *médʰyos (“between”)."
+    }
+  ],
+  [
+    [
+      [
+        "Old English",
+        "hwēol",
+        "wheel",
+        null,
+        null
+      ],
+      [
+        "English",
+        "wheel",
+        "rotating disc",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Middle English whel.",
+      "url": "https://en.wiktionary.org/wiki/wheel#English",
+      "evidence": "From Middle English whel, from Old English hwēol, from Proto-West Germanic *hwehwl, from Proto-Germanic *hwehwlą, *hweulō, from Proto-Indo-European *kʷekʷlóm, *kʷékʷlos, *kʷékʷléh₂, reduplication of *kʷel- (“to turn”) and a suffix (literall"
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Germanic",
+        "*fōr",
+        "fire",
+        null,
+        null
+      ],
+      [
+        "Old English",
+        "fȳr",
+        "fire",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-West Germanic *fuir.",
+      "url": "https://en.wiktionary.org/wiki/fyr#Etymology_1",
+      "evidence": "From Proto-West Germanic *fuir, from Proto-Germanic *fōr, from Proto-Indo-European *péh₂wr̥."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*péh₂wr̥",
+        "fire",
+        null,
+        null
+      ],
+      [
+        "Ancient Greek",
+        "πῦρ",
+        "fire",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-Hellenic *pāwər.",
+      "url": "https://en.wiktionary.org/wiki/%CF%80%E1%BF%A6%CF%81#Ancient_Greek",
+      "evidence": "From Proto-Hellenic *pāwər, from Proto-Indo-European *péh₂wr̥. The noun was changed to a pure R-stem noun; if it retained the oblique N-stem forms of its ancestor, its oblique base would have been **πῠν- (**pŭn-)."
+    }
+  ],
+  [
+    [
+      [
+        "Ancient Greek",
+        "πυρά",
+        "funeral fire",
+        null,
+        null
+      ],
+      [
+        "English",
+        "pyre",
+        "heap for burning",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Latin pyra.",
+      "url": "https://en.wiktionary.org/wiki/pyre#English",
+      "evidence": "Learned borrowing from Latin pyra (“pyre, funeral pile”), from Ancient Greek πυρά (purá), from πῦρ (pûr, “fire”)."
+    }
+  ],
+  [
+    [
+      [
+        "Proto-Indo-European",
+        "*dn̥ǵʰwéh₂s",
+        "tongue",
+        null,
+        null
+      ],
+      [
+        "Latin",
+        "lingua",
+        "tongue",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Intermediate form",
+      "text": "Through Proto-Italic *dn̥ɣwā.",
+      "url": "https://en.wiktionary.org/wiki/lingua#Latin",
+      "evidence": "From older dingua (attested as a rare word in Gaius Marius Victorinus), from Proto-Italic *dn̥ɣwā, from Proto-Indo-European *dn̥ǵʰwéh₂s. The change of d- to l- is variously explained by a borrowing from another Italic language with such a s"
+    }
+  ],
+  [
+    [
+      [
+        "Latin",
+        "lingua",
+        "tongue",
+        null,
+        null
+      ],
+      [
+        "English",
+        "linguist",
+        "student of language",
+        null,
+        null
+      ]
+    ],
+    {
+      "kind": "Borrowing",
+      "text": "English borrowed the word from Latin.",
+      "url": "https://en.wiktionary.org/wiki/linguist#English",
+      "evidence": "Borrowed from Latin lingua (“language”) + -ist."
+    }
+  ]
+]

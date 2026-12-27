@@ -1,5 +1,8 @@
+import argparse
 import json
+from pathlib import Path
 
+from changes import apply, extract_changes
 from engine import DATA, ROOT, generate, walk
 
 F = []
@@ -21,6 +24,17 @@ for line in (DATA / "featured.txt").open():
     stack = stack[:n] + [node]
 
 F = generate(F)
+parser = argparse.ArgumentParser()
+parser.add_argument(
+    "--index", type=Path, help="Refresh dictionary evidence for the annotated trees"
+)
+args = parser.parse_args()
+cache = ROOT / "generated/changes.json"
+if args.index:
+    cache.write_text(
+        json.dumps(extract_changes(F, args.index), ensure_ascii=False, indent=2) + "\n"
+    )
+apply(F, json.loads(cache.read_text()))
 # Keep the annotated route when spellings overlap. A spelling alone cannot
 # establish that two sets of descendants belong to the same historical sense.
 known = {t["w"] for t in F}

@@ -212,6 +212,7 @@ $("#save").onclick = () => {
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 };
 document.onkeydown = (e) => {
+  if ($("#change").open) return;
   if (["INPUT", "SELECT"].includes(e.target.tagName)) return;
   if (document.body.classList.contains("view")) {
     if (e.key === "ArrowLeft") initTree(family - 1);

@@ -343,6 +343,17 @@
       #forest nav:not(#roots) i {display:none}
       #forest nav:not(#roots) select {width:43vw;max-width:43vw}
     }
+    #pan .explain { cursor:pointer; text-decoration:underline dotted; text-underline-offset:3px }
+    #pan .explain:hover text, #pan .explain:focus text { fill:#642509 }
+    #change { background:#fffdf6;color:#173f36;border:1px solid #acbdab;border-radius:18px;width:min(92vw,510px);padding:22px;max-height:85vh }
+    #change::backdrop {background:#05271e80}
+    #change h2 {font:normal 26px Georgia;margin:10px 0 18px;overflow-wrap:anywhere}
+    #change form {float:right}
+    #change section {border-top:1px solid #bdc6b6;padding:14px 0 4px}
+    #change p {font:18px/1.4 Georgia;overflow-wrap:anywhere}
+    #change blockquote {border-left:2px solid #bac0ae;margin:12px 0;padding:0 12px;font:15px/1.5 system-ui;overflow-wrap:anywhere}
+    #change a, #change .basis, #tip {font:14px/1.5 system-ui}
+    #tip {margin:4px;color:#954327}
   </style>
   <header>
     <b>Kindred</b>
@@ -381,6 +392,7 @@
     </nav>
     <small id="hint"></small>
     <div id="caution" hidden>Proposed paths · Dashed lines skip unknown steps. Check sources below.</div>
+    <div id="tip" hidden>Tap an underlined note for its source.</div>
     <div id="pan"></div>
     <button id="download">Save this tree ↓</button>
     <footer>
@@ -461,6 +473,12 @@
       </section>
     </article>
   </main>
+  <dialog id="change" aria-labelledby="change-title">
+    <form method="dialog"><button>Close</button></form>
+    <small>Along this branch</small>
+    <h2 id="change-title"></h2>
+    <div id="change-body"></div>
+  </dialog>
   <script>
     /*APP*/
   </script>

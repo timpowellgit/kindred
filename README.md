@@ -23,6 +23,7 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 python tools/build.py
 python tools/test_rules.py
+python tools/test_changes.py
 python tools/test_auto.py
 python -m playwright install chromium
 python tools/test_browser.py
@@ -49,7 +50,17 @@ Use `--input path/to/raw.jsonl.gz` with the generator for an existing dump. To r
 3. [Rank](tools/selection.py) paths using familiarity, depth, spelling and definition differences, branch diversity and available explanations. Keep four to eight distinct English endpoints, at least two first branches and at least one path of three or more steps. Merge shared steps and select one family per root spelling.
 4. [Export](tools/generate.py) HTML, JSON, CSV and a run report. The original searches can also be [replayed separately](research/README.md).
 
-The run found 120 eligible groups across 544 root senses. The top 100 contain 607 English words. The score estimates interest. **These are unreviewed proposals.** The extractor can select a wrong meaning or skip historical stages. Of 1,924 arrows, 383 dashed ones use a dictionary root tag that leaves the immediate route unclear. Only 254 arrows carry notes, drawn from entry information and narrow rules for visible changes. Check the sources before quoting an etymology.
+The run found 120 eligible groups across 544 root senses. The top 100 contain 607 English words. The score estimates interest. **These are unreviewed proposals.** The extractor can select a wrong meaning or skip historical stages. Of 1,924 arrows, 383 dashed ones use a dictionary root tag that leaves the immediate route unclear. 545 of those candidate arrows carry notes. The website combines a subset of these candidates with earlier trees. Check the sources before quoting an etymology.
+
+## How the arrow notes work
+
+Tap an underlined copper note to see its source. Try [the Greek branch of history](https://timpowellgit.github.io/kindred/#family-1/history/envy), [weird](https://timpowellgit.github.io/kindred/#family-104/weird/divorce) or [the spelling of debt](https://timpowellgit.github.io/kindred/#family-133/debt/endeavor).
+
+[changes.py](tools/changes.py) runs after ranking, using regular expressions, dictionary templates and explicit phonological conditions. There are no model calls or API keys. A grammar link supports the pattern and cannot by itself prove that a word descends from the proposed ancestor. An intermediate form or a borrowing tells you the route. A change of meaning requires explicit wording in the entry matching the displayed sense.
+
+- The dictionary pass matches a language, word and etymology. It looks for a matching ancestor in templates, rejects ambiguous readings and checks the order of forms in prose before naming a missing stage. Quoted evidence and adapted notes come from Wiktionary contributors via Kaikki under CC BY-SA 4.0.
+- The rules check both languages and the actual forms. Examples include [Indo-European initial consonants](https://palaeolexicon.com/Tools/PIEPhonology), [Greek consonant changes](https://services.perseids.org/sg/body.1_div1.1_div2.3.html) and [Middle English endings](https://chaucer.fas.harvard.edu/lesson-3). The rules skip dashed root-only links. Unmatched steps can remain blank.
+- The generator embeds evidence in the candidate JSON. To refresh the other trees, run `python tools/build.py --index build/auto/lexicon.jsonl` after discovery. Commit `generated/changes.json` and the rebuilt site. The regular offline build reads this cache and runs the rules for those trees. Existing annotations take priority over general rules.
 
 ## Original Atlas search
 

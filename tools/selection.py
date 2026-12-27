@@ -7,46 +7,6 @@ import statistics
 from rapidfuzz.fuzz import ratio
 
 
-def explain(child, parent):
-    w = parent["w"].lower().lstrip("*")
-    v = child["w"].lower().lstrip("*")
-    # Deliberately narrow: only describe a correspondence visible in the forms.
-    if child.get("extra"):
-        return child["extra"]
-    if parent["l"] == "Proto-Indo-European" and child["l"] == "Proto-Germanic":
-        for x, y in [
-            ("bʰ", "b"),
-            ("gʰ", "g"),
-            ("dʰ", "d"),
-            ("p", "f"),
-            ("t", "þ"),
-            ("k", "h"),
-            ("d", "t"),
-            ("g", "k"),
-            ("ḱ", "h"),
-            ("b", "p"),
-        ]:
-            if (
-                w.startswith(x)
-                and v.startswith(y)
-                and w.startswith(("bʰ", "gʰ", "dʰ")) == x.endswith("ʰ")
-            ):
-                return (
-                    f"Initial {x} corresponds to Germanic {y}"
-                    + (" (th)" if y == "þ" else "")
-                    + "."
-                )
-    if parent["l"] == "Old English":
-        for x, y in [("þ", "th"), ("ð", "th"), ("ċ", "ch"), ("sċ", "sh"), ("hw", "wh")]:
-            if w.startswith(x) and v.startswith(y):
-                return f"Old English {x} is written {y} here."
-    if child.get("via") in ("bor", "lbor", "ubor", "borrowed", "slbor", "obor"):
-        return "Recorded as a borrowing from " + parent["l"] + "."
-    if child.get("via") == "root":
-        return ""
-    return ""
-
-
 def branch(p):
     return p[1]["l"], p[1]["w"]
 
@@ -139,7 +99,7 @@ def rank(d):
         for n in path[1:]:
             found = next((x for x in a["c"] if sense(n) == sense(x)), None)
             if not found:
-                found = {**n, "c": [], "note": explain(n, a)}
+                found = {**n, "c": [], "note": n.get("extra", "")}
                 a["c"].append(found)
             a = found
     tree["pair"] = [p[-1]["w"], q[-1]["w"]]
