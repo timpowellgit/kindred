@@ -17,6 +17,16 @@ class Changes(unittest.TestCase):
         self.assertIsNone(rule(a, form("Ancient Greek", "πατήρ")))
         self.assertIsNone(rule(form(PIE, "*gʷem-"), form("Proto-Germanic", "*kem")))
 
+    def test_whole_segments(self):
+        match = rule(form(PIE, "*gʷelH-"), form("Proto-Germanic", "*kwelaną"))
+        self.assertIn("gʷ", match["text"])
+        self.assertIn("kw", match["text"])
+        self.assertIsNone(rule(form(PIE, "*gel-"), form("Proto-Germanic", "*kwelaną")))
+        self.assertIn(
+            "wh-",
+            rule(form("Old English", "hwīl"), form("Middle English", "whyle"))["text"],
+        )
+
     def test_greek(self):
         a = form(PIE, "*wéydtōr")
         b = form("Proto-Hellenic", "*wístōr")

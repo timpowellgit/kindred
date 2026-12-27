@@ -30,7 +30,7 @@ GERM = {
     "ǵ": "k",
 }
 INITIAL = {
-    "Proto-Germanic": GERM,
+    "Proto-Germanic": {**GERM, "kʷ": "hw", "gʷ": "kw"},
     "Old English": {**GERM, "g": "c", "ǵ": "c"},
     "Latin": {"bʰ": "f", "dʰ": "f", "gʰ": "h", "ǵʰ": "h", "ḱ": "c", "ǵ": "g"},
     "Ancient Greek": {"bʰ": "φ", "dʰ": "θ", "gʰ": "χ", "ǵʰ": "χ", "ǵ": "γ", "ḱ": "κ"},
@@ -85,7 +85,10 @@ def rule(a, b):
         if (
             new
             and y.startswith(new)
-            and not y.startswith(("hw", "cw", "ch", "ph", "th", "qu", "gʷ"))
+            and (
+                new in ("hw", "kw")
+                or not y.startswith(("hw", "kw", "cw", "ch", "ph", "th", "qu", "gʷ"))
+            )
         ):
             germanic = r in ("Proto-Germanic", "Old English")
             return note(
@@ -114,7 +117,10 @@ def rule(a, b):
             if (
                 x.startswith(old)
                 and y.startswith(new)
-                and plain(x[len(old) :])[:1] == plain(y[len(new) :])[:1]
+                and (
+                    plain(x[len(old) :])[:1] == plain(y[len(new) :])[:1]
+                    or (old in {"hw", "þ", "ð"} and x[-1] == y.rstrip("e")[-1])
+                )
             ):
                 return note(
                     "Spelling",

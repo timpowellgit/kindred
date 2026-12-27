@@ -50,7 +50,7 @@ Use `--input path/to/raw.jsonl.gz` with the generator for an existing dump. To r
 3. [Rank](tools/selection.py) paths using familiarity, depth, spelling and definition differences, branch diversity and available explanations. Keep four to eight distinct English endpoints, at least two first branches and at least one path of three or more steps. Merge shared steps and select one family per root spelling.
 4. [Export](tools/generate.py) HTML, JSON, CSV and a run report. The original searches can also be [replayed separately](research/README.md).
 
-The run found 120 eligible groups across 544 root senses. The top 100 contain 607 English words. The score estimates interest. **These are unreviewed proposals.** The extractor can select a wrong meaning or skip historical stages. Of 1,924 arrows, 383 dashed ones use a dictionary root tag that leaves the immediate route unclear. 545 of those candidate arrows carry notes. The website combines a subset of these candidates with earlier trees. Check the sources before quoting an etymology.
+The run found 120 eligible groups across 544 root senses. The top 100 contain 607 English words. The score estimates interest. **These are unreviewed proposals.** The extractor can select a wrong meaning or skip historical stages. Of 1,924 arrows, 383 dashed ones use a dictionary root tag that leaves the immediate route unclear. 550 of those candidate arrows carry notes. The website combines a subset of these candidates with earlier trees. Check the sources before quoting an etymology.
 
 ## How the arrow notes work
 

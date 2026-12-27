@@ -17127,7 +17127,15 @@
                         "note": ""
                       }
                     ],
-                    "note": ""
+                    "note": "Old English hw- is written wh- here.",
+                    "changes": [
+                      {
+                        "kind": "Spelling",
+                        "text": "Old English hw- is written wh- here.",
+                        "url": "https://users.pfw.edu/dfleming/_HEL2022/Hough_BeginningOE1_2.pdf#page=11",
+                        "evidence": "Compare the initial spellings. A change of letters need not imply a new pronunciation."
+                      }
+                    ]
                   }
                 ],
                 "note": ""
@@ -17136,7 +17144,15 @@
             "note": ""
           }
         ],
-        "note": ""
+        "note": "Grimm’s law links initial *kʷ to hw.",
+        "changes": [
+          {
+            "kind": "Sound pattern",
+            "text": "Grimm’s law links initial *kʷ to hw.",
+            "url": "https://palaeolexicon.com/Tools/PIEPhonology",
+            "evidence": "Compare the first consonants of *kʷyeh₁- and *hwīlō. This matches a regular correspondence in the Germanic branch. Other stages may intervene."
+          }
+        ]
       },
       {
         "w": "quiētus",
@@ -17583,7 +17599,15 @@
                     "via": "inh",
                     "ref": "https://en.wiktionary.org/wiki/thirst#English",
                     "c": [],
-                    "note": ""
+                    "note": "Old English þ- is written th- here.",
+                    "changes": [
+                      {
+                        "kind": "Spelling",
+                        "text": "Old English þ- is written th- here.",
+                        "url": "https://users.pfw.edu/dfleming/_HEL2022/Hough_BeginningOE1_2.pdf#page=11",
+                        "evidence": "Compare the initial spellings. A change of letters need not imply a new pronunciation."
+                      }
+                    ]
                   }
                 ],
                 "note": ""
@@ -31569,7 +31593,15 @@
             "note": ""
           }
         ],
-        "note": ""
+        "note": "Grimm’s law links initial *gʷ to kw.",
+        "changes": [
+          {
+            "kind": "Sound pattern",
+            "text": "Grimm’s law links initial *gʷ to kw.",
+            "url": "https://palaeolexicon.com/Tools/PIEPhonology",
+            "evidence": "Compare the first consonants of *gʷelH- and *kwaljaną. This matches a regular correspondence in the Germanic branch. Other stages may intervene."
+          }
+        ]
       },
       {
         "w": "ἐμβάλλειν",
@@ -31719,7 +31751,15 @@
             "note": ""
           }
         ],
-        "note": ""
+        "note": "Grimm’s law links initial *gʷ to kw.",
+        "changes": [
+          {
+            "kind": "Sound pattern",
+            "text": "Grimm’s law links initial *gʷ to kw.",
+            "url": "https://palaeolexicon.com/Tools/PIEPhonology",
+            "evidence": "Compare the first consonants of *gʷelH- and *kwelaną. This matches a regular correspondence in the Germanic branch. Other stages may intervene."
+          }
+        ]
       }
     ],
     "pair": [
